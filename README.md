@@ -1,269 +1,169 @@
-# Système de Recommandation d'Offres d'Emploi
+# Assistant de candidatures : stages data et IA
 
-Ce système de recommandation utilise des techniques de NLP (Sentence-BERT) pour matcher les profils candidats avec les offres d'emploi dans le domaine de la Data.
+[![CI](https://github.com/Mohamedmourinou/job-recommender/actions/workflows/ci.yml/badge.svg)](https://github.com/Mohamedmourinou/job-recommender/actions/workflows/ci.yml)
 
-## Fonctionnalités
+Chercher un stage prend du temps : parcourir des centaines d'annonces, repérer celles qui correspondent à son profil,
+écrire une lettre pour chacune, se souvenir de qui relancer. Cet assistant s'occupe de la partie répétitive :
 
-- **Analyse Sémantique Avancée** : Utilise Sentence-BERT pour comprendre le sens des descriptions
-- **Parsing de CV** : Extraction automatique du texte depuis PDF, DOCX, TXT
-- **Recherche Vectorielle Rapide** : FAISS pour chercher parmi 200K+ offres en <100ms
-- **Scoring Multi-Critères** : Combine similarité sémantique, compétences, localisation, etc.
-- **API REST** : Interface FastAPI avec documentation automatique
-- **Interface Web** : Application Streamlit (en développement)
+- **Il récupère chaque jour** les offres de stage data et IA publiées en France, via l'API Adzuna. On peut aussi
+  coller une offre trouvée ailleurs (Welcome to the Jungle, JobTeaser, LinkedIn…).
+- **Il les classe selon le CV**, en indiquant les compétences demandées que le CV montre et celles qui manquent.
+- **Il rédige un brouillon de lettre de motivation** qui n'utilise que des faits du CV, puis le vérifie.
+- **Il suit les candidatures** : statut, date d'envoi, date de relance, notes. Une alerte quotidienne liste les
+  nouvelles offres pertinentes et les relances à faire.
 
-## Prérequis
+**C'est la personne qui postule** : l'assistant ne remplit aucun formulaire et n'envoie rien à sa place.
 
-- Python 3.8 ou supérieur
-- 4GB RAM minimum (pour charger les embeddings)
-- Windows, macOS, ou Linux
+![Offres classées selon le CV](docs/offres.png)
 
-## Installation
+## Comment ça marche
 
-### 1. Créer un environnement virtuel (recommandé)
+```
+Adzuna (8 recherches « stage data… », 30 derniers jours)      offre collée à la main
+        │                                                          │
+        ▼                                                          ▼
+ doublons retirés → stage / alternance / emploi / à vérifier → SQLite ← CV (PDF, DOCX, TXT)
+        │                                                          │
+        ▼                                                          ▼
+ embeddings Cohere des offres                         profil extrait par le LLM + embedding
+        └───────────────► score = 70 % similarité sémantique + 30 % compétences ◄─┘
+```
+
+- **Stage ou non ?** Ni Adzuna ni France Travail n'ont de filtre « stage ». Le titre, puis la description, sont
+  analysés : stage, alternance ou emploi, en écartant les faux positifs (« maître de stage », « stages de football »).
+  Adzuna coupe les descriptions à 500 caractères. Quand ce début ne dit rien, l'offre est classée « à vérifier »
+  plutôt qu'exclue : sur les vraies offres, ce sont souvent des sujets de stage (« Étude des applications de l'IA… »).
+- **Score** : similarité entre l'embedding du profil et celui de l'offre (Cohere `embed-v4.0`), complétée par la
+  part des compétences demandées que le CV montre. Ces compétences viennent d'un vocabulaire de 53 compétences data et
+  IA, avec leurs variantes d'écriture. Un CV qui cite scikit-learn montre aussi le machine learning. Une offre qui ne
+  nomme qu'une ou deux compétences pèse peu (lissage), car son texte est souvent coupé.
+- **Lettre en deux temps** :
+  1. Le LLM choisit dans le CV les 3 à 5 faits utiles pour l'offre, chacun avec l'extrait exact du CV. Les extraits
+     introuvables dans le CV sont écartés.
+  2. Il rédige la lettre avec ces faits seulement.
+
+  La lettre est ensuite contrôlée : chiffres absents du CV et de l'offre, espaces réservés (« [Entreprise] »),
+  longueur. En cas d'échec, une réécriture est demandée avec la liste des problèmes.
+
+![Lettre et vérification](docs/lettre.png)
+
+## Résultats
+
+### Classement des offres
+
+Le test porte sur 314 offres réelles (Adzuna, récupérées le 7 décembre 2026) et 3 CV fictifs aux profils différents : IA et LLM,
+data engineering, data analyse et BI ([samples/](samples)). Un juge LLM note de 0 à 3 la pertinence de chaque offre
+pour chaque CV. Seules les offres classées dans le top 15 par une méthode au moins, plus 15 offres tirées au hasard,
+sont jugées (méthode de « pooling » de TREC). Détail : [evals/results/ranking.md](evals/results/ranking.md).
+
+| Classement | NDCG@10 | Offres pertinentes dans le top 10 |
+|---|---|---|
+| Au hasard | 0,41 | 57 % |
+| Plus récentes d'abord (ordre d'Adzuna) | 0,48 | 57 % |
+| Compétences seules | 0,74 | 93 % |
+| Similarité sémantique seule | 0,76 | 90 % |
+| **Sémantique 70 % + compétences 30 % (retenu)** | **0,84** | **97 %** |
+
+Les deux signaux se complètent : 50/50 donne 0,82 et 85/15 donne 0,78. Le poids de 70/30 avait été fixé avant ce
+test. Le profil IA reste le moins bien servi (0,72) : son stage de data analyst rapproche son embedding des offres
+d'analyse de données.
+
+### Fidélité des lettres
+
+8 lettres pour les offres les mieux classées du CV IA. Un juge LLM relève chaque affirmation sur la candidate, cite
+l'extrait du CV qui la justifie et indique ce que la phrase ajoute. Un fait n'est « étayé » que si l'extrait existe
+vraiment dans le CV et que la phrase n'ajoute rien.
+
+Le juge a d'abord été vérifié : dans une lettre où 3 faits inventés ont été insérés, il les retrouve tous les 3. Un
+premier juge, plus global, validait presque tout ; il a été remplacé. Détail :
+[evals/results/letters.md](evals/results/letters.md).
+
+| Rédaction | Contrôle automatique réussi | Faits non étayés par lettre |
+|---|---|---|
+| Directe (un seul prompt) | 75 % | 3,5 |
+| Directe + contrôle et réécriture | 75 % | 3,5 |
+| **En deux temps : faits vérifiés, puis rédaction (retenu)** | **100 %** | **1,6** |
+
+La réécriture seule ne change rien : le contrôle automatique ne voit que les faits que le LLM déclare. Choisir les
+faits avant d'écrire divise les inventions par deux. Il reste en moyenne 1,6 fait non étayé par lettre, surtout des
+généralisations (« des compétences solides en analyse de données »). Une lettre reste donc **un brouillon à relire** ;
+l'interface affiche les faits utilisés et les points à vérifier.
+
+![Suivi des candidatures](docs/suivi.png)
+
+## Lancer le projet
+
+Prérequis : Docker, et pour le développement [uv](https://docs.astral.sh/uv/) et Node 22.
+
+1. Créer une clé [Cohere](https://dashboard.cohere.com) (gratuite, 1 000 appels par mois) et une clé
+   [Adzuna](https://developer.adzuna.com/signup).
+2. Lancer :
 
 ```bash
-# Naviguer vers le dossier du projet
-cd c:\Users\em\Desktop\projet-jobs\recommendation_system
-
-# Créer l'environnement virtuel
-python -m venv venv
-
-# Activer l'environnement (Windows)
-.\venv\Scripts\activate
-
-# Activer l'environnement (macOS/Linux)
-source venv/bin/activate
+cp .env.example .env                 # puis renseigner les clés
+docker compose up -d --build         # interface : http://localhost:3003, API : http://localhost:8003/docs
 ```
 
-### 2. Installer les dépendances
+3. Dans l'interface :
+   1. **Mon CV** : importer son CV.
+   2. **Offres** : cliquer sur « Chercher de nouvelles offres ».
+
+**Alerte quotidienne.** Elle cherche les nouvelles offres, puis écrit `data/alertes/<date>.html`. Elle l'envoie aussi
+par e-mail si `SMTP_*` et `ALERT_TO` sont renseignés. Pour la lancer chaque matin, ajouter cette ligne au cron :
+
+```
+0 8 * * * cd /chemin/vers/job-recommender && docker compose run --rm alert
+```
+
+**Développement :**
 
 ```bash
-pip install -r requirements.txt
+uv sync
+uv run pytest                        # 44 tests, sans réseau : faux LLM et fausse API Adzuna
+uv run uvicorn jobs.api:app --port 8003 --reload
+cd web && npm ci && npm run dev      # http://localhost:5173
+uv run python evals/ranking.py       # évaluations (réponses du LLM en cache dans evals/cache/)
+uv run python evals/letters.py
 ```
 
-### 3. Télécharger le modèle spaCy (optionnel, pour extraction compétences avancée)
+**Consommation d'API.** Une recherche coûte environ 11 appels Adzuna, plus 1 appel Cohere par lot de 96 nouvelles
+offres. Un CV coûte 2 appels, une lettre 2 à 3.
 
-```bash
-python -m spacy download fr_core_news_lg
-```
-
-## Utilisation
-
-### Option 1 : Test Direct du Recommender
-
-```bash
-python job_recommender.py
-```
-
-Cette commande va :
-1. Charger les 200K+ offres depuis `final_data.csv`
-2. Créer les embeddings (peut prendre 5-10 minutes la première fois)
-3. Sauvegarder les embeddings pour utilisation future
-4. Tester avec un profil candidat exemple
-
-### Option 2 : Lancer l'API FastAPI
-
-```bash
-python api.py
-```
-
-Puis ouvrir dans votre navigateur :
-- **Documentation interactive** : http://localhost:8000/docs
-- **Alternative ReDoc** : http://localhost:8000/redoc
-
-#### Endpoints Disponibles
-
-| Endpoint | Méthode | Description |
-|----------|---------|-------------|
-| `/api/v1/recommend` | POST | Recommandations depuis profil texte + keywords |
-| `/api/v1/recommend/cv` | POST | Recommandations depuis upload CV |
-| `/api/v1/jobs/{job_id}` | GET | Détails d'une offre |
-| `/api/v1/jobs/{job_id}/similar` | GET | Offres similaires |
-| `/api/v1/stats` | GET | Statistiques système |
-
-#### Exemple d'utilisation de l'API (avec curl)
-
-```bash
-# Recommandations depuis un profil
-curl -X POST "http://localhost:8000/api/v1/recommend" \
-  -H "Content-Type: application/json" \
-  -d '{
-    "profile_text": "Data Scientist avec 3 ans expérience en Machine Learning",
-    "keywords": ["Python", "TensorFlow", "SQL"],
-    "location_preference": "Paris",
-    "contract_type_preference": "Full-time",
-    "top_k": 10
-  }'
-
-# Upload d'un CV
-curl -X POST "http://localhost:8000/api/v1/recommend/cv" \
-  -F "cv_file=@/path/to/cv.pdf" \
-  -F "keywords=Python,Machine Learning" \
-  -F "top_k=10"
-```
-
-#### Exemple avec Python `requests`
-
-```python
-import requests
-
-# Recommandations depuis profil
-url = "http://localhost:8000/api/v1/recommend"
-payload = {
-    "profile_text": "Data Analyst avec SQL, Python, et Power BI",
-    "keywords": ["SQL", "Python", "Power BI", "Tableau"],
-    "location_preference": "Paris",
-    "top_k": 10
-}
-
-response = requests.post(url, json=payload)
-recommendations = response.json()
-
-# Afficher les résultats
-for rec in recommendations['recommendations']:
-    print(f"{rec['title']} - {rec['company']} (Score: {rec['score']})")
-```
-
-### Option 3 : Interface Streamlit (À venir)
-
-```bash
-streamlit run app.py
-```
-
-## Structure du Projet
+## Organisation
 
 ```
-recommendation_system/
-├── config.py                    # Configuration centrale
-├── cv_parser.py                 # Parser de CV (PDF, DOCX, TXT)
-├── data_preprocessing.py        # Préprocessing des données
-├── job_recommender.py          # Moteur de recommandation
-├── api.py                       # API FastAPI
-├── app.py                       # Interface Streamlit (à venir)
-├── requirements.txt             # Dépendances Python
-├── data/
-│   ├── embeddings/              # Embeddings sauvegardés
-│   │   ├── job_embeddings.npy
-│   │   ├── jobs_processed.pkl
-│   │   └── faiss_index.bin
-│   └── models/                  # Modèles sauvegardés
-└── tests/
-    └── test_recommender.py      # Tests unitaires
+jobs/
+  sources/adzuna.py  client Adzuna, doublons
+  internship.py      stage, alternance, emploi ou à vérifier
+  skills.py          vocabulaire des compétences et déductions (scikit-learn → machine learning)
+  cv.py              lecture du CV, profil extrait par le LLM
+  match.py           score et explication (compétences présentes et manquantes)
+  letters.py         lettre en deux temps et contrôle
+  store.py           SQLite : offres, profil, candidatures, historique
+  pipeline.py        recherche → base → embeddings → classement
+  alert.py           alerte quotidienne (HTML, e-mail facultatif)
+  api.py             FastAPI
+web/                 React + Vite : offres, fiche et lettre, candidatures, CV, ajout d'une offre
+evals/               évaluation du classement et des lettres
+samples/             CV fictifs (démo et évaluations)
 ```
 
-## Configuration
+## Données et vie privée
 
-Vous pouvez modifier les paramètres dans `config.py` :
+- **Le CV reste local.** Il est stocké dans `data/jobs.db`, qui est ignoré par Git, comme `private/`. Son texte est
+  envoyé à Cohere pour extraire le profil et rédiger les lettres.
+- **Les offres Adzuna ne sont pas publiées dans ce dépôt.** Elles sont stockées localement, et chaque offre renvoie
+  vers Adzuna (lien `redirect_url`), conformément à leurs conditions.
+- **France Travail.** Son API « Offres d'emploi » n'est plus ouverte aux nouveaux utilisateurs (voir sa
+  fiche sur data.gouv.fr) : elle n'est donc pas branchée.
 
-### Modèle d'Embeddings
+## Limites
 
-```python
-EMBEDDING_MODEL_NAME = "sentence-transformers/distiluse-base-multilingual-cased-v2"
-```
-
-Autres modèles possibles :
-- `paraphrase-multilingual-MiniLM-L12-v2` (plus rapide)
-- `all-mpnet-base-v2` (meilleur pour anglais)
-- `camembert-base` (optimisé français)
-
-### Poids du Scoring
-
-```python
-SCORING_WEIGHTS = {
-    'semantic_similarity': 0.50,   # Similarité sémantique
-    'skills_match': 0.25,          # Correspondance compétences
-    'location_match': 0.10,        # Localisation
-    'contract_type_match': 0.10,   # Type de contrat
-    'experience_match': 0.05       # Niveau expérience
-}
-```
-
-### Compétences Techniques
-
-Ajouter/modifier les compétences recherchées dans `DATA_SKILLS` :
-
-```python
-DATA_SKILLS = [
-    'Python', 'R', 'SQL', 'Spark', 'Tableau', 'Power BI',
-    'Machine Learning', 'Deep Learning', ...
-]
-```
-
-## Tests
-
-```bash
-# Tester le parser de CV
-python cv_parser.py /chemin/vers/cv.pdf
-
-# Tester le preprocessor
-python data_preprocessing.py
-
-# Tester le recommender
-python job_recommender.py
-```
-
-## Performance
-
-### Première Exécution
-- **Chargement données** : ~5 secondes
-- **Préprocessing** : ~30 secondes
-- **Génération embeddings** : ~5-10 minutes (200K offres)
-- **Construction index FAISS** : ~5 secondes
-- **Total** : ~10-15 minutes
-
-### Exécutions Suivantes (embeddings sauvegardés)
-- **Chargement tout** : ~10 secondes
-- **Recherche/Recommandation** : <100ms par requête
-
-### Mémoire
-- **Embeddings** : ~400MB
-- **Index FAISS** : ~400MB
-- **DataFrame** : ~200MB
-- **Total** : ~1GB RAM
-
-## Dépannage
-
-### Erreur: "Module not found"
-```bash
-pip install -r requirements.txt
-```
-
-### Erreur: "Out of memory"
-Réduire le nombre d'offres en modifiant `job_recommender.py` :
-```python
-# Dans _create_embeddings()
-self.jobs_df = self.preprocessor.preprocess_jobs_df(df_raw, sample_size=10000)
-```
-
-### Erreur: "Failed to load model"
-Vérifier la connexion internet (téléchargement automatique des modèles HuggingFace)
-
-### CV non parsé correctement
-- Vérifier que le format est supporté (PDF, DOCX, TXT)
-- Certains PDFs complexes peuvent avoir des problèmes d'extraction
-- Essayer de sauvegarder le CV en format texte
-
-## Prochaines Étapes
-
-- [ ] Interface Streamlit complète
-- [ ] Système de feedback utilisateur
-- [ ] Clustering d'offres
-- [ ] Analyse de tendances marché
-- [ ] Export vers Power BI
-- [ ] Déploiement cloud (Azure/AWS)
-
-## License
-
-Projet académique - Tous droits réservés
-
-## Auteur
-
-Développé dans le cadre du projet "Job Intelligent Dashboard" pour l'analyse du marché de l'emploi Data.
-
-## Remerciements
-
-Technologies utilisées :
-- [Sentence-Transformers](https://www.sbert.net/)
-- [FAISS](https://github.com/facebookresearch/faiss)
-- [FastAPI](https://fastapi.tiangolo.com/)
-- [Streamlit](https://streamlit.io/)
+- **Descriptions incomplètes** : Adzuna ne fournit que les 500 premiers caractères. Le classement s'appuie surtout
+  sur le titre et le début de l'annonce. Coller le texte complet (bouton prévu) améliore l'analyse et la lettre.
+- **Évaluations jugées par un LLM**, de la même famille que celui qui classe et rédige. Les notes ont été contrôlées
+  (faits inventés retrouvés), mais une annotation humaine plus large serait plus solide. 3 CV et 8 lettres restent
+  un petit échantillon.
+- **Offres qui changent tous les jours** : les évaluations portent sur les offres du 7 décembre 2026 et ne sont pas
+  rejouables à l'identique sur d'autres offres.
+- **Le score ne connaît ni le lieu, ni la durée, ni la date de début** : ils sont affichés, à vous de trier.

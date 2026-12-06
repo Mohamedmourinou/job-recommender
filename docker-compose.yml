@@ -1,0 +1,38 @@
+services:
+  api:
+    build: .
+    container_name: jobs-api
+    user: "${UID:-1000}:${GID:-1000}"
+    env_file:
+      - path: .env
+        required: false
+    ports:
+      - "8003:8000"
+    volumes:
+      - ./data:/srv/data # SQLite database and daily alerts: stays on your machine
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/health')"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  web:
+    build: ./web
+    container_name: jobs-web
+    depends_on:
+      api:
+        condition: service_healthy
+    ports:
+      - "3003:80"
+
+  # Daily alert, run on demand or from cron: docker compose run --rm alert
+  alert:
+    build: .
+    profiles: [alert]
+    user: "${UID:-1000}:${GID:-1000}"
+    env_file:
+      - path: .env
+        required: false
+    command: ["python", "-m", "jobs.alert"]
+    volumes:
+      - ./data:/srv/data
