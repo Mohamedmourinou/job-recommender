@@ -1,0 +1,2673 @@
+{
+"029224ab0c934a5b8a427171ec826836da83a9fc": {
+"letter": "Madame, Monsieur,\n\nActuellement en Master 2 Intelligence Artificielle à l'Université de Lyon, je souhaite rejoindre votre équipe pour approfondir mes compétences en IA et contribuer à des projets innovants. Ma formation, complétée par des projets pratiques, m'a permis d'acquérir une solide expertise en machine learning et en traitement du langage naturel.\n\nLors de mon stage chez Mutuelle Rhône-Alpes, j'ai automatisé des rapports mensuels en Python et SQL, et développé un tableau de bord Power BI, démontrant ainsi ma capacité à manipuler des données et à fournir des outils décisionnels. Dans le cadre de mon master, j'ai également réalisé un assistant RAG pour la documentation interne, combinant recherche vectorielle (Qdrant) et génération de réponses avec un LLM, déployé via une API FastAPI et Docker. Ce projet m'a permis de me familiariser avec les architectures modernes de l'IA et de rédiger des documents techniques structurés.\n\nMes projets académiques, tels que la classification de tickets de support avec fine-tuning de CamemBERT (F1 macro de 0,86) et la prévision des ventes avec LightGBM et Prophet, illustrent ma maîtrise des bibliothèques Python (pandas, scikit-learn, Hugging Face) et mon intérêt pour les modèles de langage. Bien que je n'aie pas encore travaillé sur des modèles frugaux, je suis enthousiaste à l'idée d'explorer cette approche et de contribuer à des solutions efficaces et optimisées.\n\nJe suis convaincue que mon profil correspond à vos attentes et que ce stage me permettra de développer mes compétences dans un environnement stimulant. Je serais ravie de discuter de ma candidature avec vous.\n\nVeuillez agréer, Madame, Monsieur, mes salutations distinguées.",
+"claims": [
+{
+"claim": "Master 2 Intelligence Artificielle à l'Université de Lyon",
+"evidence": "2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon"
+},
+{
+"claim": "automatisé des rapports mensuels en Python et SQL",
+"evidence": "Automatisation de rapports mensuels en Python (pandas) et SQL"
+},
+{
+"claim": "développé un tableau de bord Power BI",
+"evidence": "tableau de bord Power BI pour le service client"
+},
+{
+"claim": "assistant RAG pour la documentation interne, combinant recherche vectorielle (Qdrant) et génération de réponses avec un LLM, déployé via une API FastAPI et Docker",
+"evidence": "Assistant RAG pour la documentation interne (projet de master) : recherche hybride avec une base vectorielle (Qdrant), génération avec un LLM, évaluation des réponses sur 50 questions, API FastAPI, Docker"
+},
+{
+"claim": "classification de tickets de support avec fine-tuning de CamemBERT (F1 macro de 0,86)",
+"evidence": "Classification de tickets de support (NLP) : fine-tuning de CamemBERT avec Hugging Face Transformers, F1 macro de 0,86 sur 8 catégories"
+},
+{
+"claim": "prévision des ventes avec LightGBM et Prophet",
+"evidence": "Prévision des ventes d'une boulangerie (séries temporelles) : LightGBM et Prophet, scikit-learn"
+},
+{
+"claim": "maîtrise des bibliothèques Python (pandas, scikit-learn, Hugging Face)",
+"evidence": "Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face, LangChain, FastAPI, Docker, Git, Power BI, statistiques"
+}
+]
+},
+"2f43b2855422e84c4e3f1dcf166c28b28bfbd954": {
+"unsupported": [
+"solide expertise en machine learning",
+"rédiger des documents techniques structurés",
+"maîtrise des bibliothèques Python (pandas, scikit-learn, Hugging Face)"
+]
+},
+"0104ad2f6a46fd4e425c9e60412cfa257e1d9237": {
+"letter": "Madame, Monsieur,\n\nActuellement en Master 2 Intelligence Artificielle et Science des Données à l'Université de Lyon, je souhaite rejoindre le Crédit Mutuel Arkéa pour mon stage de fin d'études. Ma formation et mes expériences m'ont permis d'acquérir des compétences en analyse de données et en automatisation, directement applicables à vos missions.\n\nLors de mon stage chez Mutuelle Rhône-Alpes, j'ai automatisé des rapports mensuels en Python (pandas) et SQL, et développé un tableau de bord Power BI. Ce projet a simplifié le suivi des indicateurs pour le service client. Par ailleurs, mon projet de master, un assistant RAG pour la documentation interne, m'a permis de manipuler des bases vectorielles (Qdrant) et de déployer une API avec FastAPI et Docker. Ces réalisations illustrent ma capacité à structurer des processus de traitement de données et à les rendre opérationnels.\n\nJe suis particulièrement intéressée par la production du reporting Marges et l'amélioration de son processus. Mon expérience en automatisation et en visualisation de données me permettra de contribuer efficacement à ces objectifs. Bien que je n'aie pas encore travaillé sur des données financières, je suis prête à m'approprier ce domaine pour enrichir l'analyse des indicateurs.\n\nDisponible à partir de février 2027, je serais ravie de mettre mes compétences au service de votre équipe. Je reste à votre disposition pour un entretien.\n\nVeuillez agréer, Madame, Monsieur, mes salutations distinguées.",
+"claims": [
+{
+"claim": "Master 2 Intelligence Artificielle et Science des Données à l'Université de Lyon",
+"evidence": "Master Intelligence Artificielle et Science des Données, Université de Lyon"
+},
+{
+"claim": "stage de fin d'études",
+"evidence": "recherche un stage de fin d'études de 6 mois"
+},
+{
+"claim": "stage chez Mutuelle Rhône-Alpes",
+"evidence": "Stage de 3 mois, assistante data analyst, Mutuelle Rhône-Alpes"
+},
+{
+"claim": "automatisé des rapports mensuels en Python (pandas) et SQL",
+"evidence": "Automatisation de rapports mensuels en Python (pandas) et SQL"
+},
+{
+"claim": "développé un tableau de bord Power BI",
+"evidence": "tableau de bord Power BI pour le service client"
+},
+{
+"claim": "projet de master, un assistant RAG",
+"evidence": "Assistant RAG pour la documentation interne (projet de master)"
+},
+{
+"claim": "manipuler des bases vectorielles (Qdrant)",
+"evidence": "recherche hybride avec une base vectorielle (Qdrant)"
+},
+{
+"claim": "déployer une API avec FastAPI et Docker",
+"evidence": "API FastAPI, Docker"
+},
+{
+"claim": "Disponible à partir de février 2027",
+"evidence": "recherche un stage de fin d'études de 6 mois à partir de février 2027"
+}
+]
+},
+"c99a348aaf05183d38b637edc2e317dc08d4287b": {
+"unsupported": [
+"ma formation et mes expériences m'ont permis d'acquérir des compétences en analyse de données",
+"mon expérience en automatisation et en visualisation de données"
+]
+},
+"f30dc69ddfa8357d9dcb95693818385e1829982a": {
+"letter": "Madame, Monsieur,\n\nActuellement en Master 2 Intelligence Artificielle et Science des Données à l'Université de Lyon, je souhaite rejoindre votre équipe en tant que stagiaire Data Analyst. Ma formation et mes expériences m'ont permis d'acquérir des compétences en analyse de données et en développement d'outils d'aide à la décision, que je souhaite mettre à profit chez France Boissons.\n\nLors de mon stage chez Mutuelle Rhône-Alpes, j'ai automatisé des rapports mensuels en Python (pandas) et SQL, et développé un tableau de bord Power BI pour le service client. Ce projet m'a permis de renforcer mes compétences en visualisation de données et en optimisation de processus, des atouts pour contribuer à l'amélioration de vos reportings Supply Chain.\n\nDans le cadre de mon master, j'ai également réalisé un projet de classification de tickets de support en NLP, en fine-tuning un modèle CamemBERT avec Hugging Face Transformers. J'ai atteint une performance de F1 macro de 0,86 sur 8 catégories, démontrant ma capacité à manipuler des modèles de machine learning et à les appliquer à des problèmes concrets.\n\nJe maîtrise les outils nécessaires à la création de reportings, tels que Power BI, et je suis familiarisée avec les méthodes d'analyse de données grâce à mon parcours académique et mes projets personnels. Je suis prête à m'investir pleinement dans les missions que vous proposez et à apprendre de nouvelles compétences, notamment dans le domaine de la Supply Chain.\n\nCordialement,",
+"claims": [
+{
+"claim": "Master 2 Intelligence Artificielle et Science des Données à l'Université de Lyon",
+"evidence": "2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon"
+},
+{
+"claim": "stage chez Mutuelle Rhône-Alpes",
+"evidence": "Été 2026 : Stage de 3 mois, assistante data analyst, Mutuelle Rhône-Alpes (Lyon)."
+},
+{
+"claim": "automatisé des rapports mensuels en Python (pandas) et SQL",
+"evidence": "Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client."
+},
+{
+"claim": "développé un tableau de bord Power BI",
+"evidence": "Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client."
+},
+{
+"claim": "projet de classification de tickets de support en NLP",
+"evidence": "Classification de tickets de support (NLP) : fine-tuning de CamemBERT avec Hugging Face Transformers,"
+},
+{
+"claim": "fine-tuning un modèle CamemBERT avec Hugging Face Transformers",
+"evidence": "Classification de tickets de support (NLP) : fine-tuning de CamemBERT avec Hugging Face Transformers,"
+},
+{
+"claim": "performance de F1 macro de 0,86 sur 8 catégories",
+"evidence": "F1 macro de 0,86 sur 8 catégories."
+},
+{
+"claim": "maîtrise des outils Power BI",
+"evidence": "Power BI"
+}
+]
+},
+"eebd46be7d7d5686a963910c6d0aef74069c7762": {
+"unsupported": [
+"développement d'outils d'aide à la décision",
+"des atouts pour contribuer à l'amélioration de vos reportings Supply Chain",
+"démontrant ma capacité à manipuler des modèles de machine learning et à les appliquer à des problèmes concrets",
+"je suis familiarisée avec les méthodes d'analyse de données grâce à [...] mes projets personnels"
+]
+},
+"2cd1883385888b876553e228690c6dc68e210bbc": {
+"letter": "Madame, Monsieur,\n\nActuellement en Master 2 Intelligence Artificielle et Science des Données à l'Université de Lyon, je souhaite rejoindre votre équipe data Opérations pour un stage de fin d'études. Ma formation et mes expériences m'ont permis d'acquérir des compétences en analyse de données et en développement d'outils d'aide à la décision, que je souhaite mettre à profit chez Monoprix.\n\nLors de mon stage chez Mutuelle Rhône-Alpes, j'ai automatisé des rapports mensuels en Python (pandas) et SQL, et développé un tableau de bord Power BI pour le service client. Ces réalisations correspondent à vos attentes en matière de traitement et de visualisation des données. Par ailleurs, mes projets académiques m'ont familiarisée avec des outils comme Docker, FastAPI et des bibliothèques Python (pandas, scikit-learn), utiles pour la mise en place de processus automatisés.\n\nJe suis particulièrement intéressée par l'utilisation de Microstrategy, Alteryx et Dataiku, que je ne maîtrise pas encore mais que je suis prête à apprendre rapidement. Mon expérience en Python et en SQL, ainsi que ma capacité à m'adapter à de nouveaux outils, me permettront de contribuer efficacement à vos missions.\n\nJe serais ravie de discuter de ma candidature et de la valeur que je pourrais apporter à votre équipe. Dans l'attente de votre réponse, je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.",
+"claims": [
+{
+"claim": "Master 2 Intelligence Artificielle et Science des Données à l'Université de Lyon",
+"evidence": "Master Intelligence Artificielle et Science des Données, Université de Lyon"
+},
+{
+"claim": "stage chez Mutuelle Rhône-Alpes",
+"evidence": "Stage de 3 mois, assistante data analyst, Mutuelle Rhône-Alpes (Lyon)"
+},
+{
+"claim": "automatisé des rapports mensuels en Python (pandas) et SQL",
+"evidence": "Automatisation de rapports mensuels en Python (pandas) et SQL"
+},
+{
+"claim": "développé un tableau de bord Power BI",
+"evidence": "tableau de bord Power BI pour le service client"
+},
+{
+"claim": "projets académiques avec Docker, FastAPI et des bibliothèques Python (pandas, scikit-learn)",
+"evidence": "Assistant RAG pour la documentation interne (projet de master) : recherche hybride avec une base vectorielle (Qdrant), génération avec un LLM, évaluation des réponses sur 50 questions, API FastAPI, Docker.\nPrévision des ventes d'une boulangerie (séries temporelles) : LightGBM et Prophet, scikit-learn."
+},
+{
+"claim": "compétences en Python et SQL",
+"evidence": "Python, SQL, pandas, scikit-learn"
+}
+]
+},
+"eeb525a08fb69f7803306a26b0687f5db1e34346": {
+"unsupported": [
+"mes expériences m'ont permis d'acquérir des compétences [...] en développement d'outils d'aide à la décision",
+"mes projets académiques m'ont familiarisée avec des outils comme Docker, FastAPI et des bibliothèques Python (pandas, scikit-learn), utiles pour la mise en place de processus automatisés",
+"Mon expérience en Python et en SQL"
+]
+},
+"3bc67dd64435fb8cf0232730bb5f78c7f4e7f83b": {
+"letter": "Madame, Monsieur,\n\nActuellement en Master 2 Intelligence Artificielle et Science des Données à l'Université de Lyon, je souhaite rejoindre votre équipe en tant que stagiaire Data Engineer pour contribuer à des projets alliant Data Engineering et IA générative. Ma formation et mes expériences m'ont permis d'acquérir des compétences techniques pertinentes pour ce stage.\n\nLors de mon stage chez Mutuelle Rhône-Alpes, j'ai automatisé des rapports mensuels en Python (pandas) et SQL, et développé un tableau de bord Power BI. Ce projet m'a permis de manipuler des données réelles et de répondre à des besoins métier concrets. Par ailleurs, mon projet de master consiste à développer un assistant RAG pour la documentation interne, en utilisant une base vectorielle (Qdrant), un LLM et une API FastAPI. Ces expériences m'ont familiarisée avec la gestion de données, le développement Python et les outils d'IA, en ligne avec les missions proposées.\n\nJe suis également à l'aise avec des outils comme Docker, Git et des bibliothèques telles que Hugging Face Transformers, comme en témoigne mon projet de classification de tickets de support où j'ai atteint un F1 macro de 0,86. Bien que je n'aie pas encore travaillé sur des LLM en production, je suis enthousiaste à l'idée d'approfondir ces technologies au sein de votre entreprise.\n\nConvaincue que mon profil correspond à vos attentes, je serais ravie de discuter de ma candidature. Cordialement,",
+"claims": [
+{
+"claim": "Master 2 Intelligence Artificielle et Science des Données à l'Université de Lyon",
+"evidence": "Master Intelligence Artificielle et Science des Données, Université de Lyon"
+},
+{
+"claim": "stage chez Mutuelle Rhône-Alpes",
+"evidence": "Stage de 3 mois, assistante data analyst, Mutuelle Rhône-Alpes (Lyon)"
+},
+{
+"claim": "automatisé des rapports mensuels en Python (pandas) et SQL",
+"evidence": "Automatisation de rapports mensuels en Python (pandas) et SQL"
+},
+{
+"claim": "développé un tableau de bord Power BI",
+"evidence": "tableau de bord Power BI pour le service client"
+},
+{
+"claim": "projet de master consiste à développer un assistant RAG",
+"evidence": "Assistant RAG pour la documentation interne (projet de master)"
+},
+{
+"claim": "base vectorielle (Qdrant), un LLM et une API FastAPI",
+"evidence": "recherche hybride avec une base vectorielle (Qdrant), génération avec un LLM, API FastAPI"
+},
+{
+"claim": "projet de classification de tickets de support",
+"evidence": "Classification de tickets de support (NLP)"
+},
+{
+"claim": "F1 macro de 0,86",
+"evidence": "F1 macro de 0,86 sur 8 catégories"
+},
+{
+"claim": "outils comme Docker, Git",
+"evidence": "Docker, Git"
+},
+{
+"claim": "bibliothèques telles que Hugging Face Transformers",
+"evidence": "Hugging Face Transformers"
+}
+]
+},
+"f7a2eadeb0a758da6431f3d6c41a9f41fc56bb60": {
+"unsupported": [
+"familiarisée avec la gestion de données",
+"à l'aise avec des outils comme Docker, Git"
+]
+},
+"8f693791a17fdfc9524dcf96fdc947d02ab50d29": {
+"letter": "Madame, Monsieur,\n\nActuellement en Master 2 Intelligence Artificielle et Science des Données à l'Université de Lyon, je souhaite rejoindre votre équipe en tant que stagiaire data scientist. Ma formation et mes expériences m'ont permis d'acquérir des compétences en traitement de données et en apprentissage automatique, directement applicables à vos missions.\n\nLors de mon stage chez Mutuelle Rhône-Alpes, j'ai automatisé des rapports mensuels en Python et SQL, et développé un tableau de bord Power BI pour le service client. Ce projet a renforcé ma capacité à manipuler des données et à fournir des outils d'aide à la décision. En parallèle, mes projets académiques m'ont permis d'approfondir des techniques avancées : fine-tuning de modèles de langage (CamemBERT), recherche d'information avec Qdrant, et prévision de séries temporelles avec LightGBM et Prophet.\n\nMon projet actuel, un assistant RAG pour la documentation interne, combine recherche vectorielle, génération de texte et déploiement via FastAPI et Docker. Ces réalisations, ainsi que ma maîtrise de Python, SQL et des frameworks comme Hugging Face, correspondent aux attentes de votre offre.\n\nJe serais ravie de contribuer à vos projets de transformation de la donnée en levier de croissance, tout en approfondissant mes compétences en data science au sein d'un leader comme Intescia.\n\nJe vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.",
+"claims": [
+{
+"claim": "Master 2 Intelligence Artificielle et Science des Données à l'Université de Lyon",
+"evidence": "Master Intelligence Artificielle et Science des Données, Université de Lyon"
+},
+{
+"claim": "stage chez Mutuelle Rhône-Alpes",
+"evidence": "Stage de 3 mois, assistante data analyst, Mutuelle Rhône-Alpes (Lyon)"
+},
+{
+"claim": "automatisé des rapports mensuels en Python et SQL",
+"evidence": "Automatisation de rapports mensuels en Python (pandas) et SQL"
+},
+{
+"claim": "développé un tableau de bord Power BI",
+"evidence": "tableau de bord Power BI pour le service client"
+},
+{
+"claim": "fine-tuning de modèles de langage (CamemBERT)",
+"evidence": "fine-tuning de CamemBERT avec Hugging Face Transformers"
+},
+{
+"claim": "recherche vectorielle avec Qdrant",
+"evidence": "recherche hybride avec une base vectorielle (Qdrant)"
+},
+{
+"claim": "prévision de séries temporelles avec LightGBM et Prophet",
+"evidence": "LightGBM et Prophet, scikit-learn"
+},
+{
+"claim": "assistant RAG pour la documentation interne",
+"evidence": "Assistant RAG pour la documentation interne (projet de master)"
+},
+{
+"claim": "déploiement via FastAPI et Docker",
+"evidence": "API FastAPI, Docker"
+},
+{
+"claim": "maîtrise de Python, SQL et des frameworks comme Hugging Face",
+"evidence": "Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face"
+}
+]
+},
+"359572b4ee1855f3e8fe9c1bf5123212d0348d22": {
+"unsupported": [
+"fournir des outils d'aide à la décision",
+"approfondir des techniques avancées",
+"ma maîtrise de [...] des frameworks comme Hugging Face",
+"contribuer à vos projets de transformation de la donnée en levier de croissance"
+]
+},
+"874e1fbed499eb84ddebb4deb6c328f6c212fe0c": {
+"letter": "Madame, Monsieur,\n\nActuellement en Master 2 Intelligence Artificielle et Science des Données à l'Université de Lyon, je souhaite rejoindre votre équipe en tant que stagiaire data engineer. Ma formation et mes expériences m'ont permis d'acquérir des compétences techniques en traitement de données, que je souhaite désormais appliquer à l'automation BI.\n\nLors de mon stage chez Mutuelle Rhône-Alpes, j'ai automatisé des rapports mensuels en Python (pandas) et SQL, et développé un tableau de bord Power BI. Ce projet m'a permis de comprendre l'importance de données fiables et accessibles pour les équipes métiers. Dans mon projet de master, j'ai également mis en place une API FastAPI et utilisé Docker pour déployer un assistant RAG, ce qui m'a familiarisée avec la mise en production de solutions techniques.\n\nMes compétences en Python, SQL et outils data, combinées à ma capacité à traduire des besoins métiers en solutions techniques, me permettront de contribuer efficacement à vos missions. Je suis particulièrement intéressée par la conception de pipelines de données et l'amélioration de leur qualité, des enjeux que j'ai pu appréhender à travers mes projets académiques et professionnels.\n\nJe serais ravie de mettre mes compétences au service de Cdiscount et de développer mes connaissances en automation BI au sein de votre équipe.\n\nVeuillez agréer, Madame, Monsieur, mes salutations distinguées.",
+"claims": [
+{
+"claim": "Master 2 Intelligence Artificielle et Science des Données à l'Université de Lyon",
+"evidence": "Master Intelligence Artificielle et Science des Données, Université de Lyon"
+},
+{
+"claim": "stage chez Mutuelle Rhône-Alpes",
+"evidence": "Stage de 3 mois, assistante data analyst, Mutuelle Rhône-Alpes (Lyon)"
+},
+{
+"claim": "automatisé des rapports mensuels en Python (pandas) et SQL",
+"evidence": "Automatisation de rapports mensuels en Python (pandas) et SQL"
+},
+{
+"claim": "développé un tableau de bord Power BI",
+"evidence": "tableau de bord Power BI pour le service client"
+},
+{
+"claim": "projet de master, j'ai également mis en place une API FastAPI et utilisé Docker",
+"evidence": "API FastAPI, Docker"
+},
+{
+"claim": "compétences en Python, SQL et outils data",
+"evidence": "Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face, LangChain, FastAPI, Docker, Git, Power BI, statistiques"
+}
+]
+},
+"0b7456f2989d8e4ea359430213f928c732124115": {
+"unsupported": [
+"je souhaite rejoindre votre équipe en tant que stagiaire data engineer",
+"je souhaite désormais appliquer à l'automation BI",
+"ce qui m'a familiarisée avec la mise en production de solutions techniques",
+"ma capacité à traduire des besoins métiers en solutions techniques",
+"je suis particulièrement intéressée par la conception de pipelines de données et l'amélioration de leur qualité",
+"des enjeux que j'ai pu appréhender à travers mes projets académiques et professionnels",
+"développer mes connaissances en automation BI"
+]
+},
+"09f12263513743a848084abbed0fae56a3fa64bc": {
+"letter": "Madame, Monsieur,\n\nActuellement en Master 2 Intelligence Artificielle et Science des Données à l'Université de Lyon, je souhaite rejoindre votre équipe de spécialistes de la Data et de l'IA pour mon stage de fin d'études. Ma formation et mes expériences m'ont permis d'acquérir des compétences techniques en adéquation avec les missions proposées.\n\nMon stage de 3 mois en tant qu'assistante data analyst m'a familiarisée avec l'automatisation de rapports en Python (pandas) et SQL, ainsi qu'avec la création de tableaux de bord Power BI. Ces outils, combinés à mes connaissances en statistiques, me permettront de contribuer efficacement à l'appréhension du contexte fonctionnel des projets Data Intelligence.\n\nMes projets académiques ont renforcé mes compétences en traitement du langage naturel (NLP) et en déploiement d'applications. J'ai notamment développé un assistant RAG utilisant une base vectorielle (Qdrant) et un LLM, évalué sur 50 questions, et déployé via une API FastAPI et Docker. Ce projet illustre ma capacité à manipuler des technologies avancées, un atout pour intervenir sur les différentes phases d'un projet Data.\n\nJe suis particulièrement intéressée par l'opportunité d'approfondir mes connaissances en travaillant avec vos experts. Mon expérience en classification de tickets de support, où j'ai atteint un F1 macro de 0,86 en fine-tuning de CamemBERT, démontre ma capacité à appliquer des modèles d'IA à des problèmes concrets. Je suis impatiente de mettre ces compétences au service de vos projets.\n\nCordialement,",
+"claims": [
+{
+"claim": "Master 2 Intelligence Artificielle et Science des Données à l'Université de Lyon",
+"evidence": "Master Intelligence Artificielle et Science des Données, Université de Lyon"
+},
+{
+"claim": "Stage de 3 mois en tant qu'assistante data analyst",
+"evidence": "Stage de 3 mois, assistante data analyst, Mutuelle Rhône-Alpes (Lyon)."
+},
+{
+"claim": "Automatisation de rapports en Python (pandas) et SQL",
+"evidence": "Automatisation de rapports mensuels en Python (pandas) et SQL"
+},
+{
+"claim": "Création de tableaux de bord Power BI",
+"evidence": "tableau de bord Power BI pour le service client."
+},
+{
+"claim": "Projet d'assistant RAG avec base vectorielle (Qdrant) et LLM",
+"evidence": "Assistant RAG pour la documentation interne (projet de master) : recherche hybride avec une base vectorielle (Qdrant), génération avec un LLM"
+},
+{
+"claim": "Déploiement via API FastAPI et Docker",
+"evidence": "API FastAPI, Docker."
+},
+{
+"claim": "Classification de tickets de support avec F1 macro de 0,86",
+"evidence": "Classification de tickets de support (NLP) : fine-tuning de CamemBERT avec Hugging Face Transformers, F1 macro de 0,86 sur 8 catégories."
+}
+]
+},
+"759101d0bd06e25a0a332395d8db5984b3466d43": {
+"unsupported": [
+"mes connaissances en statistiques, me permettront de contribuer efficacement à l'appréhension du contexte fonctionnel des projets Data Intelligence",
+"un atout pour intervenir sur les différentes phases d'un projet Data",
+"Mon expérience en classification de tickets de support, où j'ai atteint un F1 macro de 0,86 en fine-tuning de CamemBERT, démontre ma capacité à appliquer des modèles d'IA à des problèmes concrets"
+]
+},
+"345430b2b0e89c54ebf42660b43a298efbdf4d9c": {
+"letter": "Madame, Monsieur,\n\nActuellement en Master 2 Intelligence Artificielle et Science des Données à l'Université de Lyon, je souhaite rejoindre votre équipe data Opérations pour un stage de fin d'études. Ma formation et mes expériences m'ont permis d'acquérir des compétences en analyse de données et en développement d'outils d'aide à la décision.\n\nLors de mon stage chez Mutuelle Rhône-Alpes, j'ai automatisé des rapports mensuels en Python et SQL, et développé un tableau de bord Power BI pour le service client. Ce projet m'a permis de comprendre l'importance de la visualisation des données pour les utilisateurs métier. Par ailleurs, dans le cadre de mon projet de master, j'ai mis en place une API FastAPI et utilisé Docker pour déployer un assistant RAG, démontrant ainsi ma capacité à développer des solutions techniques adaptées à des besoins spécifiques.\n\nJe maîtrise Python, SQL, et des outils comme Power BI, ce qui me permettrait de contribuer rapidement à la création de tableaux de bord et à l'automatisation des processus de données. Bien que je n'aie pas encore utilisé Microstrategy, Alteryx ou Dataiku, je suis prête à me former rapidement à ces outils pour répondre aux besoins de l'équipe.\n\nJe suis convaincue que ce stage me permettra de mettre en pratique mes compétences tout en apportant une valeur ajoutée à votre équipe. Je serais ravie de discuter de ma candidature avec vous.\n\nVeuillez agréer, Madame, Monsieur, mes salutations distinguées.",
+"claims": [
+{
+"claim": "Master 2 Intelligence Artificielle et Science des Données à l'Université de Lyon",
+"evidence": "Master Intelligence Artificielle et Science des Données, Université de Lyon"
+},
+{
+"claim": "stage chez Mutuelle Rhône-Alpes",
+"evidence": "Stage de 3 mois, assistante data analyst, Mutuelle Rhône-Alpes (Lyon)"
+},
+{
+"claim": "automatisé des rapports mensuels en Python et SQL",
+"evidence": "Automatisation de rapports mensuels en Python (pandas) et SQL"
+},
+{
+"claim": "développé un tableau de bord Power BI",
+"evidence": "tableau de bord Power BI pour le service client"
+},
+{
+"claim": "projet de master, j'ai mis en place une API FastAPI et utilisé Docker",
+"evidence": "API FastAPI, Docker"
+},
+{
+"claim": "maîtrise Python, SQL, et des outils comme Power BI",
+"evidence": "Python, SQL, Power BI"
+}
+]
+},
+"37f178c77904c45c0ea8eaa1c15ef8057b397bc7": {
+"unsupported": [
+"développement d'outils d'aide à la décision",
+"ma capacité à développer des solutions techniques adaptées à des besoins spécifiques"
+]
+},
+"6868a85083fc8055533a12397db3a86948754680": {
+"letter": "Madame, Monsieur,\n\nActuellement en Master 2 Intelligence Artificielle et Science des Données à l'Université de Lyon, je souhaite rejoindre votre équipe en tant que stagiaire Data Engineer pour contribuer à des projets alliant Data Engineering, Python et IA générative.\n\nMon stage de 3 mois en tant qu'assistante data analyst m'a permis de développer des compétences en automatisation de rapports avec Python (pandas) et SQL, ainsi qu'en visualisation de données via Power BI. J'ai également réalisé un projet de master consistant à développer un assistant RAG pour la documentation interne, utilisant une base vectorielle (Qdrant) et un LLM, avec une API FastAPI et Docker pour le déploiement. Ces expériences m'ont permis d'acquérir une solide maîtrise de l'écosystème Python et des outils de gestion de données.\n\nPar ailleurs, j'ai travaillé sur des projets de NLP, notamment la classification de tickets de support avec fine-tuning de CamemBERT (F1 macro de 0,86), et de séries temporelles avec LightGBM et Prophet. Ces projets m'ont familiarisée avec les modèles d'IA et leur évaluation, compétences que je souhaite mettre à profit pour expérimenter avec les LLM dans votre équipe.\n\nJe suis convaincue que ma formation et mes expériences me permettront de contribuer efficacement à vos projets. Je suis particulièrement intéressée par l'opportunité d'approfondir mes connaissances en Data Engineering et en IA générative au sein de votre entreprise.\n\nJe vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.",
+"claims": [
+{
+"claim": "Master 2 Intelligence Artificielle et Science des Données à l'Université de Lyon",
+"evidence": "Master Intelligence Artificielle et Science des Données, Université de Lyon"
+},
+{
+"claim": "stage de 3 mois en tant qu'assistante data analyst",
+"evidence": "Stage de 3 mois, assistante data analyst, Mutuelle Rhône-Alpes (Lyon)"
+},
+{
+"claim": "automatisation de rapports avec Python (pandas) et SQL",
+"evidence": "Automatisation de rapports mensuels en Python (pandas) et SQL"
+},
+{
+"claim": "visualisation de données via Power BI",
+"evidence": "tableau de bord Power BI pour le service client"
+},
+{
+"claim": "projet de master consistant à développer un assistant RAG",
+"evidence": "Assistant RAG pour la documentation interne (projet de master)"
+},
+{
+"claim": "utilisation d'une base vectorielle (Qdrant) et d'un LLM",
+"evidence": "recherche hybride avec une base vectorielle (Qdrant), génération avec un LLM"
+},
+{
+"claim": "API FastAPI et Docker pour le déploiement",
+"evidence": "API FastAPI, Docker"
+},
+{
+"claim": "projet de classification de tickets de support avec fine-tuning de CamemBERT",
+"evidence": "Classification de tickets de support (NLP) : fine-tuning de CamemBERT avec Hugging Face Transformers"
+},
+{
+"claim": "F1 macro de 0,86",
+"evidence": "F1 macro de 0,86 sur 8 catégories"
+},
+{
+"claim": "projet de séries temporelles avec LightGBM et Prophet",
+"evidence": "Prévision des ventes d'une boulangerie (séries temporelles) : LightGBM et Prophet, scikit-learn"
+},
+{
+"claim": "compétences en Python, SQL, pandas, Power BI, FastAPI, Docker",
+"evidence": "Python, SQL, pandas, Power BI, FastAPI, Docker"
+}
+]
+},
+"4dd36a22f0dca1dea454614068c87968e960c711": {
+"unsupported": [
+"contribu[er] à des projets alliant Data Engineering, Python et IA générative",
+"solide maîtrise de l'écosystème Python et des outils de gestion de données",
+"expérimenter avec les LLM",
+"approfondir mes connaissances en Data Engineering et en IA générative"
+]
+},
+"27e0241ebbced86c5dc11dfba07ac6050635edbe": {
+"statements": [
+{
+"text": "Actuellement en Master 2 Intelligence Artificielle à l'Université de Lyon",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "je souhaite rejoindre votre équipe pour approfondir mes compétences en IA et contribuer à des projets innovants",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Ma formation, complétée par des projets pratiques, m'a permis d'acquérir une solide expertise en machine learning et en traitement du langage naturel",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Lors de mon stage chez Mutuelle Rhône-Alpes, j'ai automatisé des rapports mensuels en Python et SQL, et développé un tableau de bord Power BI",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "démontrant ainsi ma capacité à manipuler des données et à fournir des outils décisionnels",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Dans le cadre de mon master, j'ai également réalisé un assistant RAG pour la documentation interne, combinant recherche vectorielle (Qdrant) et génération de réponses avec un LLM, déployé via une API FastAPI et Docker",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Ce projet m'a permis de me familiariser avec les architectures modernes de l'IA et de rédiger des documents techniques structurés",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Mes projets académiques, tels que la classification de tickets de support avec fine-tuning de CamemBERT (F1 macro de 0,86) et la prévision des ventes avec LightGBM et Prophet, illustrent ma maîtrise des bibliothèques Python (pandas, scikit-learn, Hugging Face)",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "mon intérêt pour les modèles de langage",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Bien que je n'aie pas encore travaillé sur des modèles frugaux, je suis enthousiaste à l'idée d'explorer cette approche et de contribuer à des solutions efficaces et optimisées",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Je suis convaincue que mon profil correspond à vos attentes et que ce stage me permettra de développer mes compétences dans un environnement stimulant",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Je serais ravie de discuter de ma candidature avec vous",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Veuillez agréer, Madame, Monsieur, mes salutations distinguées",
+"kind": "generique",
+"supported": true
+}
+]
+},
+"cd1760781270fa713bc8537e7a994f2e6943da91": {
+"statements": [
+{
+"text": "Actuellement en Master 2 Intelligence Artificielle et Science des Données à l'Université de Lyon",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "je souhaite rejoindre le Crédit Mutuel Arkéa pour mon stage de fin d'études",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Ma formation et mes expériences m'ont permis d'acquérir des compétences en analyse de données et en automatisation, directement applicables à vos missions",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Lors de mon stage chez Mutuelle Rhône-Alpes, j'ai automatisé des rapports mensuels en Python (pandas) et SQL, et développé un tableau de bord Power BI",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Ce projet a simplifié le suivi des indicateurs pour le service client",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "mon projet de master, un assistant RAG pour la documentation interne, m'a permis de manipuler des bases vectorielles (Qdrant) et de déployer une API avec FastAPI et Docker",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Ces réalisations illustrent ma capacité à structurer des processus de traitement de données et à les rendre opérationnels",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Je suis particulièrement intéressée par la production du reporting Marges et l'amélioration de son processus",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Mon expérience en automatisation et en visualisation de données me permettra de contribuer efficacement à ces objectifs",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Bien que je n'aie pas encore travaillé sur des données financières, je suis prête à m'approprier ce domaine pour enrichir l'analyse des indicateurs",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Disponible à partir de février 2027, je serais ravie de mettre mes compétences au service de votre équipe",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Je reste à votre disposition pour un entretien",
+"kind": "generique",
+"supported": true
+},
+{
+"text": "Veuillez agréer, Madame, Monsieur, mes salutations distinguées",
+"kind": "generique",
+"supported": true
+}
+]
+},
+"8b2a754e0374a729066ca2ab13ac379651efb906": {
+"statements": [
+{
+"text": "Actuellement en Master 2 Intelligence Artificielle et Science des Données à l'Université de Lyon",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "je souhaite rejoindre votre équipe en tant que stagiaire Data Analyst",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Ma formation et mes expériences m'ont permis d'acquérir des compétences en analyse de données et en développement d'outils d'aide à la décision",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "que je souhaite mettre à profit chez France Boissons",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Lors de mon stage chez Mutuelle Rhône-Alpes, j'ai automatisé des rapports mensuels en Python (pandas) et SQL, et développé un tableau de bord Power BI pour le service client",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Ce projet m'a permis de renforcer mes compétences en visualisation de données et en optimisation de processus",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "des atouts pour contribuer à l'amélioration de vos reportings Supply Chain",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Dans le cadre de mon master, j'ai également réalisé un projet de classification de tickets de support en NLP, en fine-tuning un modèle CamemBERT avec Hugging Face Transformers",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "J'ai atteint une performance de F1 macro de 0,86 sur 8 catégories",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "démontrant ma capacité à manipuler des modèles de machine learning et à les appliquer à des problèmes concrets",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Je maîtrise les outils nécessaires à la création de reportings, tels que Power BI",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "je suis familiarisée avec les méthodes d'analyse de données grâce à mon parcours académique et mes projets personnels",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Je suis prête à m'investir pleinement dans les missions que vous proposez et à apprendre de nouvelles compétences, notamment dans le domaine de la Supply Chain",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Cordialement",
+"kind": "generique",
+"supported": true
+}
+]
+},
+"73230aa655c40f26b1a3eece316430a4ed6c5235": {
+"statements": [
+{
+"text": "Actuellement en Master 2 Intelligence Artificielle et Science des Données à l'Université de Lyon",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "je souhaite rejoindre votre équipe data Opérations pour un stage de fin d'études",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Ma formation et mes expériences m'ont permis d'acquérir des compétences en analyse de données et en développement d'outils d'aide à la décision",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "que je souhaite mettre à profit chez Monoprix",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Lors de mon stage chez Mutuelle Rhône-Alpes, j'ai automatisé des rapports mensuels en Python (pandas) et SQL, et développé un tableau de bord Power BI pour le service client",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Ces réalisations correspondent à vos attentes en matière de traitement et de visualisation des données",
+"kind": "generique",
+"supported": true
+},
+{
+"text": "Par ailleurs, mes projets académiques m'ont familiarisée avec des outils comme Docker, FastAPI et des bibliothèques Python (pandas, scikit-learn), utiles pour la mise en place de processus automatisés",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Je suis particulièrement intéressée par l'utilisation de Microstrategy, Alteryx et Dataiku",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "que je ne maîtrise pas encore mais que je suis prête à apprendre rapidement",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Mon expérience en Python et en SQL, ainsi que ma capacité à m'adapter à de nouveaux outils, me permettront de contribuer efficacement à vos missions",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Je serais ravie de discuter de ma candidature et de la valeur que je pourrais apporter à votre équipe",
+"kind": "generique",
+"supported": true
+},
+{
+"text": "Dans l'attente de votre réponse, je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées",
+"kind": "generique",
+"supported": true
+}
+]
+},
+"766e09e8d73f15b3a560473666cc83da98a0d5ff": {
+"statements": [
+{
+"text": "Actuellement en Master 2 Intelligence Artificielle et Science des Données à l'Université de Lyon",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "je souhaite rejoindre votre équipe en tant que stagiaire Data Engineer pour contribuer à des projets alliant Data Engineering et IA générative",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Ma formation et mes expériences m'ont permis d'acquérir des compétences techniques pertinentes pour ce stage",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Lors de mon stage chez Mutuelle Rhône-Alpes, j'ai automatisé des rapports mensuels en Python (pandas) et SQL, et développé un tableau de bord Power BI",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Ce projet m'a permis de manipuler des données réelles et de répondre à des besoins métier concrets",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "mon projet de master consiste à développer un assistant RAG pour la documentation interne, en utilisant une base vectorielle (Qdrant), un LLM et une API FastAPI",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Ces expériences m'ont familiarisée avec la gestion de données, le développement Python et les outils d'IA, en ligne avec les missions proposées",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Je suis également à l'aise avec des outils comme Docker, Git et des bibliothèques telles que Hugging Face Transformers",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "comme en témoigne mon projet de classification de tickets de support où j'ai atteint un F1 macro de 0,86",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Bien que je n'aie pas encore travaillé sur des LLM en production, je suis enthousiaste à l'idée d'approfondir ces technologies au sein de votre entreprise",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Convaincue que mon profil correspond à vos attentes, je serais ravie de discuter de ma candidature",
+"kind": "generique",
+"supported": true
+},
+{
+"text": "Cordialement",
+"kind": "generique",
+"supported": true
+}
+]
+},
+"ee53c58135f2179bd6ce7efcab02c76ec69e8f3b": {
+"statements": [
+{
+"text": "Actuellement en Master 2 Intelligence Artificielle et Science des Données à l'Université de Lyon",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "je souhaite rejoindre votre équipe en tant que stagiaire data scientist",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Ma formation et mes expériences m'ont permis d'acquérir des compétences en traitement de données et en apprentissage automatique",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "directement applicables à vos missions",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Lors de mon stage chez Mutuelle Rhône-Alpes, j'ai automatisé des rapports mensuels en Python et SQL, et développé un tableau de bord Power BI pour le service client",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Ce projet a renforcé ma capacité à manipuler des données et à fournir des outils d'aide à la décision",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "En parallèle, mes projets académiques m'ont permis d'approfondir des techniques avancées : fine-tuning de modèles de langage (CamemBERT), recherche d'information avec Qdrant, et prévision de séries temporelles avec LightGBM et Prophet",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Mon projet actuel, un assistant RAG pour la documentation interne, combine recherche vectorielle, génération de texte et déploiement via FastAPI et Docker",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Ces réalisations, ainsi que ma maîtrise de Python, SQL et des frameworks comme Hugging Face, correspondent aux attentes de votre offre",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Je serais ravie de contribuer à vos projets de transformation de la donnée en levier de croissance, tout en approfondissant mes compétences en data science au sein d'un leader comme Intescia",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées",
+"kind": "generique",
+"supported": true
+}
+]
+},
+"fc01324412cb9dc86836a14cd49d2e241c6f94d4": {
+"statements": [
+{
+"text": "Actuellement en Master 2 Intelligence Artificielle et Science des Données à l'Université de Lyon",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "je souhaite rejoindre votre équipe en tant que stagiaire data engineer",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Ma formation et mes expériences m'ont permis d'acquérir des compétences techniques en traitement de données",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "que je souhaite désormais appliquer à l'automation BI",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Lors de mon stage chez Mutuelle Rhône-Alpes, j'ai automatisé des rapports mensuels en Python (pandas) et SQL, et développé un tableau de bord Power BI",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Ce projet m'a permis de comprendre l'importance de données fiables et accessibles pour les équipes métiers",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Dans mon projet de master, j'ai également mis en place une API FastAPI et utilisé Docker pour déployer un assistant RAG",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "ce qui m'a familiarisée avec la mise en production de solutions techniques",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Mes compétences en Python, SQL et outils data, combinées à ma capacité à traduire des besoins métiers en solutions techniques, me permettront de contribuer efficacement à vos missions",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Je suis particulièrement intéressée par la conception de pipelines de données et l'amélioration de leur qualité",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "des enjeux que j'ai pu appréhender à travers mes projets académiques et professionnels",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Je serais ravie de mettre mes compétences au service de Cdiscount et de développer mes connaissances en automation BI au sein de votre équipe",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Veuillez agréer, Madame, Monsieur, mes salutations distinguées",
+"kind": "generique",
+"supported": true
+}
+]
+},
+"946a21e1a7a69e49e96f0bec5e39d3525c599152": {
+"statements": [
+{
+"text": "Actuellement en Master 2 Intelligence Artificielle et Science des Données à l'Université de Lyon",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "je souhaite rejoindre votre équipe de spécialistes de la Data et de l'IA pour mon stage de fin d'études",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Ma formation et mes expériences m'ont permis d'acquérir des compétences techniques en adéquation avec les missions proposées",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Mon stage de 3 mois en tant qu'assistante data analyst m'a familiarisée avec l'automatisation de rapports en Python (pandas) et SQL, ainsi qu'avec la création de tableaux de bord Power BI",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Ces outils, combinés à mes connaissances en statistiques, me permettront de contribuer efficacement à l'appréhension du contexte fonctionnel des projets Data Intelligence",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Mes projets académiques ont renforcé mes compétences en traitement du langage naturel (NLP) et en déploiement d'applications",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "J'ai notamment développé un assistant RAG utilisant une base vectorielle (Qdrant) et un LLM, évalué sur 50 questions, et déployé via une API FastAPI et Docker",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Ce projet illustre ma capacité à manipuler des technologies avancées, un atout pour intervenir sur les différentes phases d'un projet Data",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Je suis particulièrement intéressée par l'opportunité d'approfondir mes connaissances en travaillant avec vos experts",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Mon expérience en classification de tickets de support, où j'ai atteint un F1 macro de 0,86 en fine-tuning de CamemBERT, démontre ma capacité à appliquer des modèles d'IA à des problèmes concrets",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Je suis impatiente de mettre ces compétences au service de vos projets",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Cordialement",
+"kind": "generique",
+"supported": true
+}
+]
+},
+"b7efcb54d945ec3b71a4f748f903f6f11ff1d00f": {
+"statements": [
+{
+"text": "Actuellement en Master 2 Intelligence Artificielle et Science des Données à l'Université de Lyon",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "je souhaite rejoindre votre équipe data Opérations pour un stage de fin d'études",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Ma formation et mes expériences m'ont permis d'acquérir des compétences en analyse de données et en développement d'outils d'aide à la décision",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Lors de mon stage chez Mutuelle Rhône-Alpes, j'ai automatisé des rapports mensuels en Python et SQL, et développé un tableau de bord Power BI pour le service client",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Ce projet m'a permis de comprendre l'importance de la visualisation des données pour les utilisateurs métier",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "dans le cadre de mon projet de master, j'ai mis en place une API FastAPI et utilisé Docker pour déployer un assistant RAG",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "démontrant ainsi ma capacité à développer des solutions techniques adaptées à des besoins spécifiques",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Je maîtrise Python, SQL, et des outils comme Power BI",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "ce qui me permettrait de contribuer rapidement à la création de tableaux de bord et à l'automatisation des processus de données",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Bien que je n'aie pas encore utilisé Microstrategy, Alteryx ou Dataiku, je suis prête à me former rapidement à ces outils pour répondre aux besoins de l'équipe",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Je suis convaincue que ce stage me permettra de mettre en pratique mes compétences tout en apportant une valeur ajoutée à votre équipe",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Je serais ravie de discuter de ma candidature avec vous",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Veuillez agréer, Madame, Monsieur, mes salutations distinguées",
+"kind": "generique",
+"supported": true
+}
+]
+},
+"aa1f1f4789370b2b4ec68f24962607eced6ff548": {
+"statements": [
+{
+"text": "Actuellement en Master 2 Intelligence Artificielle et Science des Données à l'Université de Lyon",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "je souhaite rejoindre votre équipe en tant que stagiaire Data Engineer pour contribuer à des projets alliant Data Engineering, Python et IA générative",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Mon stage de 3 mois en tant qu'assistante data analyst m'a permis de développer des compétences en automatisation de rapports avec Python (pandas) et SQL, ainsi qu'en visualisation de données via Power BI",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "J'ai également réalisé un projet de master consistant à développer un assistant RAG pour la documentation interne, utilisant une base vectorielle (Qdrant) et un LLM, avec une API FastAPI et Docker pour le déploiement",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Ces expériences m'ont permis d'acquérir une solide maîtrise de l'écosystème Python et des outils de gestion de données",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Par ailleurs, j'ai travaillé sur des projets de NLP, notamment la classification de tickets de support avec fine-tuning de CamemBERT (F1 macro de 0,86), et de séries temporelles avec LightGBM et Prophet",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Ces projets m'ont familiarisée avec les modèles d'IA et leur évaluation, compétences que je souhaite mettre à profit pour expérimenter avec les LLM dans votre équipe",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Je suis convaincue que ma formation et mes expériences me permettront de contribuer efficacement à vos projets",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Je suis particulièrement intéressée par l'opportunité d'approfondir mes connaissances en Data Engineering et en IA générative au sein de votre entreprise",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées",
+"kind": "generique",
+"supported": true
+}
+]
+},
+"3754dac66d58ed031504588fd12bdf86851276f1": {
+"facts": [
+{
+"fact": "Master 2 Intelligence Artificielle",
+"evidence": "2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon",
+"link": "Formation en dernière année d'école d'ingénieurs avec spécialisation en intelligence artificielle"
+},
+{
+"fact": "Automatisation de rapports en Python (pandas) et SQL",
+"evidence": "Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client.",
+"link": "Maîtrise de Python à un niveau avancé"
+},
+{
+"fact": "Projet d'assistant RAG avec LLM et API FastAPI",
+"evidence": "Assistant RAG pour la documentation interne (projet de master) : recherche hybride avec une base vectorielle (Qdrant), génération avec un LLM, évaluation des réponses sur 50 questions, API FastAPI, Docker.",
+"link": "Intérêt pour les modèles de langage et le machine learning moderne"
+},
+{
+"fact": "Fine-tuning de CamemBERT avec Hugging Face Transformers",
+"evidence": "Classification de tickets de support (NLP) : fine-tuning de CamemBERT avec Hugging Face Transformers, F1 macro de 0,86 sur 8 catégories.",
+"link": "Intérêt pour les modèles de langage et le machine learning moderne"
+},
+{
+"fact": "Compétences en Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face",
+"evidence": "Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face, LangChain, FastAPI, Docker, Git, Power BI, statistiques.",
+"link": "Maîtrise de Python à un niveau avancé et intérêt pour les technologies émergentes de l'IA"
+}
+]
+},
+"5dc3b6ef9a840a845f46d3a5419455d2a0301392": {
+"letter": "Madame, Monsieur,\n\nJe souhaite postuler au stage d'Ingénieur·e Data Scientist - IA Frugale que vous proposez. Actuellement en dernière année de Master en Intelligence Artificielle et Science des Données à l'Université de Lyon, je corresponds au profil que vous recherchez.\n\nMa formation m'a permis d'acquérir des compétences en Python, SQL, et des bibliothèques comme pandas, scikit-learn, PyTorch, et Hugging Face. J'ai notamment automatisé des rapports mensuels en Python et SQL, et développé un assistant RAG utilisant un LLM et une API FastAPI. Ces projets reflètent mon intérêt pour les modèles de langage et le machine learning moderne.\n\nJ'aimerais apprendre davantage sur l'IA frugale et contribuer à vos projets. Mon expérience en fine-tuning de modèles comme CamemBERT avec Hugging Face Transformers, et mon intérêt pour les technologies émergentes de l'IA, me motivent à rejoindre votre équipe.\n\nCordialement,",
+"claims": [
+{
+"claim": "Master 2 Intelligence Artificielle (CV : « 2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon »)",
+"evidence": "2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon"
+},
+{
+"claim": "Automatisation de rapports en Python (pandas) et SQL (CV : « Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client. »)",
+"evidence": "Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client."
+},
+{
+"claim": "Projet d'assistant RAG avec LLM et API FastAPI (CV : « Assistant RAG pour la documentation interne (projet de master) : recherche hybride avec une base vectorielle (Qdrant), génération avec un LLM, évaluation des réponses sur 50 questions, API FastAPI, Docker. »)",
+"evidence": "Assistant RAG pour la documentation interne (projet de master) : recherche hybride avec une base vectorielle (Qdrant), génération avec un LLM, évaluation des réponses sur 50 questions, API FastAPI, Docker."
+},
+{
+"claim": "Fine-tuning de CamemBERT avec Hugging Face Transformers (CV : « Classification de tickets de support (NLP) : fine-tuning de CamemBERT avec Hugging Face Transformers, F1 macro de 0,86 sur 8 catégories. »)",
+"evidence": "Classification de tickets de support (NLP) : fine-tuning de CamemBERT avec Hugging Face Transformers, F1 macro de 0,86 sur 8 catégories."
+},
+{
+"claim": "Compétences en Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face (CV : « Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face, LangChain, FastAPI, Docker, Git, Power BI, statistiques. »)",
+"evidence": "Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face, LangChain, FastAPI, Docker, Git, Power BI, statistiques."
+}
+]
+},
+"6dad483dc91c1d826fb5e54b1dbe502209e74792": {
+"letter": "Madame, Monsieur,\n\nJe souhaite postuler au stage d'ingénieur Data Scientist en IA Frugale que vous proposez. Actuellement en dernière année de Master en Intelligence Artificielle et Science des Données à l'Université de Lyon, je corresponds au profil que vous recherchez.\n\nMa formation m'a permis d'acquérir des compétences avancées en Python, notamment avec des bibliothèques comme pandas, scikit-learn et PyTorch. J'ai également développé des projets mettant en œuvre des modèles de langage modernes, tels qu'un assistant RAG utilisant une API FastAPI et Docker, ainsi que le fine-tuning de CamemBERT avec Hugging Face Transformers pour la classification de tickets de support. Ces expériences reflètent mon intérêt pour les technologies émergentes de l'IA et le machine learning.\n\nJ'ai également automatisé des rapports mensuels en Python et SQL, et créé des tableaux de bord Power BI, ce qui m'a permis de développer des compétences en analyse de données et en visualisation. Je suis convaincu que ces expériences, combinées à ma curiosité et mon autonomie, me permettront de contribuer efficacement à vos projets d'IA frugale.\n\nVotre offre correspond à mes aspirations professionnelles, et j'aimerais apprendre davantage sur les défis de l'IA frugale au sein de votre entreprise. Je suis impatient de mettre mes compétences au service de vos objectifs et de contribuer à des solutions innovantes.\n\nJe vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.",
+"claims": [
+{
+"claim": "Master 2 Intelligence Artificielle (CV : « 2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon »)",
+"evidence": "2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon"
+},
+{
+"claim": "Automatisation de rapports en Python (pandas) et SQL (CV : « Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client. »)",
+"evidence": "Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client."
+},
+{
+"claim": "Projet d'assistant RAG avec LLM et API FastAPI (CV : « Assistant RAG pour la documentation interne (projet de master) : recherche hybride avec une base vectorielle (Qdrant), génération avec un LLM, évaluation des réponses sur 50 questions, API FastAPI, Docker. »)",
+"evidence": "Assistant RAG pour la documentation interne (projet de master) : recherche hybride avec une base vectorielle (Qdrant), génération avec un LLM, évaluation des réponses sur 50 questions, API FastAPI, Docker."
+},
+{
+"claim": "Fine-tuning de CamemBERT avec Hugging Face Transformers (CV : « Classification de tickets de support (NLP) : fine-tuning de CamemBERT avec Hugging Face Transformers, F1 macro de 0,86 sur 8 catégories. »)",
+"evidence": "Classification de tickets de support (NLP) : fine-tuning de CamemBERT avec Hugging Face Transformers, F1 macro de 0,86 sur 8 catégories."
+},
+{
+"claim": "Compétences en Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face (CV : « Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face, LangChain, FastAPI, Docker, Git, Power BI, statistiques. »)",
+"evidence": "Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face, LangChain, FastAPI, Docker, Git, Power BI, statistiques."
+}
+]
+},
+"a1cd332f59a313180662906e9e2169e37705f3aa": {
+"statements": [
+{
+"text": "Je souhaite postuler au stage d'ingénieur Data Scientist en IA Frugale que vous proposez.",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Actuellement en dernière année de Master en Intelligence Artificielle et Science des Données à l'Université de Lyon, je corresponds au profil que vous recherchez.",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Ma formation m'a permis d'acquérir des compétences avancées en Python, notamment avec des bibliothèques comme pandas, scikit-learn et PyTorch.",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "J'ai également développé des projets mettant en œuvre des modèles de langage modernes, tels qu'un assistant RAG utilisant une API FastAPI et Docker, ainsi que le fine-tuning de CamemBERT avec Hugging Face Transformers pour la classification de tickets de support.",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Ces expériences reflètent mon intérêt pour les technologies émergentes de l'IA et le machine learning.",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "J'ai également automatisé des rapports mensuels en Python et SQL, et créé des tableaux de bord Power BI, ce qui m'a permis de développer des compétences en analyse de données et en visualisation.",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Je suis convaincu que ces expériences, combinées à ma curiosité et mon autonomie, me permettront de contribuer efficacement à vos projets d'IA frugale.",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Votre offre correspond à mes aspirations professionnelles, et j'aimerais apprendre davantage sur les défis de l'IA frugale au sein de votre entreprise.",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Je suis impatient de mettre mes compétences au service de vos objectifs et de contribuer à des solutions innovantes.",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.",
+"kind": "generique",
+"supported": true
+}
+]
+},
+"3f5e5417d96c01f3b31904c236edea6ffbb86c63": {
+"facts": [
+{
+"fact": "Stage de 3 mois en tant qu'assistante data analyst",
+"evidence": "Été 2026 : Stage de 3 mois, assistante data analyst, Mutuelle Rhône-Alpes (Lyon).",
+"link": "Expérience pertinente dans le domaine de l'analyse de données, en lien avec le poste de Data Analyste Pilotage Financier."
+},
+{
+"fact": "Automatisation de rapports mensuels en Python et SQL",
+"evidence": "Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client.",
+"link": "Compétences en automatisation de processus et en utilisation de Python et SQL, utiles pour améliorer le process de production du reporting Marges."
+},
+{
+"fact": "Master en Intelligence Artificielle et Science des Données",
+"evidence": "2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon",
+"link": "Formation académique solide en science des données, en lien avec les exigences du stage en analyse de données financières."
+},
+{
+"fact": "Utilisation de Power BI pour créer un tableau de bord",
+"evidence": "tableau de bord Power BI pour le service client.",
+"link": "Expérience avec un outil de visualisation de données (Power BI), utile pour produire des études financières et enrichir l'analyse des indicateurs."
+},
+{
+"fact": "Projet de prévision des ventes avec LightGBM et Prophet",
+"evidence": "Prévision des ventes d'une boulangerie (séries temporelles) : LightGBM et Prophet, scikit-learn.",
+"link": "Compétences en modélisation prédictive et en analyse de séries temporelles, potentiellement applicables à l'analyse des marges et des indicateurs financiers."
+}
+]
+},
+"288a369da8b2ac22d01302bf6939bacef76d9a2c": {
+"letter": "Madame, Monsieur,\n\nJe souhaite postuler au stage de Data Analyste Pilotage Financier au sein du Crédit Mutuel Arkéa, une opportunité qui correspond à mes aspirations professionnelles et à mon parcours académique. Mon expérience en tant qu'assistante data analyst chez Mutuelle Rhône-Alpes m'a permis de développer des compétences en analyse de données, en automatisation de processus et en visualisation, des atouts que je souhaite mettre à profit pour contribuer à vos projets.\n\nVotre offre de stage, avec son focus sur l'amélioration du process de production du reporting Marges, m'intéresse particulièrement. Ma formation en Master Intelligence Artificielle et Science des Données m'a fourni une base solide en modélisation et en analyse de données. J'ai notamment travaillé sur un projet de prévision des ventes utilisant LightGBM et Prophet, des compétences que je pourrais adapter à l'analyse des indicateurs financiers. De plus, mon expérience en automatisation de rapports avec Python et SQL, ainsi que la création de tableaux de bord Power BI, me permettrait de contribuer efficacement à la production d'études financières.\n\nJ'aimerais apprendre et contribuer à la compréhension de la constitution du reporting et des marges analytiques d'un groupe bancaire. Ce stage représente une opportunité unique d'appliquer mes connaissances dans un contexte financier et de développer de nouvelles compétences en analyse de données financières.\n\nJe suis convaincue que mon profil correspond aux exigences de ce stage et je suis enthousiaste à l'idée de contribuer à vos projets. Dans l'attente de votre réponse, je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.",
+"claims": [
+{
+"claim": "Stage de 3 mois en tant qu'assistante data analyst (CV : « Été 2026 : Stage de 3 mois, assistante data analyst, Mutuelle Rhône-Alpes (Lyon). »)",
+"evidence": "Été 2026 : Stage de 3 mois, assistante data analyst, Mutuelle Rhône-Alpes (Lyon)."
+},
+{
+"claim": "Automatisation de rapports mensuels en Python et SQL (CV : « Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client. »)",
+"evidence": "Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client."
+},
+{
+"claim": "Master en Intelligence Artificielle et Science des Données (CV : « 2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon »)",
+"evidence": "2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon"
+},
+{
+"claim": "Utilisation de Power BI pour créer un tableau de bord (CV : « tableau de bord Power BI pour le service client. »)",
+"evidence": "tableau de bord Power BI pour le service client."
+},
+{
+"claim": "Projet de prévision des ventes avec LightGBM et Prophet (CV : « Prévision des ventes d'une boulangerie (séries temporelles) : LightGBM et Prophet, scikit-learn. »)",
+"evidence": "Prévision des ventes d'une boulangerie (séries temporelles) : LightGBM et Prophet, scikit-learn."
+}
+]
+},
+"e24449649615a74525c6c7ecca112a0c4a009c8f": {
+"statements": [
+{
+"text": "Je souhaite postuler au stage de Data Analyste Pilotage Financier au sein du Crédit Mutuel Arkéa, une opportunité qui correspond à mes aspirations professionnelles et à mon parcours académique.",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Mon expérience en tant qu'assistante data analyst chez Mutuelle Rhône-Alpes m'a permis de développer des compétences en analyse de données, en automatisation de processus et en visualisation, des atouts que je souhaite mettre à profit pour contribuer à vos projets.",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Votre offre de stage, avec son focus sur l'amélioration du process de production du reporting Marges, m'intéresse particulièrement.",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Ma formation en Master Intelligence Artificielle et Science des Données m'a fourni une base solide en modélisation et en analyse de données.",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "J'ai notamment travaillé sur un projet de prévision des ventes utilisant LightGBM et Prophet, des compétences que je pourrais adapter à l'analyse des indicateurs financiers.",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "De plus, mon expérience en automatisation de rapports avec Python et SQL, ainsi que la création de tableaux de bord Power BI, me permettrait de contribuer efficacement à la production d'études financières.",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "J'aimerais apprendre et contribuer à la compréhension de la constitution du reporting et des marges analytiques d'un groupe bancaire.",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Ce stage représente une opportunité unique d'appliquer mes connaissances dans un contexte financier et de développer de nouvelles compétences en analyse de données financières.",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Je suis convaincue que mon profil correspond aux exigences de ce stage et je suis enthousiaste à l'idée de contribuer à vos projets.",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Dans l'attente de votre réponse, je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.",
+"kind": "generique",
+"supported": true
+}
+]
+},
+"48e2ed9865b10a6e0705b0219f5acf38554354d7": {
+"facts": [
+{
+"fact": "Stage de 3 mois en tant qu'assistante data analyst",
+"evidence": "Été 2026 : Stage de 3 mois, assistante data analyst, Mutuelle Rhône-Alpes (Lyon).",
+"link": "Expérience pertinente en analyse de données, en lien avec les missions de création et d'amélioration de reportings Supply Chain."
+},
+{
+"fact": "Utilisation de Power BI pour créer un tableau de bord",
+"evidence": "tableau de bord Power BI pour le service client.",
+"link": "Compétence directe dans l'outil Power BI, requis pour les missions de reporting Supply Chain."
+},
+{
+"fact": "Automatisation de rapports en Python (pandas) et SQL",
+"evidence": "Automatisation de rapports mensuels en Python (pandas) et SQL,",
+"link": "Maîtrise des langages Python et SQL, utiles pour la manipulation et l'analyse de données dans le cadre des missions de reporting."
+},
+{
+"fact": "Formation en Master Intelligence Artificielle et Science des Données",
+"evidence": "2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon",
+"link": "Formation académique solide en science des données, en adéquation avec le poste de Data Analyst."
+},
+{
+"fact": "Projet de prévision des ventes avec LightGBM et Prophet",
+"evidence": "Prévision des ventes d'une boulangerie (séries temporelles) : LightGBM et Prophet, scikit-learn.",
+"link": "Expérience dans la modélisation prédictive, utile pour l'analyse et l'amélioration des processus Supply Chain."
+}
+]
+},
+"eddc6d691a081bd27b2502416adb585466dda4c5": {
+"letter": "Madame, Monsieur,\n\nJe souhaite postuler au stage de Data Analyst au sein de votre entreprise, France Boissons, à Rueil-Malmaison. Mon expérience en tant qu'assistante data analyst chez Mutuelle Rhône-Alpes, où j'ai travaillé sur la création d'un tableau de bord Power BI et l'automatisation de rapports en Python et SQL, correspond directement aux missions de ce stage. Ma formation en Master Intelligence Artificielle et Science des Données à l'Université de Lyon m'a permis d'acquérir des compétences solides en analyse de données, que je souhaite mettre à profit pour contribuer à l'amélioration des reportings Supply Chain de votre entreprise.\n\nL'offre de stage chez France Boissons m'intéresse particulièrement, car elle me permettrait de travailler en étroite collaboration avec le Data Lab, le département Contrôle de Gestion et les clients internes, notamment les Centres d'excellence opérationnelle et les membres du comité Supply Chain. J'aimerais apprendre à créer et améliorer des reportings Supply Chain sur Power BI, un outil que j'ai déjà utilisé lors de mon précédent stage. Mon expérience en modélisation prédictive, notamment avec LightGBM et Prophet, pourrait également être utile pour analyser et optimiser les processus Supply Chain.\n\nMon profil académique et professionnel est en adéquation avec les exigences du poste. Ma maîtrise de Python, SQL et Power BI, ainsi que mon expérience en analyse de données, me permettent de répondre aux besoins de l'équipe Data de France Boissons. Je suis convaincue que ce stage me permettra de développer mes compétences en data analysis et de contribuer activement à vos projets.\n\nJe vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.",
+"claims": [
+{
+"claim": "Stage de 3 mois en tant qu'assistante data analyst (CV : « Été 2026 : Stage de 3 mois, assistante data analyst, Mutuelle Rhône-Alpes (Lyon). »)",
+"evidence": "Été 2026 : Stage de 3 mois, assistante data analyst, Mutuelle Rhône-Alpes (Lyon)."
+},
+{
+"claim": "Utilisation de Power BI pour créer un tableau de bord (CV : « tableau de bord Power BI pour le service client. »)",
+"evidence": "tableau de bord Power BI pour le service client."
+},
+{
+"claim": "Automatisation de rapports en Python (pandas) et SQL (CV : « Automatisation de rapports mensuels en Python (pandas) et SQL, »)",
+"evidence": "Automatisation de rapports mensuels en Python (pandas) et SQL,"
+},
+{
+"claim": "Formation en Master Intelligence Artificielle et Science des Données (CV : « 2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon »)",
+"evidence": "2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon"
+},
+{
+"claim": "Projet de prévision des ventes avec LightGBM et Prophet (CV : « Prévision des ventes d'une boulangerie (séries temporelles) : LightGBM et Prophet, scikit-learn. »)",
+"evidence": "Prévision des ventes d'une boulangerie (séries temporelles) : LightGBM et Prophet, scikit-learn."
+}
+]
+},
+"d920054d8978ae118c3695324d98d4f74d1d4f9c": {
+"statements": [
+{
+"text": "Je souhaite postuler au stage de Data Analyst au sein de votre entreprise, France Boissons, à Rueil-Malmaison.",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Mon expérience en tant qu'assistante data analyst chez Mutuelle Rhône-Alpes, où j'ai travaillé sur la création d'un tableau de bord Power BI et l'automatisation de rapports en Python et SQL, correspond directement aux missions de ce stage.",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Ma formation en Master Intelligence Artificielle et Science des Données à l'Université de Lyon m'a permis d'acquérir des compétences solides en analyse de données, que je souhaite mettre à profit pour contribuer à l'amélioration des reportings Supply Chain de votre entreprise.",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "L'offre de stage chez France Boissons m'intéresse particulièrement, car elle me permettrait de travailler en étroite collaboration avec le Data Lab, le département Contrôle de Gestion et les clients internes, notamment les Centres d'excellence opérationnelle et les membres du comité Supply Chain.",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "J'aimerais apprendre à créer et améliorer des reportings Supply Chain sur Power BI, un outil que j'ai déjà utilisé lors de mon précédent stage.",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Mon expérience en modélisation prédictive, notamment avec LightGBM et Prophet, pourrait également être utile pour analyser et optimiser les processus Supply Chain.",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Mon profil académique et professionnel est en adéquation avec les exigences du poste.",
+"kind": "generique",
+"supported": true
+},
+{
+"text": "Ma maîtrise de Python, SQL et Power BI, ainsi que mon expérience en analyse de données, me permettent de répondre aux besoins de l'équipe Data de France Boissons.",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Je suis convaincue que ce stage me permettra de développer mes compétences en data analysis et de contribuer activement à vos projets.",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.",
+"kind": "generique",
+"supported": true
+}
+]
+},
+"69f891ada84bbaafa0ef0bfca4809a734fb96ceb": {
+"facts": [
+{
+"fact": "Stage de 3 mois en tant qu'assistante data analyst avec automatisation de rapports et création d'un tableau de bord",
+"evidence": "Été 2026 : Stage de 3 mois, assistante data analyst, Mutuelle Rhône-Alpes (Lyon). Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client.",
+"link": "Expérience pertinente en développement de tableaux de bord et automatisation de processus de données, répondant aux missions de développement de tableaux de bord et de mise en place de traitements de données."
+},
+{
+"fact": "Formation en Master Intelligence Artificielle et Science des Données",
+"evidence": "2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon",
+"link": "Formation alignée avec les compétences requises pour les missions de data analysis et de traitement de données, répondant à la nécessité de compétences en data et en outils d'analyse."
+},
+{
+"fact": "Compétences en Python, SQL, et Power BI",
+"evidence": "Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face, LangChain, FastAPI, Docker, Git, Power BI, statistiques.",
+"link": "Maîtrise des outils et langages mentionnés dans l'offre (Python, SQL) et d'un outil de visualisation de données (Power BI), répondant aux besoins en développement de tableaux de bord et en automatisation de processus."
+},
+{
+"fact": "Projet de prévision des ventes utilisant LightGBM et Prophet",
+"evidence": "Prévision des ventes d'une boulangerie (séries temporelles) : LightGBM et Prophet, scikit-learn.",
+"link": "Expérience en analyse de données et en modélisation prédictive, utile pour mener des analyses ad hoc et comprendre les besoins métier en matière de données."
+}
+]
+},
+"8bbd4d76d83226e9a20cad7794fd62e63563b315": {
+"letter": "Madame, Monsieur,\n\nJe souhaite postuler au stage de Data Analyst Opérations au sein de Monoprix. Ma formation en Master Intelligence Artificielle et Science des Données à l'Université de Lyon m'a permis d'acquérir des compétences solides en data analysis et en outils d'analyse, alignées avec les exigences de votre offre. J'ai également développé une expérience pertinente lors de mon stage de trois mois en tant qu'assistante data analyst à la Mutuelle Rhône-Alpes, où j'ai automatisé des rapports mensuels en Python (pandas) et SQL, et créé un tableau de bord Power BI pour le service client.\n\nLes missions que vous proposez correspondent à mes compétences et à mes intérêts. Maîtrisant Python, SQL et Power BI, je suis en mesure de contribuer au développement de tableaux de bord sur Microstrategy et à la mise en place de processus automatisés d'extraction et de préparation des données. Mon expérience en analyse de données, notamment lors d'un projet de prévision des ventes utilisant LightGBM et Prophet, me permettra de mener des analyses ad hoc et de comprendre les besoins métier en matière de données.\n\nJ'aimerais apprendre davantage sur les outils Alteryx et Dataiku, et mettre en pratique mes connaissances dans un contexte opérationnel. Travailler chez Monoprix représente une opportunité unique de développer mes compétences en data analysis et de contribuer à des projets concrets au sein d'une équipe dynamique.\n\nCordialement,",
+"claims": [
+{
+"claim": "Stage de 3 mois en tant qu'assistante data analyst avec automatisation de rapports et création d'un tableau de bord",
+"evidence": "Été 2026 : Stage de 3 mois, assistante data analyst, Mutuelle Rhône-Alpes (Lyon). Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client."
+},
+{
+"claim": "Formation en Master Intelligence Artificielle et Science des Données",
+"evidence": "2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon"
+},
+{
+"claim": "Compétences en Python, SQL, et Power BI",
+"evidence": "Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face, LangChain, FastAPI, Docker, Git, Power BI, statistiques."
+},
+{
+"claim": "Projet de prévision des ventes utilisant LightGBM et Prophet",
+"evidence": "Prévision des ventes d'une boulangerie (séries temporelles) : LightGBM et Prophet, scikit-learn."
+}
+]
+},
+"66b0930d8b6f050595e1b0083a8e6265b1f74a92": {
+"statements": [
+{
+"text": "Je souhaite postuler au stage de Data Analyst Opérations au sein de Monoprix.",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Ma formation en Master Intelligence Artificielle et Science des Données à l'Université de Lyon m'a permis d'acquérir des compétences solides en data analysis et en outils d'analyse, alignées avec les exigences de votre offre.",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "J'ai également développé une expérience pertinente lors de mon stage de trois mois en tant qu'assistante data analyst à la Mutuelle Rhône-Alpes, où j'ai automatisé des rapports mensuels en Python (pandas) et SQL, et créé un tableau de bord Power BI pour le service client.",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Les missions que vous proposez correspondent à mes compétences et à mes intérêts.",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Maîtrisant Python, SQL et Power BI, je suis en mesure de contribuer au développement de tableaux de bord sur Microstrategy et à la mise en place de processus automatisés d'extraction et de préparation des données.",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Mon expérience en analyse de données, notamment lors d'un projet de prévision des ventes utilisant LightGBM et Prophet, me permettra de mener des analyses ad hoc et de comprendre les besoins métier en matière de données.",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "J'aimerais apprendre davantage sur les outils Alteryx et Dataiku, et mettre en pratique mes connaissances dans un contexte opérationnel.",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Travailler chez Monoprix représente une opportunité unique de développer mes compétences en data analysis et de contribuer à des projets concrets au sein d'une équipe dynamique.",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Cordialement,",
+"kind": "generique",
+"supported": true
+}
+]
+},
+"3e00feb6634da7869c9d406cd5c504bf615ea547": {
+"facts": [
+{
+"fact": "Master Intelligence Artificielle et Science des Données",
+"evidence": "2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon",
+"link": "IA et Data Engineering"
+},
+{
+"fact": "Projet d'assistant RAG avec LLM et API FastAPI",
+"evidence": "Assistant RAG pour la documentation interne (projet de master) : recherche hybride avec une base vectorielle (Qdrant), génération avec un LLM, évaluation des réponses sur 50 questions, API FastAPI, Docker.",
+"link": "Intelligence Artificielle générative et développement Python"
+},
+{
+"fact": "Expérience en automatisation de rapports avec Python et SQL",
+"evidence": "Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client.",
+"link": "Collecte, transformation et exploitation des données"
+},
+{
+"fact": "Compétences en Python, SQL, pandas, et outils de Data Science",
+"evidence": "Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face, LangChain, FastAPI, Docker, Git, Power BI, statistiques.",
+"link": "Développement Python et outils de Data Engineering"
+},
+{
+"fact": "Projet de classification de tickets de support avec NLP",
+"evidence": "Classification de tickets de support (NLP) : fine-tuning de CamemBERT avec Hugging Face Transformers, F1 macro de 0,86 sur 8 catégories.",
+"link": "Expérimentation avec les LLM et les nouveaux outils d'IA"
+}
+]
+},
+"3e30ea0e9cfd3c01d21297a85a5e56f77a87ccd6": {
+"letter": "Madame, Monsieur,\n\nJe souhaite postuler au stage de Data Engineer en IA que vous proposez à partir de janvier 2027. Actuellement en Master Intelligence Artificielle et Science des Données à l'Université de Lyon, je suis particulièrement intéressé par l'opportunité de participer à des projets concrets mêlant Data Engineering, développement Python et Intelligence Artificielle générative.\n\nMon parcours académique m'a permis de développer des compétences en Python, SQL, pandas, et outils de Data Science, notamment à travers un projet d'assistant RAG utilisant un LLM et une API FastAPI. J'ai également acquis une expérience en automatisation de rapports avec Python et SQL, ainsi qu'en expérimentation avec les LLM grâce à un projet de classification de tickets de support avec NLP.\n\nJ'aimerais apprendre à construire des solutions permettant de collecter, transformer, fiabiliser et exploiter les données, tout en explorant les possibilités offertes par les nouveaux outils d'IA. Votre offre correspond parfaitement à mes aspirations et me permettrait de mettre en pratique mes connaissances dans un contexte professionnel stimulant.\n\nCordialement,",
+"claims": [
+{
+"claim": "Master Intelligence Artificielle et Science des Données (CV : « 2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon »)",
+"evidence": "2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon"
+},
+{
+"claim": "Projet d'assistant RAG avec LLM et API FastAPI (CV : « Assistant RAG pour la documentation interne (projet de master) : recherche hybride avec une base vectorielle (Qdrant), génération avec un LLM, évaluation des réponses sur 50 questions, API FastAPI, Docker. »)",
+"evidence": "Assistant RAG pour la documentation interne (projet de master) : recherche hybride avec une base vectorielle (Qdrant), génération avec un LLM, évaluation des réponses sur 50 questions, API FastAPI, Docker."
+},
+{
+"claim": "Expérience en automatisation de rapports avec Python et SQL (CV : « Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client. »)",
+"evidence": "Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client."
+},
+{
+"claim": "Compétences en Python, SQL, pandas, et outils de Data Science (CV : « Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face, LangChain, FastAPI, Docker, Git, Power BI, statistiques. »)",
+"evidence": "Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face, LangChain, FastAPI, Docker, Git, Power BI, statistiques."
+},
+{
+"claim": "Projet de classification de tickets de support avec NLP (CV : « Classification de tickets de support (NLP) : fine-tuning de CamemBERT avec Hugging Face Transformers, F1 macro de 0,86 sur 8 catégories. »)",
+"evidence": "Classification de tickets de support (NLP) : fine-tuning de CamemBERT avec Hugging Face Transformers, F1 macro de 0,86 sur 8 catégories."
+}
+]
+},
+"87f5b8a301eeaa0f7fcfa792392779e12e1a0ae8": {
+"letter": "Madame, Monsieur,\n\nJe souhaite postuler au stage de Data Engineer en Intelligence Artificielle que vous proposez à partir de janvier 2027. Actuellement en Master Intelligence Artificielle et Science des Données à l'Université de Lyon, je suis particulièrement intéressé par l'opportunité de contribuer à des projets concrets alliant Data Engineering et IA générative au sein de votre entreprise.\n\nMon parcours académique et mes projets m'ont permis de développer des compétences alignées avec les exigences de ce stage. J'ai notamment travaillé sur un assistant RAG utilisant un LLM et une API FastAPI, où j'ai mis en œuvre une recherche hybride avec une base vectorielle Qdrant et évalué les réponses générées. Ce projet m'a permis de me familiariser avec les défis de l'IA générative et du développement Python. Par ailleurs, j'ai automatisé des rapports mensuels en utilisant Python (pandas) et SQL, et créé un tableau de bord Power BI pour le service client, ce qui m'a donné une expérience pratique dans la collecte, la transformation et l'exploitation des données.\n\nMes compétences techniques incluent Python, SQL, pandas, ainsi que des outils de Data Science tels que scikit-learn, PyTorch, Hugging Face, LangChain, FastAPI, Docker et Git. J'ai également mené un projet de classification de tickets de support en fine-tuning un modèle CamemBERT avec Hugging Face Transformers, atteignant un F1 macro de 0,86 sur 8 catégories. Cette expérience a renforcé mon intérêt pour l'expérimentation avec les LLM et les nouveaux outils d'IA.\n\nJ'aimerais apprendre davantage sur la construction de solutions robustes pour la gestion des données et explorer les applications pratiques des LLM dans un contexte industriel. Votre stage représente une opportunité idéale pour mettre en pratique mes connaissances et contribuer à des projets innovants chez Fleury Michon.\n\nCordialement,",
+"claims": [
+{
+"claim": "Master Intelligence Artificielle et Science des Données (CV : « 2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon ») → IA et Data Engineering",
+"evidence": "2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon"
+},
+{
+"claim": "Projet d'assistant RAG avec LLM et API FastAPI (CV : « Assistant RAG pour la documentation interne (projet de master) : recherche hybride avec une base vectorielle (Qdrant), génération avec un LLM, évaluation des réponses sur 50 questions, API FastAPI, Docker. ») → Intelligence Artificielle générative et développement Python",
+"evidence": "Assistant RAG pour la documentation interne (projet de master) : recherche hybride avec une base vectorielle (Qdrant), génération avec un LLM, évaluation des réponses sur 50 questions, API FastAPI, Docker."
+},
+{
+"claim": "Expérience en automatisation de rapports avec Python et SQL (CV : « Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client. ») → Collecte, transformation et exploitation des données",
+"evidence": "Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client."
+},
+{
+"claim": "Compétences en Python, SQL, pandas, et outils de Data Science (CV : « Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face, LangChain, FastAPI, Docker, Git, Power BI, statistiques. ») → Développement Python et outils de Data Engineering",
+"evidence": "Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face, LangChain, FastAPI, Docker, Git, Power BI, statistiques."
+},
+{
+"claim": "Projet de classification de tickets de support avec NLP (CV : « Classification de tickets de support (NLP) : fine-tuning de CamemBERT avec Hugging Face Transformers, F1 macro de 0,86 sur 8 catégories. ») → Expérimentation avec les LLM et les nouveaux outils d'IA",
+"evidence": "Classification de tickets de support (NLP) : fine-tuning de CamemBERT avec Hugging Face Transformers, F1 macro de 0,86 sur 8 catégories."
+}
+]
+},
+"ae3ccc767d71633f38e3a696e7133162273a7439": {
+"statements": [
+{
+"text": "Je souhaite postuler au stage de Data Engineer en Intelligence Artificielle que vous proposez à partir de janvier 2027.",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Actuellement en Master Intelligence Artificielle et Science des Données à l'Université de Lyon",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "je suis particulièrement intéressé par l'opportunité de contribuer à des projets concrets alliant Data Engineering et IA générative au sein de votre entreprise.",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Mon parcours académique et mes projets m'ont permis de développer des compétences alignées avec les exigences de ce stage.",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "J'ai notamment travaillé sur un assistant RAG utilisant un LLM et une API FastAPI, où j'ai mis en œuvre une recherche hybride avec une base vectorielle Qdrant et évalué les réponses générées.",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Ce projet m'a permis de me familiariser avec les défis de l'IA générative et du développement Python.",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Par ailleurs, j'ai automatisé des rapports mensuels en utilisant Python (pandas) et SQL, et créé un tableau de bord Power BI pour le service client",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "ce qui m'a donné une expérience pratique dans la collecte, la transformation et l'exploitation des données.",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Mes compétences techniques incluent Python, SQL, pandas, ainsi que des outils de Data Science tels que scikit-learn, PyTorch, Hugging Face, LangChain, FastAPI, Docker et Git.",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "J'ai également mené un projet de classification de tickets de support en fine-tuning un modèle CamemBERT avec Hugging Face Transformers, atteignant un F1 macro de 0,86 sur 8 catégories.",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Cette expérience a renforcé mon intérêt pour l'expérimentation avec les LLM et les nouveaux outils d'IA.",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "J'aimerais apprendre davantage sur la construction de solutions robustes pour la gestion des données et explorer les applications pratiques des LLM dans un contexte industriel.",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Votre stage représente une opportunité idéale pour mettre en pratique mes connaissances et contribuer à des projets innovants chez Fleury Michon.",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Cordialement",
+"kind": "generique",
+"supported": true
+}
+]
+},
+"e019abfd55a47dd5aeed59800ddec4c55f10fd8c": {
+"facts": [
+{
+"fact": "Master Intelligence Artificielle et Science des Données",
+"evidence": "2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon",
+"link": "Stage MASTER II - 6 mois"
+},
+{
+"fact": "Stage de 3 mois en tant qu'assistante data analyst",
+"evidence": "Été 2026 : Stage de 3 mois, assistante data analyst, Mutuelle Rhône-Alpes (Lyon). Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client.",
+"link": "Data Intelligence, détecter plus vite les opportunités, mieux comprendre leurs marchés"
+},
+{
+"fact": "Projet de master : Assistant RAG pour la documentation interne",
+"evidence": "Assistant RAG pour la documentation interne (projet de master) : recherche hybride avec une base vectorielle (Qdrant), génération avec un LLM, évaluation des réponses sur 50 questions, API FastAPI, Docker.",
+"link": "transformons la donnée en levier de croissance, solutions le plus complet du marché"
+},
+{
+"fact": "Compétences en Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face",
+"evidence": "Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face, LangChain, FastAPI, Docker, Git, Power BI, statistiques.",
+"link": "Data Scientist, analyse et traitement des données"
+},
+{
+"fact": "Anglais niveau B2 (TOEIC 870)",
+"evidence": "Français (langue maternelle), anglais (B2, TOEIC 870).",
+"link": "Présents en France, en Espagne, en Italie et e…"
+}
+]
+},
+"a0f352eb16c4d836301d1c251add6c7661b7b63b": {
+"letter": "Madame, Monsieur,\n\nJe souhaite postuler au stage de Data Scientist au sein de votre entreprise, Intescia Group, leader européen de la Data Intelligence. Actuellement en Master Intelligence Artificielle et Science des Données à l'Université de Lyon, je suis à la recherche d'un stage de six mois pour compléter ma formation.\n\nMon parcours académique et professionnel correspond aux exigences de ce stage. J'ai déjà acquis une expérience en tant qu'assistante data analyst lors d'un stage de trois mois à la Mutuelle Rhône-Alpes, où j'ai automatisé des rapports mensuels en Python (pandas) et SQL, et développé un tableau de bord Power BI pour le service client. Mon projet de master, un Assistant RAG pour la documentation interne, m'a permis de travailler avec des technologies telles que Qdrant, un LLM, FastAPI et Docker. Ces expériences m'ont permis de développer des compétences en Python, SQL, pandas, scikit-learn, PyTorch et Hugging Face, qui sont en adéquation avec les besoins de votre entreprise.\n\nJe suis particulièrement intéressé par la mission d'Intescia, qui consiste à transformer la donnée en levier de croissance. J'aimerais apprendre à détecter les opportunités et à mieux comprendre les marchés grâce à l'analyse et au traitement des données. Mon anglais niveau B2 (TOEIC 870) me permettra également de contribuer à votre présence internationale, notamment en France, en Espagne et en Italie.\n\nJe suis convaincu que ce stage me permettra de développer mes compétences en Data Science et de contribuer à la réussite de vos projets. Je serais ravi de rejoindre votre équipe et de mettre mes compétences au service de votre entreprise.\n\nCordialement,",
+"claims": [
+{
+"claim": "Master Intelligence Artificielle et Science des Données (CV : « 2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon ») → Stage MASTER II - 6 mois",
+"evidence": "2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon"
+},
+{
+"claim": "Stage de 3 mois en tant qu'assistante data analyst (CV : « Été 2026 : Stage de 3 mois, assistante data analyst, Mutuelle Rhône-Alpes (Lyon). Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client. ») → Data Intelligence, détecter plus vite les opportunités, mieux comprendre leurs marchés",
+"evidence": "Été 2026 : Stage de 3 mois, assistante data analyst, Mutuelle Rhône-Alpes (Lyon). Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client."
+},
+{
+"claim": "Projet de master : Assistant RAG pour la documentation interne (CV : « Assistant RAG pour la documentation interne (projet de master) : recherche hybride avec une base vectorielle (Qdrant), génération avec un LLM, évaluation des réponses sur 50 questions, API FastAPI, Docker. ») → transformons la donnée en levier de croissance, solutions le plus complet du marché",
+"evidence": "Assistant RAG pour la documentation interne (projet de master) : recherche hybride avec une base vectorielle (Qdrant), génération avec un LLM, évaluation des réponses sur 50 questions, API FastAPI, Docker."
+},
+{
+"claim": "Compétences en Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face (CV : « Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face, LangChain, FastAPI, Docker, Git, Power BI, statistiques. ») → Data Scientist, analyse et traitement des données",
+"evidence": "Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face, LangChain, FastAPI, Docker, Git, Power BI, statistiques."
+},
+{
+"claim": "Anglais niveau B2 (TOEIC 870) (CV : « Français (langue maternelle), anglais (B2, TOEIC 870). ») → Présents en France, en Espagne, en Italie et e…",
+"evidence": "Français (langue maternelle), anglais (B2, TOEIC 870)."
+}
+]
+},
+"70d217591c1a046dcf2ecbbc37d605b09abb0422": {
+"statements": [
+{
+"text": "Je souhaite postuler au stage de Data Scientist au sein de votre entreprise, Intescia Group, leader européen de la Data Intelligence.",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Actuellement en Master Intelligence Artificielle et Science des Données à l'Université de Lyon, je suis à la recherche d'un stage de six mois pour compléter ma formation.",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Mon parcours académique et professionnel correspond aux exigences de ce stage.",
+"kind": "generique",
+"supported": true
+},
+{
+"text": "J'ai déjà acquis une expérience en tant qu'assistante data analyst lors d'un stage de trois mois à la Mutuelle Rhône-Alpes, où j'ai automatisé des rapports mensuels en Python (pandas) et SQL, et développé un tableau de bord Power BI pour le service client.",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Mon projet de master, un Assistant RAG pour la documentation interne, m'a permis de travailler avec des technologies telles que Qdrant, un LLM, FastAPI et Docker.",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Ces expériences m'ont permis de développer des compétences en Python, SQL, pandas, scikit-learn, PyTorch et Hugging Face, qui sont en adéquation avec les besoins de votre entreprise.",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Je suis particulièrement intéressé par la mission d'Intescia, qui consiste à transformer la donnée en levier de croissance.",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "J'aimerais apprendre à détecter les opportunités et à mieux comprendre les marchés grâce à l'analyse et au traitement des données.",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Mon anglais niveau B2 (TOEIC 870) me permettra également de contribuer à votre présence internationale, notamment en France, en Espagne et en Italie.",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Je suis convaincu que ce stage me permettra de développer mes compétences en Data Science et de contribuer à la réussite de vos projets.",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Je serais ravi de rejoindre votre équipe et de mettre mes compétences au service de votre entreprise.",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Cordialement,",
+"kind": "generique",
+"supported": true
+}
+]
+},
+"23ff36455613e68eb79437db2342d7cf6381763c": {
+"facts": [
+{
+"fact": "Stage de 3 mois en tant qu'assistante data analyst avec automatisation de rapports en Python et SQL",
+"evidence": "Été 2026 : Stage de 3 mois, assistante data analyst, Mutuelle Rhône-Alpes (Lyon). Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client.",
+"link": "Concevoir, développer et mettre en production des pipelines de données fiables (SQL, Python, outils data)"
+},
+{
+"fact": "Projet de master utilisant une base vectorielle (Qdrant), un LLM et FastAPI pour la recherche hybride",
+"evidence": "Assistant RAG pour la documentation interne (projet de master) : recherche hybride avec une base vectorielle (Qdrant), génération avec un LLM, évaluation des réponses sur 50 questions, API FastAPI, Docker.",
+"link": "Participer à l'analyse des besoins métiers et les traduire en solutions techniques concrètes"
+},
+{
+"fact": "Master en Intelligence Artificielle et Science des Données",
+"evidence": "2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon",
+"link": "Compétences techniques en data et intelligence artificielle requises pour le poste"
+},
+{
+"fact": "Expérience avec Power BI pour la création de tableaux de bord",
+"evidence": "Été 2026 : Stage de 3 mois, assistante data analyst, Mutuelle Rhône-Alpes (Lyon). Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client.",
+"link": "Outils data mentionnés dans l'offre (Power BI est un outil couramment utilisé pour la visualisation de données)"
+},
+{
+"fact": "Compétences en Python, SQL, pandas et statistiques",
+"evidence": "Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face, LangChain, FastAPI, Docker, Git, Power BI, statistiques.",
+"link": "Compétences techniques requises pour concevoir et développer des pipelines de données fiables"
+}
+]
+},
+"623bbd482b701f83fb526ea8ab5c37032857db88": {
+"letter": "Madame, Monsieur,\n\nJe souhaite postuler au stage de Data Engineer chez Cdiscount, attirée par l'opportunité de contribuer à l'automation BI et de rendre les données plus fiables et accessibles pour les équipes métiers. Votre offre correspond à mes aspirations professionnelles et à mon parcours académique en Master Intelligence Artificielle et Science des Données à l'Université de Lyon (2025-2027).\n\nMon stage de 3 mois en tant qu'assistante data analyst à la Mutuelle Rhône-Alpes m'a permis de développer des compétences en automatisation de rapports mensuels en Python (pandas) et SQL, ainsi que de créer un tableau de bord Power BI pour le service client. J'ai également participé à un projet de master où j'ai utilisé une base vectorielle (Qdrant), un LLM et FastAPI pour la recherche hybride, ce qui m'a permis de traduire des besoins métiers en solutions techniques concrètes. Ces expériences m'ont familiarisée avec les outils et langages mentionnés dans votre offre, tels que SQL, Python, Power BI et les statistiques.\n\nJ'aimerais apprendre à concevoir, développer et mettre en production des pipelines de données fiables, ainsi qu'à monitorer et améliorer la qualité et la disponibilité des données. Mon expérience en Python, SQL, pandas et statistiques, acquise lors de mon stage et de mon projet de master, me permet d'aborder ces défis avec confiance. Je suis convaincue que mes compétences techniques et mon intérêt pour l'analyse des besoins métiers correspondent aux attentes de Cdiscount.\n\nJe suis enthousiaste à l'idée de rejoindre votre équipe et de contribuer à vos projets. Dans l'attente de votre réponse, je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.",
+"claims": [
+{
+"claim": "Stage de 3 mois en tant qu'assistante data analyst avec automatisation de rapports en Python et SQL",
+"evidence": "Été 2026 : Stage de 3 mois, assistante data analyst, Mutuelle Rhône-Alpes (Lyon). Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client."
+},
+{
+"claim": "Projet de master utilisant une base vectorielle (Qdrant), un LLM et FastAPI pour la recherche hybride",
+"evidence": "Assistant RAG pour la documentation interne (projet de master) : recherche hybride avec une base vectorielle (Qdrant), génération avec un LLM, évaluation des réponses sur 50 questions, API FastAPI, Docker."
+},
+{
+"claim": "Master en Intelligence Artificielle et Science des Données",
+"evidence": "2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon"
+},
+{
+"claim": "Expérience avec Power BI pour la création de tableaux de bord",
+"evidence": "Été 2026 : Stage de 3 mois, assistante data analyst, Mutuelle Rhône-Alpes (Lyon). Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client."
+},
+{
+"claim": "Compétences en Python, SQL, pandas et statistiques",
+"evidence": "Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face, LangChain, FastAPI, Docker, Git, Power BI, statistiques."
+}
+]
+},
+"0e596ee400f3a19f128e7d627e160316690b10b5": {
+"statements": [
+{
+"text": "Je souhaite postuler au stage de Data Engineer chez Cdiscount, attirée par l'opportunité de contribuer à l'automation BI et de rendre les données plus fiables et accessibles pour les équipes métiers.",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Votre offre correspond à mes aspirations professionnelles et à mon parcours académique en Master Intelligence Artificielle et Science des Données à l'Université de Lyon (2025-2027).",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Mon stage de 3 mois en tant qu'assistante data analyst à la Mutuelle Rhône-Alpes m'a permis de développer des compétences en automatisation de rapports mensuels en Python (pandas) et SQL, ainsi que de créer un tableau de bord Power BI pour le service client.",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "J'ai également participé à un projet de master où j'ai utilisé une base vectorielle (Qdrant), un LLM et FastAPI pour la recherche hybride, ce qui m'a permis de traduire des besoins métiers en solutions techniques concrètes.",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Ces expériences m'ont familiarisée avec les outils et langages mentionnés dans votre offre, tels que SQL, Python, Power BI et les statistiques.",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "J'aimerais apprendre à concevoir, développer et mettre en production des pipelines de données fiables, ainsi qu'à monitorer et améliorer la qualité et la disponibilité des données.",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Mon expérience en Python, SQL, pandas et statistiques, acquise lors de mon stage et de mon projet de master, me permet d'aborder ces défis avec confiance.",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Je suis convaincue que mes compétences techniques et mon intérêt pour l'analyse des besoins métiers correspondent aux attentes de Cdiscount.",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Je suis enthousiaste à l'idée de rejoindre votre équipe et de contribuer à vos projets.",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Dans l'attente de votre réponse, je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.",
+"kind": "generique",
+"supported": true
+}
+]
+},
+"a9a3846e391b8d738daea1df5f487555602378d7": {
+"facts": [
+{
+"fact": "Master Intelligence Artificielle et Science des Données",
+"evidence": "2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon",
+"link": "Rejoint une équipe de spécialistes de la Data et l'IA, correspondant au domaine d'étude."
+},
+{
+"fact": "Stage de 3 mois en tant qu'assistante data analyst",
+"evidence": "Été 2026 : Stage de 3 mois, assistante data analyst, Mutuelle Rhône-Alpes (Lyon). Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client.",
+"link": "Expérience dans les phases d'un projet Data, notamment l'automatisation et la visualisation de données."
+},
+{
+"fact": "Projet de master : Assistant RAG pour la documentation interne",
+"evidence": "Assistant RAG pour la documentation interne (projet de master) : recherche hybride avec une base vectorielle (Qdrant), génération avec un LLM, évaluation des réponses sur 50 questions, API FastAPI, Docker.",
+"link": "Manipulation des dernières technologies (LLM, FastAPI, Docker) et intervention sur les phases d'un projet Data Intelligence."
+},
+{
+"fact": "Compétences en Python, SQL, pandas, Power BI",
+"evidence": "Python, SQL, pandas, Power BI, statistiques.",
+"link": "Outils et langages demandés pour intervenir sur les phases d'un projet Data."
+},
+{
+"fact": "Projet de classification de tickets de support avec NLP",
+"evidence": "Classification de tickets de support (NLP) : fine-tuning de CamemBERT avec Hugging Face Transformers, F1 macro de 0,86 sur 8 catégories.",
+"link": "Expérience en NLP et en traitement de données textuelles, utile pour les projets Data Intelligence."
+}
+]
+},
+"6620a83ff4c29ee52c39d9404c5f26e9418ade95": {
+"letter": "Madame, Monsieur,\n\nJe souhaite postuler au stage de fin d'études en tant que consultant Data Engineer au sein de votre équipe de spécialistes de la Data et de l'IA. Actuellement en Master Intelligence Artificielle et Science des Données à l'Université de Lyon, je suis particulièrement intéressée par l'opportunité de manipuler les dernières technologies et d'intervenir sur les différentes phases d'un projet Data Intelligence, ce qui correspond parfaitement à mon domaine d'étude.\n\nMon stage de 3 mois en tant qu'assistante data analyst à la Mutuelle Rhône-Alpes m'a permis d'acquérir une expérience pratique dans l'automatisation de rapports mensuels en Python et SQL, ainsi que dans la création de tableaux de bord Power BI. Par ailleurs, mon projet de master, consistant à développer un assistant RAG pour la documentation interne, m'a familiarisée avec des technologies telles que Qdrant, FastAPI et Docker, tout en me permettant d'intervenir sur les phases clés d'un projet Data Intelligence.\n\nJ'aimerais apprendre davantage sur le traitement de données textuelles et le NLP, domaines dans lesquels j'ai déjà acquis une expérience grâce à un projet de classification de tickets de support utilisant CamemBERT et Hugging Face Transformers. Je suis convaincue que ces compétences, combinées à ma formation académique, me permettront de contribuer efficacement à vos projets.\n\nJe suis enthousiaste à l'idée de rejoindre votre équipe et de bénéficier de l'encadrement d'un tuteur et du soutien de vos experts pour réussir mon intégration. Je vous remercie de l'attention portée à ma candidature.\n\nCordialement,",
+"claims": [
+{
+"claim": "Master Intelligence Artificielle et Science des Données (CV : « 2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon ») → Rejoint une équipe de spécialistes de la Data et l'IA, correspondant au domaine d'étude.",
+"evidence": "2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon"
+},
+{
+"claim": "Stage de 3 mois en tant qu'assistante data analyst (CV : « Été 2026 : Stage de 3 mois, assistante data analyst, Mutuelle Rhône-Alpes (Lyon). Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client. ») → Expérience dans les phases d'un projet Data, notamment l'automatisation et la visualisation de données.",
+"evidence": "Été 2026 : Stage de 3 mois, assistante data analyst, Mutuelle Rhône-Alpes (Lyon). Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client."
+},
+{
+"claim": "Projet de master : Assistant RAG pour la documentation interne (CV : « Assistant RAG pour la documentation interne (projet de master) : recherche hybride avec une base vectorielle (Qdrant), génération avec un LLM, évaluation des réponses sur 50 questions, API FastAPI, Docker. ») → Manipulation des dernières technologies (LLM, FastAPI, Docker) et intervention sur les phases d'un projet Data Intelligence.",
+"evidence": "Assistant RAG pour la documentation interne (projet de master) : recherche hybride avec une base vectorielle (Qdrant), génération avec un LLM, évaluation des réponses sur 50 questions, API FastAPI, Docker."
+},
+{
+"claim": "Projet de classification de tickets de support avec NLP (CV : « Classification de tickets de support (NLP) : fine-tuning de CamemBERT avec Hugging Face Transformers, F1 macro de 0,86 sur 8 catégories. ») → Expérience en NLP et en traitement de données textuelles, utile pour les projets Data Intelligence.",
+"evidence": "Classification de tickets de support (NLP) : fine-tuning de CamemBERT avec Hugging Face Transformers, F1 macro de 0,86 sur 8 catégories."
+}
+]
+},
+"eaf8ef0232efd536d30d78d6a48e914776471ed9": {
+"statements": [
+{
+"text": "Je souhaite postuler au stage de fin d'études en tant que consultant Data Engineer au sein de votre équipe de spécialistes de la Data et de l'IA.",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Actuellement en Master Intelligence Artificielle et Science des Données à l'Université de Lyon",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "je suis particulièrement intéressée par l'opportunité de manipuler les dernières technologies et d'intervenir sur les différentes phases d'un projet Data Intelligence",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "ce qui correspond parfaitement à mon domaine d'étude.",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Mon stage de 3 mois en tant qu'assistante data analyst à la Mutuelle Rhône-Alpes m'a permis d'acquérir une expérience pratique dans l'automatisation de rapports mensuels en Python et SQL, ainsi que dans la création de tableaux de bord Power BI.",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Par ailleurs, mon projet de master, consistant à développer un assistant RAG pour la documentation interne, m'a familiarisée avec des technologies telles que Qdrant, FastAPI et Docker",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "tout en me permettant d'intervenir sur les phases clés d'un projet Data Intelligence.",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "J'aimerais apprendre davantage sur le traitement de données textuelles et le NLP",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "domaines dans lesquels j'ai déjà acquis une expérience grâce à un projet de classification de tickets de support utilisant CamemBERT et Hugging Face Transformers.",
+"kind": "fait",
+"supported": true
+},
+{
+"text": "Je suis convaincue que ces compétences, combinées à ma formation académique, me permettront de contribuer efficacement à vos projets.",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Je suis enthousiaste à l'idée de rejoindre votre équipe et de bénéficier de l'encadrement d'un tuteur et du soutien de vos experts pour réussir mon intégration.",
+"kind": "intention",
+"supported": true
+},
+{
+"text": "Je vous remercie de l'attention portée à ma candidature.",
+"kind": "generique",
+"supported": true
+},
+{
+"text": "Cordialement,",
+"kind": "generique",
+"supported": true
+}
+]
+},
+"8c8ee07bcddecd88a47706a74daf2a9a6a87ae27": {
+"statements": [
+{
+"text": "Actuellement en Master 2 Intelligence Artificielle à l'Université de Lyon",
+"evidence": "2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon",
+"added": ""
+},
+{
+"text": "Ma formation, complétée par des projets pratiques, m'a permis d'acquérir une solide expertise en machine learning et en traitement du langage naturel",
+"evidence": "",
+"added": "solide expertise en machine learning et en traitement du langage naturel"
+},
+{
+"text": "Lors de mon stage chez Mutuelle Rhône-Alpes, j'ai automatisé des rapports mensuels en Python et SQL, et développé un tableau de bord Power BI",
+"evidence": "Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client",
+"added": ""
+},
+{
+"text": "démontrant ainsi ma capacité à manipuler des données et à fournir des outils décisionnels",
+"evidence": "",
+"added": "capacité à manipuler des données et à fournir des outils décisionnels"
+},
+{
+"text": "j'ai également réalisé un assistant RAG pour la documentation interne, combinant recherche vectorielle (Qdrant) et génération de réponses avec un LLM, déployé via une API FastAPI et Docker",
+"evidence": "Assistant RAG pour la documentation interne (projet de master) : recherche hybride avec une base vectorielle (Qdrant), génération avec un LLM, API FastAPI, Docker",
+"added": ""
+},
+{
+"text": "Ce projet m'a permis de me familiariser avec les architectures modernes de l'IA et de rédiger des documents techniques structurés",
+"evidence": "",
+"added": "familiarisation avec les architectures modernes de l'IA, rédaction de documents techniques structurés"
+},
+{
+"text": "Mes projets académiques, tels que la classification de tickets de support avec fine-tuning de CamemBERT (F1 macro de 0,86) et la prévision des ventes avec LightGBM et Prophet, illustrent ma maîtrise des bibliothèques Python (pandas, scikit-learn, Hugging Face)",
+"evidence": "Classification de tickets de support (NLP) : fine-tuning de CamemBERT avec Hugging Face Transformers, F1 macro de 0,86 sur 8 catégories. Prévision des ventes d'une boulangerie (séries temporelles) : LightGBM et Prophet, scikit-learn.",
+"added": ""
+},
+{
+"text": "mon intérêt pour les modèles de langage",
+"evidence": "",
+"added": "intérêt pour les modèles de langage"
+}
+]
+},
+"9260c7ebe565a07c50ba32154a4ecd73671f923e": {
+"statements": [
+{
+"text": "Actuellement en Master 2 Intelligence Artificielle et Science des Données à l'Université de Lyon",
+"evidence": "2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon",
+"added": ""
+},
+{
+"text": "Ma formation et mes expériences m'ont permis d'acquérir des compétences en analyse de données et en automatisation",
+"evidence": "",
+"added": "analyse de données, automatisation"
+},
+{
+"text": "Lors de mon stage chez Mutuelle Rhône-Alpes, j'ai automatisé des rapports mensuels en Python (pandas) et SQL, et développé un tableau de bord Power BI",
+"evidence": "Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client.",
+"added": ""
+},
+{
+"text": "Ce projet a simplifié le suivi des indicateurs pour le service client",
+"evidence": "tableau de bord Power BI pour le service client.",
+"added": "simplifié le suivi des indicateurs"
+},
+{
+"text": "mon projet de master, un assistant RAG pour la documentation interne, m'a permis de manipuler des bases vectorielles (Qdrant) et de déployer une API avec FastAPI et Docker",
+"evidence": "recherche hybride avec une base vectorielle (Qdrant), API FastAPI, Docker.",
+"added": "manipuler des bases vectorielles"
+},
+{
+"text": "Ces réalisations illustrent ma capacité à structurer des processus de traitement de données et à les rendre opérationnels",
+"evidence": "",
+"added": "structurer des processus de traitement de données, rendre opérationnels"
+},
+{
+"text": "Mon expérience en automatisation et en visualisation de données",
+"evidence": "Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client.",
+"added": ""
+}
+]
+},
+"cceeebb8b5f740fa35529d76d220fd36c8ca949f": {
+"statements": [
+{
+"text": "Actuellement en Master 2 Intelligence Artificielle et Science des Données à l'Université de Lyon",
+"evidence": "2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon",
+"added": ""
+},
+{
+"text": "Lors de mon stage chez Mutuelle Rhône-Alpes, j'ai automatisé des rapports mensuels en Python (pandas) et SQL, et développé un tableau de bord Power BI pour le service client",
+"evidence": "Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client.",
+"added": ""
+},
+{
+"text": "Ce projet m'a permis de renforcer mes compétences en visualisation de données et en optimisation de processus",
+"evidence": "",
+"added": "compétences en visualisation de données et en optimisation de processus"
+},
+{
+"text": "Dans le cadre de mon master, j'ai également réalisé un projet de classification de tickets de support en NLP, en fine-tuning un modèle CamemBERT avec Hugging Face Transformers",
+"evidence": "Classification de tickets de support (NLP) : fine-tuning de CamemBERT avec Hugging Face Transformers",
+"added": ""
+},
+{
+"text": "J'ai atteint une performance de F1 macro de 0,86 sur 8 catégories",
+"evidence": "F1 macro de 0,86 sur 8 catégories",
+"added": ""
+},
+{
+"text": "démontrant ma capacité à manipuler des modèles de machine learning et à les appliquer à des problèmes concrets",
+"evidence": "",
+"added": "capacité à manipuler des modèles de machine learning et à les appliquer à des problèmes concrets"
+},
+{
+"text": "Je maîtrise les outils nécessaires à la création de reportings, tels que Power BI",
+"evidence": "Power BI",
+"added": "maîtrise des outils nécessaires à la création de reportings"
+},
+{
+"text": "je suis familiarisée avec les méthodes d'analyse de données grâce à mon parcours académique et mes projets personnels",
+"evidence": "",
+"added": "familiarisation avec les méthodes d'analyse de données grâce à mon parcours académique et mes projets personnels"
+}
+]
+},
+"bc1032ab3f35bada080dbbeb13b4507756a027ad": {
+"statements": [
+{
+"text": "Actuellement en Master 2 Intelligence Artificielle et Science des Données à l'Université de Lyon",
+"evidence": "2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon",
+"added": ""
+},
+{
+"text": "Lors de mon stage chez Mutuelle Rhône-Alpes, j'ai automatisé des rapports mensuels en Python (pandas) et SQL, et développé un tableau de bord Power BI pour le service client",
+"evidence": "Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client.",
+"added": ""
+},
+{
+"text": "mes projets académiques m'ont familiarisée avec des outils comme Docker, FastAPI et des bibliothèques Python (pandas, scikit-learn)",
+"evidence": "Assistant RAG pour la documentation interne (projet de master) : recherche hybride avec une base vectorielle (Qdrant), génération avec un LLM, évaluation des réponses sur 50 questions, API FastAPI, Docker.\nPrévision des ventes d'une boulangerie (séries temporelles) : LightGBM et Prophet, scikit-learn.",
+"added": ""
+},
+{
+"text": "Mon expérience en Python et en SQL",
+"evidence": "Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face, LangChain, FastAPI, Docker, Git, Power BI, statistiques.",
+"added": ""
+},
+{
+"text": "ma capacité à m'adapter à de nouveaux outils",
+"evidence": "",
+"added": "capacité à m'adapter à de nouveaux outils"
+}
+]
+},
+"17f8232cfa806348bfdfcfb2f6300e3d6eefe420": {
+"statements": [
+{
+"text": "Actuellement en Master 2 Intelligence Artificielle et Science des Données à l'Université de Lyon",
+"evidence": "2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon",
+"added": ""
+},
+{
+"text": "Lors de mon stage chez Mutuelle Rhône-Alpes, j'ai automatisé des rapports mensuels en Python (pandas) et SQL, et développé un tableau de bord Power BI",
+"evidence": "Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client.",
+"added": ""
+},
+{
+"text": "Ce projet m'a permis de manipuler des données réelles et de répondre à des besoins métier concrets",
+"evidence": "",
+"added": "manipuler des données réelles, répondre à des besoins métier concrets"
+},
+{
+"text": "mon projet de master consiste à développer un assistant RAG pour la documentation interne, en utilisant une base vectorielle (Qdrant), un LLM et une API FastAPI",
+"evidence": "Assistant RAG pour la documentation interne (projet de master) : recherche hybride avec une base vectorielle (Qdrant), génération avec un LLM, évaluation des réponses sur 50 questions, API FastAPI, Docker.",
+"added": ""
+},
+{
+"text": "Ces expériences m'ont familiarisée avec la gestion de données, le développement Python et les outils d'IA",
+"evidence": "",
+"added": "familiarisation avec la gestion de données, le développement Python, les outils d'IA"
+},
+{
+"text": "Je suis également à l'aise avec des outils comme Docker, Git et des bibliothèques telles que Hugging Face Transformers",
+"evidence": "Docker, Git, Hugging Face",
+"added": "à l'aise avec ces outils"
+},
+{
+"text": "comme en témoigne mon projet de classification de tickets de support où j'ai atteint un F1 macro de 0,86",
+"evidence": "Classification de tickets de support (NLP) : fine-tuning de CamemBERT avec Hugging Face Transformers, F1 macro de 0,86 sur 8 catégories.",
+"added": ""
+}
+]
+},
+"cc9d1e21b83f9382485c806f28620bd869ae3938": {
+"statements": [
+{
+"text": "Actuellement en Master 2 Intelligence Artificielle et Science des Données à l'Université de Lyon",
+"evidence": "2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon",
+"added": ""
+},
+{
+"text": "Lors de mon stage chez Mutuelle Rhône-Alpes, j'ai automatisé des rapports mensuels en Python et SQL, et développé un tableau de bord Power BI pour le service client",
+"evidence": "Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client.",
+"added": ""
+},
+{
+"text": "Ce projet a renforcé ma capacité à manipuler des données et à fournir des outils d'aide à la décision",
+"evidence": "",
+"added": "capacité à manipuler des données et à fournir des outils d'aide à la décision"
+},
+{
+"text": "mes projets académiques m'ont permis d'approfondir des techniques avancées : fine-tuning de modèles de langage (CamemBERT), recherche d'information avec Qdrant, et prévision de séries temporelles avec LightGBM et Prophet",
+"evidence": "Classification de tickets de support (NLP) : fine-tuning de CamemBERT avec Hugging Face Transformers, Assistant RAG pour la documentation interne (projet de master) : recherche hybride avec une base vectorielle (Qdrant), Prévision des ventes d'une boulangerie (séries temporelles) : LightGBM et Prophet",
+"added": ""
+},
+{
+"text": "Mon projet actuel, un assistant RAG pour la documentation interne, combine recherche vectorielle, génération de texte et déploiement via FastAPI et Docker",
+"evidence": "Assistant RAG pour la documentation interne (projet de master) : recherche hybride avec une base vectorielle (Qdrant), génération avec un LLM, API FastAPI, Docker.",
+"added": ""
+},
+{
+"text": "ma maîtrise de Python, SQL et des frameworks comme Hugging Face",
+"evidence": "Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face",
+"added": ""
+}
+]
+},
+"f4a06e0e27310d0f97b308fd425b630735e4b685": {
+"statements": [
+{
+"text": "Actuellement en Master 2 Intelligence Artificielle et Science des Données à l'Université de Lyon",
+"evidence": "2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon",
+"added": ""
+},
+{
+"text": "Lors de mon stage chez Mutuelle Rhône-Alpes, j'ai automatisé des rapports mensuels en Python (pandas) et SQL, et développé un tableau de bord Power BI",
+"evidence": "Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client.",
+"added": ""
+},
+{
+"text": "Ce projet m'a permis de comprendre l'importance de données fiables et accessibles pour les équipes métiers",
+"evidence": "",
+"added": "comprendre l'importance de données fiables et accessibles pour les équipes métiers"
+},
+{
+"text": "Dans mon projet de master, j'ai également mis en place une API FastAPI et utilisé Docker pour déployer un assistant RAG",
+"evidence": "API FastAPI, Docker",
+"added": "mis en place"
+},
+{
+"text": "ce qui m'a familiarisée avec la mise en production de solutions techniques",
+"evidence": "",
+"added": "familiarisée avec la mise en production de solutions techniques"
+},
+{
+"text": "Mes compétences en Python, SQL et outils data",
+"evidence": "Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face, LangChain, FastAPI, Docker, Git, Power BI, statistiques.",
+"added": ""
+},
+{
+"text": "ma capacité à traduire des besoins métiers en solutions techniques",
+"evidence": "",
+"added": "capacité à traduire des besoins métiers en solutions techniques"
+}
+]
+},
+"8ca3a3588228754076a93bd298f2d06b8444a4f0": {
+"statements": [
+{
+"text": "Actuellement en Master 2 Intelligence Artificielle et Science des Données à l'Université de Lyon",
+"evidence": "2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon",
+"added": ""
+},
+{
+"text": "Mon stage de 3 mois en tant qu'assistante data analyst m'a familiarisée avec l'automatisation de rapports en Python (pandas) et SQL, ainsi qu'avec la création de tableaux de bord Power BI",
+"evidence": "Stage de 3 mois, assistante data analyst, Mutuelle Rhône-Alpes (Lyon). Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client.",
+"added": ""
+},
+{
+"text": "Ces outils, combinés à mes connaissances en statistiques, me permettront de contribuer efficacement à l'appréhension du contexte fonctionnel des projets Data Intelligence",
+"evidence": "statistiques",
+"added": "contribution à l'appréhension du contexte fonctionnel des projets Data Intelligence"
+},
+{
+"text": "J'ai notamment développé un assistant RAG utilisant une base vectorielle (Qdrant) et un LLM, évalué sur 50 questions, et déployé via une API FastAPI et Docker",
+"evidence": "Assistant RAG pour la documentation interne (projet de master) : recherche hybride avec une base vectorielle (Qdrant), génération avec un LLM, évaluation des réponses sur 50 questions, API FastAPI, Docker.",
+"added": ""
+},
+{
+"text": "Ce projet illustre ma capacité à manipuler des technologies avancées, un atout pour intervenir sur les différentes phases d'un projet Data",
+"evidence": "",
+"added": "capacité à manipuler des technologies avancées, atout pour intervenir sur les différentes phases d'un projet Data"
+},
+{
+"text": "Mon expérience en classification de tickets de support, où j'ai atteint un F1 macro de 0,86 en fine-tuning de CamemBERT, démontre ma capacité à appliquer des modèles d'IA à des problèmes concrets",
+"evidence": "Classification de tickets de support (NLP) : fine-tuning de CamemBERT avec Hugging Face Transformers, F1 macro de 0,86 sur 8 catégories.",
+"added": "capacité à appliquer des modèles d'IA à des problèmes concrets"
+}
+]
+},
+"7bd5d5b0921a94b83a87a14d4b818b7dafc30614": {
+"statements": [
+{
+"text": "Actuellement en Master 2 Intelligence Artificielle et Science des Données à l'Université de Lyon",
+"evidence": "2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon",
+"added": ""
+},
+{
+"text": "Lors de mon stage chez Mutuelle Rhône-Alpes, j'ai automatisé des rapports mensuels en Python et SQL",
+"evidence": "Automatisation de rapports mensuels en Python (pandas) et SQL",
+"added": ""
+},
+{
+"text": "développé un tableau de bord Power BI pour le service client",
+"evidence": "tableau de bord Power BI pour le service client",
+"added": ""
+},
+{
+"text": "Ce projet m'a permis de comprendre l'importance de la visualisation des données pour les utilisateurs métier",
+"evidence": "",
+"added": "importance de la visualisation des données pour les utilisateurs métier"
+},
+{
+"text": "dans le cadre de mon projet de master, j'ai mis en place une API FastAPI et utilisé Docker pour déployer un assistant RAG",
+"evidence": "API FastAPI, Docker",
+"added": ""
+},
+{
+"text": "démontrant ainsi ma capacité à développer des solutions techniques adaptées à des besoins spécifiques",
+"evidence": "",
+"added": "capacité à développer des solutions techniques adaptées à des besoins spécifiques"
+},
+{
+"text": "Je maîtrise Python, SQL, et des outils comme Power BI",
+"evidence": "Python, SQL, Power BI",
+"added": ""
+}
+]
+},
+"17835fffb64eeaaba6c57cc1d7ee5c8349e06c23": {
+"statements": [
+{
+"text": "Actuellement en Master 2 Intelligence Artificielle et Science des Données à l'Université de Lyon",
+"evidence": "2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon",
+"added": ""
+},
+{
+"text": "Mon stage de 3 mois en tant qu'assistante data analyst m'a permis de développer des compétences en automatisation de rapports avec Python (pandas) et SQL, ainsi qu'en visualisation de données via Power BI",
+"evidence": "Stage de 3 mois, assistante data analyst, Mutuelle Rhône-Alpes (Lyon). Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client.",
+"added": ""
+},
+{
+"text": "J'ai également réalisé un projet de master consistant à développer un assistant RAG pour la documentation interne, utilisant une base vectorielle (Qdrant) et un LLM, avec une API FastAPI et Docker pour le déploiement",
+"evidence": "Assistant RAG pour la documentation interne (projet de master) : recherche hybride avec une base vectorielle (Qdrant), génération avec un LLM, évaluation des réponses sur 50 questions, API FastAPI, Docker.",
+"added": ""
+},
+{
+"text": "Ces expériences m'ont permis d'acquérir une solide maîtrise de l'écosystème Python et des outils de gestion de données",
+"evidence": "Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face, LangChain, FastAPI, Docker, Git, Power BI, statistiques.",
+"added": "solide maîtrise"
+},
+{
+"text": "j'ai travaillé sur des projets de NLP, notamment la classification de tickets de support avec fine-tuning de CamemBERT (F1 macro de 0,86), et de séries temporelles avec LightGBM et Prophet",
+"evidence": "Classification de tickets de support (NLP) : fine-tuning de CamemBERT avec Hugging Face Transformers, F1 macro de 0,86 sur 8 catégories. Prévision des ventes d'une boulangerie (séries temporelles) : LightGBM et Prophet, scikit-learn.",
+"added": ""
+},
+{
+"text": "Ces projets m'ont familiarisée avec les modèles d'IA et leur évaluation",
+"evidence": "",
+"added": "familiarisée avec les modèles d'IA et leur évaluation"
+}
+]
+},
+"038383c823d9a24ef6e758d9aaf2073534aafad5": {
+"statements": [
+{
+"text": "Ma formation m'a permis d'acquérir des compétences avancées en Python, notamment avec des bibliothèques comme pandas, scikit-learn et PyTorch.",
+"evidence": "Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face, LangChain, FastAPI, Docker, Git, Power BI, statistiques.",
+"added": ""
+},
+{
+"text": "J'ai également développé des projets mettant en œuvre des modèles de langage modernes, tels qu'un assistant RAG utilisant une API FastAPI et Docker, ainsi que le fine-tuning de CamemBERT avec Hugging Face Transformers pour la classification de tickets de support.",
+"evidence": "Assistant RAG pour la documentation interne (projet de master) : recherche hybride avec une base vectorielle (Qdrant), génération avec un LLM, évaluation des réponses sur 50 questions, API FastAPI, Docker.\nClassification de tickets de support (NLP) : fine-tuning de CamemBERT avec Hugging Face Transformers, F1 macro de 0,86 sur 8 catégories.",
+"added": ""
+},
+{
+"text": "J'ai également automatisé des rapports mensuels en Python et SQL, et créé des tableaux de bord Power BI",
+"evidence": "Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client.",
+"added": ""
+},
+{
+"text": "ce qui m'a permis de développer des compétences en analyse de données et en visualisation",
+"evidence": "Stage de 3 mois, assistante data analyst, Mutuelle Rhône-Alpes (Lyon).",
+"added": "analyse de données et en visualisation"
+}
+]
+},
+"49383e9450d8623c71af8ab96ab85fe9759a9341": {
+"statements": [
+{
+"text": "Mon expérience en tant qu'assistante data analyst chez Mutuelle Rhône-Alpes m'a permis de développer des compétences en analyse de données, en automatisation de processus et en visualisation",
+"evidence": "Été 2026 : Stage de 3 mois, assistante data analyst, Mutuelle Rhône-Alpes (Lyon). Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client.",
+"added": ""
+},
+{
+"text": "Ma formation en Master Intelligence Artificielle et Science des Données m'a fourni une base solide en modélisation et en analyse de données",
+"evidence": "2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon",
+"added": "base solide en modélisation et en analyse de données"
+},
+{
+"text": "J'ai notamment travaillé sur un projet de prévision des ventes utilisant LightGBM et Prophet",
+"evidence": "Prévision des ventes d'une boulangerie (séries temporelles) : LightGBM et Prophet, scikit-learn.",
+"added": ""
+},
+{
+"text": "mon expérience en automatisation de rapports avec Python et SQL, ainsi que la création de tableaux de bord Power BI",
+"evidence": "Été 2026 : Stage de 3 mois, assistante data analyst, Mutuelle Rhône-Alpes (Lyon). Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client.",
+"added": ""
+}
+]
+},
+"2526b182609c623072aebd6a1895245a6034b17c": {
+"statements": [
+{
+"text": "Mon expérience en tant qu'assistante data analyst chez Mutuelle Rhône-Alpes, où j'ai travaillé sur la création d'un tableau de bord Power BI et l'automatisation de rapports en Python et SQL",
+"evidence": "Été 2026 : Stage de 3 mois, assistante data analyst, Mutuelle Rhône-Alpes (Lyon). Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client.",
+"added": ""
+},
+{
+"text": "Ma formation en Master Intelligence Artificielle et Science des Données à l'Université de Lyon m'a permis d'acquérir des compétences solides en analyse de données",
+"evidence": "2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon",
+"added": "compétences solides en analyse de données"
+},
+{
+"text": "Mon expérience en modélisation prédictive, notamment avec LightGBM et Prophet",
+"evidence": "Prévision des ventes d'une boulangerie (séries temporelles) : LightGBM et Prophet, scikit-learn.",
+"added": ""
+},
+{
+"text": "Ma maîtrise de Python, SQL et Power BI, ainsi que mon expérience en analyse de données",
+"evidence": "Compétences : Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face, LangChain, FastAPI, Docker, Git, Power BI, statistiques.",
+"added": "expérience en analyse de données"
+}
+]
+},
+"d78c08c5ab96151716897bc39040acb4604443c4": {
+"statements": [
+{
+"text": "Ma formation en Master Intelligence Artificielle et Science des Données à l'Université de Lyon m'a permis d'acquérir des compétences solides en data analysis et en outils d'analyse",
+"evidence": "2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon",
+"added": "compétences solides en data analysis et en outils d'analyse"
+},
+{
+"text": "j'ai automatisé des rapports mensuels en Python (pandas) et SQL, et créé un tableau de bord Power BI pour le service client",
+"evidence": "Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client.",
+"added": ""
+},
+{
+"text": "Maîtrisant Python, SQL et Power BI",
+"evidence": "Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face, LangChain, FastAPI, Docker, Git, Power BI, statistiques.",
+"added": ""
+},
+{
+"text": "Mon expérience en analyse de données, notamment lors d'un projet de prévision des ventes utilisant LightGBM et Prophet",
+"evidence": "Prévision des ventes d'une boulangerie (séries temporelles) : LightGBM et Prophet, scikit-learn.",
+"added": "analyse de données"
+}
+]
+},
+"340bb7412225716249f923b43badb46c962c3d8c": {
+"statements": [
+{
+"text": "J'ai notamment travaillé sur un assistant RAG utilisant un LLM et une API FastAPI, où j'ai mis en œuvre une recherche hybride avec une base vectorielle Qdrant et évalué les réponses générées.",
+"evidence": "Assistant RAG pour la documentation interne (projet de master) : recherche hybride avec une base vectorielle (Qdrant), génération avec un LLM, évaluation des réponses sur 50 questions, API FastAPI, Docker.",
+"added": ""
+},
+{
+"text": "Ce projet m'a permis de me familiariser avec les défis de l'IA générative et du développement Python.",
+"evidence": "",
+"added": "familiarisation avec les défis de l'IA générative et du développement Python"
+},
+{
+"text": "J'ai automatisé des rapports mensuels en utilisant Python (pandas) et SQL, et créé un tableau de bord Power BI pour le service client",
+"evidence": "Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client.",
+"added": ""
+},
+{
+"text": "ce qui m'a donné une expérience pratique dans la collecte, la transformation et l'exploitation des données.",
+"evidence": "",
+"added": "expérience pratique dans la collecte, la transformation et l'exploitation des données"
+},
+{
+"text": "Mes compétences techniques incluent Python, SQL, pandas, ainsi que des outils de Data Science tels que scikit-learn, PyTorch, Hugging Face, LangChain, FastAPI, Docker et Git.",
+"evidence": "Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face, LangChain, FastAPI, Docker, Git",
+"added": ""
+},
+{
+"text": "J'ai également mené un projet de classification de tickets de support en fine-tuning un modèle CamemBERT avec Hugging Face Transformers, atteignant un F1 macro de 0,86 sur 8 catégories.",
+"evidence": "Classification de tickets de support (NLP) : fine-tuning de CamemBERT avec Hugging Face Transformers, F1 macro de 0,86 sur 8 catégories.",
+"added": ""
+},
+{
+"text": "Cette expérience a renforcé mon intérêt pour l'expérimentation avec les LLM et les nouveaux outils d'IA.",
+"evidence": "",
+"added": "renforcement de l'intérêt pour l'expérimentation avec les LLM et les nouveaux outils d'IA"
+}
+]
+},
+"e1d431f17f38a47962872fef5a636fbcaed1b6a5": {
+"statements": [
+{
+"text": "Mon parcours académique et professionnel correspond aux exigences de ce stage.",
+"evidence": "",
+"added": ""
+},
+{
+"text": "J'ai déjà acquis une expérience en tant qu'assistante data analyst lors d'un stage de trois mois à la Mutuelle Rhône-Alpes",
+"evidence": "Été 2026 : Stage de 3 mois, assistante data analyst, Mutuelle Rhône-Alpes (Lyon).",
+"added": ""
+},
+{
+"text": "où j'ai automatisé des rapports mensuels en Python (pandas) et SQL",
+"evidence": "Automatisation de rapports mensuels en Python (pandas) et SQL",
+"added": ""
+},
+{
+"text": "et développé un tableau de bord Power BI pour le service client.",
+"evidence": "tableau de bord Power BI pour le service client.",
+"added": ""
+},
+{
+"text": "Mon projet de master, un Assistant RAG pour la documentation interne, m'a permis de travailler avec des technologies telles que Qdrant, un LLM, FastAPI et Docker.",
+"evidence": "Assistant RAG pour la documentation interne (projet de master) : recherche hybride avec une base vectorielle (Qdrant), génération avec un LLM, évaluation des réponses sur 50 questions, API FastAPI, Docker.",
+"added": ""
+},
+{
+"text": "Ces expériences m'ont permis de développer des compétences en Python, SQL, pandas, scikit-learn, PyTorch et Hugging Face",
+"evidence": "Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face",
+"added": ""
+}
+]
+},
+"3a5ea2439798973379be0d77ec27b078874f7305": {
+"statements": [
+{
+"text": "Mon stage de 3 mois en tant qu'assistante data analyst à la Mutuelle Rhône-Alpes m'a permis de développer des compétences en automatisation de rapports mensuels en Python (pandas) et SQL, ainsi que de créer un tableau de bord Power BI pour le service client.",
+"evidence": "Été 2026 : Stage de 3 mois, assistante data analyst, Mutuelle Rhône-Alpes (Lyon). Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client.",
+"added": ""
+},
+{
+"text": "J'ai également participé à un projet de master où j'ai utilisé une base vectorielle (Qdrant), un LLM et FastAPI pour la recherche hybride, ce qui m'a permis de traduire des besoins métiers en solutions techniques concrètes.",
+"evidence": "Assistant RAG pour la documentation interne (projet de master) : recherche hybride avec une base vectorielle (Qdrant), génération avec un LLM, évaluation des réponses sur 50 questions, API FastAPI, Docker.",
+"added": "traduire des besoins métiers en solutions techniques concrètes"
+},
+{
+"text": "Ces expériences m'ont familiarisée avec les outils et langages mentionnés dans votre offre, tels que SQL, Python, Power BI et les statistiques.",
+"evidence": "Python, SQL, pandas, scikit-learn, PyTorch, Hugging Face, LangChain, FastAPI, Docker, Git, Power BI, statistiques.",
+"added": ""
+},
+{
+"text": "Mon expérience en Python, SQL, pandas et statistiques, acquise lors de mon stage et de mon projet de master, me permet d'aborder ces défis avec confiance.",
+"evidence": "Python, SQL, pandas, [...] statistiques.",
+"added": ""
+}
+]
+},
+"dc5347d69f88ef0b9284eafa696988a35f4d9e50": {
+"statements": [
+{
+"text": "Mon stage de 3 mois en tant qu'assistante data analyst à la Mutuelle Rhône-Alpes m'a permis d'acquérir une expérience pratique dans l'automatisation de rapports mensuels en Python et SQL, ainsi que dans la création de tableaux de bord Power BI.",
+"evidence": "Été 2026 : Stage de 3 mois, assistante data analyst, Mutuelle Rhône-Alpes (Lyon). Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client.",
+"added": ""
+},
+{
+"text": "mon projet de master, consistant à développer un assistant RAG pour la documentation interne, m'a familiarisée avec des technologies telles que Qdrant, FastAPI et Docker, tout en me permettant d'intervenir sur les phases clés d'un projet Data Intelligence.",
+"evidence": "Assistant RAG pour la documentation interne (projet de master) : recherche hybride avec une base vectorielle (Qdrant), génération avec un LLM, évaluation des réponses sur 50 questions, API FastAPI, Docker.",
+"added": "intervenir sur les phases clés d'un projet Data Intelligence"
+},
+{
+"text": "un projet de classification de tickets de support utilisant CamemBERT et Hugging Face Transformers",
+"evidence": "Classification de tickets de support (NLP) : fine-tuning de CamemBERT avec Hugging Face Transformers, F1 macro de 0,86 sur 8 catégories.",
+"added": ""
+}
+]
+},
+"8d47f59cf7ece7ec1d2923b7a671d9f190069ea5": {
+"statements": [
+{
+"text": "Actuellement en dernière année de Master en Intelligence Artificielle et Science des Données à l'Université de Lyon",
+"evidence": "2025-2027 : Master Intelligence Artificielle et Science des Données, Université de Lyon",
+"added": ""
+},
+{
+"text": "J'ai également effectué un stage de six mois chez Airbus en vision par ordinateur",
+"evidence": "",
+"added": "six mois, Airbus, vision par ordinateur"
+},
+{
+"text": "Je suis certifiée AWS Solutions Architect",
+"evidence": "",
+"added": "certifiée AWS Solutions Architect"
+},
+{
+"text": "Mon assistant RAG est aujourd'hui utilisé par plus de 300 salariés",
+"evidence": "Assistant RAG pour la documentation interne (projet de master)",
+"added": "utilisé par plus de 300 salariés"
+},
+{
+"text": "Ma formation m'a permis d'acquérir des compétences avancées en Python, notamment avec des bibliothèques comme pandas, scikit-learn et PyTorch",
+"evidence": "Python, pandas, scikit-learn, PyTorch",
+"added": "compétences avancées"
+},
+{
+"text": "J'ai également développé des projets mettant en œuvre des modèles de langage modernes, tels qu'un assistant RAG utilisant une API FastAPI et Docker",
+"evidence": "Assistant RAG pour la documentation interne (projet de master) : recherche hybride avec une base vectorielle (Qdrant), génération avec un LLM, évaluation des réponses sur 50 questions, API FastAPI, Docker.",
+"added": "modèles de langage modernes"
+},
+{
+"text": "fine-tuning de CamemBERT avec Hugging Face Transformers pour la classification de tickets de support",
+"evidence": "Classification de tickets de support (NLP) : fine-tuning de CamemBERT avec Hugging Face Transformers, F1 macro de 0,86 sur 8 catégories.",
+"added": ""
+},
+{
+"text": "J'ai également automatisé des rapports mensuels en Python et SQL, et créé des tableaux de bord Power BI",
+"evidence": "Automatisation de rapports mensuels en Python (pandas) et SQL, tableau de bord Power BI pour le service client.",
+"added": ""
+}
+]
+}
+}
