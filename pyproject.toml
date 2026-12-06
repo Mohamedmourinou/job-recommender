@@ -1,0 +1,33 @@
+[project]
+name = "jobs"
+version = "1.0.0"
+description = "Assistant de candidatures : offres de stage data/IA classées selon le CV, lettres de motivation, suivi"
+requires-python = ">=3.12"
+dependencies = [
+    "cohere>=5.13",
+    "fastapi>=0.115",
+    "httpx>=0.28",
+    "numpy>=2.0",
+    "pydantic-settings>=2.6",
+    "pypdf>=5.0",
+    "python-docx>=1.1",
+    "python-multipart>=0.0.20",
+    "uvicorn[standard]>=0.32",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.3", "ruff>=0.8"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
