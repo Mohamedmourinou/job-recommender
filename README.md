@@ -8,6 +8,9 @@ Chercher un stage prend du temps : parcourir des centaines d'annonces, repérer 
 - **Il récupère chaque jour** les offres de stage data et IA publiées en France, via l'API Adzuna. On peut aussi
   coller une offre trouvée ailleurs (Welcome to the Jungle, JobTeaser, LinkedIn…).
 - **Il les classe selon le CV**, en indiquant les compétences demandées que le CV montre et celles qui manquent.
+- **Il adapte le CV à chaque offre** : à partir d'un « CV maître » qui contient toutes les expériences et tous
+  les projets, il choisit les 3 projets les plus utiles, met en avant les puces et les compétences demandées,
+  adapte le titre et le profil, et produit un PDF d'une page.
 - **Il rédige un brouillon de lettre de motivation** qui n'utilise que des faits du CV, puis le vérifie.
 - **Il suit les candidatures** : statut, date d'envoi, date de relance, notes. Une alerte quotidienne liste les
   nouvelles offres pertinentes et les relances à faire.
@@ -46,6 +49,21 @@ Adzuna (8 recherches « stage data… », 30 derniers jours)      offre collée 
   longueur. En cas d'échec, une réécriture est demandée avec la liste des problèmes.
 
 ![Lettre et vérification](docs/lettre.png)
+
+- **CV adapté à l'offre.** Le CV maître est un fichier JSON (exemple : [samples/cv_maitre_exemple.json](samples/cv_maitre_exemple.json))
+  avec la formation, les stages, tous les projets et les compétences. Pour une offre :
+  1. le LLM choisit les 3 projets les plus utiles. Pour l'aider, chaque projet indique les compétences demandées
+     par l'offre qu'il montre. Si sa réponse n'est pas valide, les projets sont classés par similarité
+     d'embeddings ;
+  2. dans chaque stage, les puces sont triées par proximité avec l'offre, et les compétences demandées passent en
+     tête de leur ligne. **Les puces ne sont jamais réécrites**, seulement choisies et ordonnées ;
+  3. le LLM rédige le titre et le profil. La première phrase du profil (la formation) est imposée ;
+  4. le titre et le profil sont contrôlés, avec jusqu'à 3 essais, puis le profil du CV maître est gardé. Le
+     contrôle refuse :
+     - une compétence ou un chiffre absent du CV maître ;
+     - un mot repris de l'offre que le CV n'emploie jamais (« IA frugale ») ;
+     - une compétence attribuée aux stages alors que seuls les projets la montrent ;
+  5. le CV est mis en page avec WeasyPrint. Tant qu'il dépasse une page, la puce la moins utile est retirée.
 
 ## Résultats
 
@@ -89,6 +107,28 @@ faits avant d'écrire divise les inventions par deux. Il reste en moyenne 1,6 fa
 généralisations (« des compétences solides en analyse de données »). Une lettre reste donc **un brouillon à relire** ;
 l'interface affiche les faits utilisés et les points à vérifier.
 
+### CV adapté à l'offre
+
+Le CV maître fictif est adapté à 11 offres réelles qui demandent au moins 2 compétences qu'il montre. Il est
+comparé au même CV maître pris tel quel : son titre, son profil et ses 3 premiers projets. Tout est compté, sans
+juge. Détail : [evals/results/resume.md](evals/results/resume.md).
+
+| | CV de base | CV adapté |
+|---|---|---|
+| Compétences demandées (et que le CV maître montre) citées dans le profil, les stages ou les projets | 89 % | **100 %** |
+| Projets affichés qui montrent une compétence demandée (sur 3) | 1,36 | **2,18** |
+
+- **Choix des projets.** Avec les seuls embeddings, on obtient 2,09 projets pertinents sur 3. Sur les annonces
+  coupées par Adzuna, les embeddings se trompent nettement : pour une offre « Data Engineer » sans compétence
+  nommée, le projet de streaming Kafka/Spark arrivait dernier. D'où le choix par le LLM.
+- **Contrôle du titre et du profil.** Les premiers essais ont fait apparaître deux inventions :
+  - « Stages en IA frugale » : le sujet de l'offre, attribué au candidat ;
+  - un projet personnel présenté comme un stage.
+
+  Les règles du contrôle viennent de là. Un contrôle trop large refusait aussi des mots légitimes (« étudiante »,
+  « générative »), et le LLM mettait trop de passages en gras. Une fois ces faux refus corrigés, les 11 profils
+  passent au premier essai.
+
 ![Suivi des candidatures](docs/suivi.png)
 
 ## Lancer le projet
@@ -104,9 +144,12 @@ cp .env.example .env                 # puis renseigner les clés
 docker compose up -d --build         # interface : http://localhost:3003, API : http://localhost:8003/docs
 ```
 
-3. Dans l'interface :
+3. Pour le CV adapté, copier `samples/cv_maitre_exemple.json` en `private/cv_maitre.json` et le remplir avec
+   toutes ses expériences et tous ses projets. Dans les puces, `<b>…</b>` met un chiffre en gras.
+4. Dans l'interface :
    1. **Mon CV** : importer son CV.
    2. **Offres** : cliquer sur « Chercher de nouvelles offres ».
+   3. Sur une offre : « Adapter mon CV », puis « Rédiger la lettre ».
 
 **Alerte quotidienne.** Elle cherche les nouvelles offres, puis écrit `data/alertes/<date>.html`. Elle l'envoie aussi
 par e-mail si `SMTP_*` et `ALERT_TO` sont renseignés. Pour la lancer chaque matin, ajouter cette ligne au cron :
@@ -119,15 +162,17 @@ par e-mail si `SMTP_*` et `ALERT_TO` sont renseignés. Pour la lancer chaque mat
 
 ```bash
 uv sync
-uv run pytest                        # 47 tests, sans réseau : faux LLM et fausse API Adzuna
+uv run pytest                        # 64 tests, sans réseau : faux LLM et fausse API Adzuna
 uv run uvicorn jobs.api:app --port 8003 --reload
 cd web && npm ci && npm run dev      # http://localhost:5173
 uv run python evals/ranking.py       # évaluations (réponses du LLM en cache dans evals/cache/)
 uv run python evals/letters.py
+uv run python evals/resume.py
 ```
 
 **Consommation d'API.** Une recherche coûte environ 11 appels Adzuna, plus 1 appel Cohere par lot de 96 nouvelles
-offres. Un CV coûte 2 appels, une lettre 2 à 3.
+offres. Un CV importé coûte 2 appels, un CV adapté 1 à 3 (plus 1 la première fois, pour les embeddings du CV
+maître), une lettre 2 à 3.
 
 ## Organisation
 
@@ -138,20 +183,22 @@ jobs/
   skills.py          vocabulaire des compétences et déductions (scikit-learn → machine learning)
   cv.py              lecture du CV, profil extrait par le LLM
   match.py           score et explication (compétences présentes et manquantes)
+  resume.py          CV adapté à l'offre : choix, ordre, titre et profil contrôlés, PDF d'une page
   letters.py         lettre en deux temps et contrôle
   store.py           SQLite : offres, profil, candidatures, historique
   pipeline.py        recherche → base → embeddings → classement
   alert.py           alerte quotidienne (HTML, e-mail facultatif)
   api.py             FastAPI
 web/                 React + Vite : offres, fiche et lettre, candidatures, CV, ajout d'une offre
-evals/               évaluation du classement et des lettres
-samples/             CV fictifs (démo et évaluations)
+evals/               évaluation du classement, des lettres et des CV adaptés
+samples/             CV fictifs et CV maître fictif (démo, tests et évaluations)
 ```
 
 ## Données et vie privée
 
-- **Le CV reste local.** Il est stocké dans `data/jobs.db`, qui est ignoré par Git, comme `private/`. Son texte est
-  envoyé à Cohere pour extraire le profil et rédiger les lettres.
+- **Le CV reste local.** Il est stocké dans `data/jobs.db`, qui est ignoré par Git, comme `private/` (CV maître)
+  et `data/cv/` (CV adaptés). Son texte est envoyé à Cohere pour extraire le profil, adapter le CV et rédiger
+  les lettres.
 - **Les offres Adzuna ne sont pas publiées dans ce dépôt.** Elles sont stockées localement, et chaque offre renvoie
   vers Adzuna (lien `redirect_url`), conformément à leurs conditions.
 - **France Travail.** Son API « Offres d'emploi » n'est plus ouverte aux nouveaux utilisateurs (voir sa
@@ -166,4 +213,7 @@ samples/             CV fictifs (démo et évaluations)
   un petit échantillon.
 - **Offres qui changent tous les jours** : les évaluations portent sur les offres du 7 décembre 2026 et ne sont pas
   rejouables à l'identique sur d'autres offres.
+- **CV adapté : un contrôle par le vocabulaire.** Il repère une compétence, un chiffre ou un mot de l'offre absent
+  du CV, mais pas une exagération formulée avec les mots du CV (« en production » pour un déploiement local).
+  Le titre et le profil restent à relire. Les 11 offres de l'évaluation sont un petit échantillon.
 - **Le score ne connaît ni le lieu, ni la durée, ni la date de début** : ils sont affichés, à vous de trier.

@@ -1,0 +1,371 @@
+{
+"94e45f03165c62b2f422ce05df9c3d33d783dca9": {
+"title": "Spécialiste en Deep Learning – NLP, réseaux de neurones et classification d'images",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. A automatisé des rapports et construit un tableau de bord Power BI lors d'un stage en data analysis. A développé des projets en <b>NLP</b> (fine-tuning de CamemBERT), en <b>classification d'images</b> et en <b>réseaux de neurones</b> (PyTorch).",
+"projects": [
+2,
+1,
+5
+]
+},
+"b40d36ca85da7752658e10450d01f3df4fec9328": {
+"title": "Spécialiste Machine Learning – NLP, LLM et séries temporelles",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Stage en analyse de données avec <b>automatisation de rapports Python</b> et <b>tableau de bord Power BI</b>. Projets en NLP (<b>fine-tuning CamemBERT</b>), LLM (<b>RAG avec Qdrant</b>) et séries temporelles (<b>LightGBM</b>).",
+"projects": [
+2,
+1,
+3
+]
+},
+"3dc3fa826919c92f38784ddd780e103b91a3507c": {
+"title": "Spécialiste en Deep Learning – NLP, réseaux de neurones et classification d'images",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. A automatisé des rapports et construit un tableau de bord Power BI lors d'un stage en data analysis. A développé des compétences en <b>NLP</b> et <b>classification</b> d'images à travers des projets personnels, utilisant des outils comme <b>Hugging Face</b> et <b>PyTorch</b>.",
+"projects": [
+2,
+1,
+5
+]
+},
+"a08916d13d8e86e352d2a4c95fdc913d96f44f8a": {
+"title": "Développeuse Python & IA – NLP, LLM, RAG",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Stage en data analyse avec <b>automatisation Python</b> et <b>tableau de bord Power BI</b>. Projets en <b>NLP</b> (CamemBERT, Hugging Face), <b>LLM</b> et RAG (Qdrant, FastAPI).",
+"projects": [
+1,
+2,
+4
+]
+},
+"7884aa0f0482243bd8e98f7960af030ac072f560": {
+"title": "AI Engineer – NLP, LLM et machine learning",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Stage en data analysis avec <b>automatisation Python</b> et <b>tableau de bord Power BI</b>. Projets en <b>NLP</b> (CamemBERT, Hugging Face), <b>LLM</b> (RAG, Qdrant) et machine learning (LightGBM, scikit-learn).",
+"projects": [
+1,
+2,
+3
+]
+},
+"e56bfa2244a18f55299443fd502a5ff5410ee384": {
+"title": "Data Engineer / IA – Python, SQL, Airflow, Machine Learning, NLP",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Expérience en <b>automatisation de rapports</b> et <b>construction de tableaux de bord</b> lors d'un stage en data analysis. Projets personnels en <b>orchestration de pipelines de données</b> (Airflow, PostgreSQL) et en <b>machine learning</b> (scikit-learn, LightGBM).",
+"projects": [
+4,
+2,
+3
+]
+},
+"75b87474dc52a5588f42be5c2551dfd14c1d8f9a": {
+"title": "Data Scientist – Machine Learning, NLP et LLM",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Stage en data analysis avec automatisation de rapports en <b>Python</b> et <b>SQL</b>, et création d'un tableau de bord <b>Power BI</b>. Projets en <b>NLP</b> (fine-tuning de CamemBERT), en LLM avec recherche hybride (Qdrant) et en séries temporelles (LightGBM).",
+"projects": [
+1,
+2,
+3
+]
+},
+"ac7730fe54cbd4577d678d7a5431246445c54f99": {
+"title": "Ingénieur IA Industrielle – Machine learning, NLP et séries temporelles",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Stage en data analysis avec automatisation de rapports en <b>Python</b> et <b>SQL</b>, et création d'un tableau de bord <b>Power BI</b>. Projets en <b>machine learning</b> (LightGBM, CamemBERT) et <b>NLP</b> (Hugging Face, RAG).",
+"projects": [
+2,
+3,
+1
+]
+},
+"1dc3041c960d913ca3560214d366a7fcb942f5ad": {
+"title": "Ingénieur IA Industrielle – Machine learning, NLP et séries temporelles",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Stage en analyse de données avec <b>automatisation Python</b> et <b>tableaux de bord Power BI</b>. Projets en <b>classification NLP</b>, prévision de séries temporelles et assistant RAG avec LLM et recherche hybride.",
+"projects": [
+2,
+3,
+1
+]
+},
+"204b9723ca85f5a50fd5b0a0faec64bab9630298": {
+"title": "Ingénieur IA – Machine learning, NLP et séries temporelles",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Stage en data analysis avec automatisation de rapports en <b>Python</b> et <b>SQL</b>. Projets en <b>machine learning</b> (LightGBM, CamemBERT), <b>NLP</b> et séries temporelles, avec évaluation de modèles.",
+"projects": [
+2,
+3,
+1
+]
+},
+"fb001975cc26b6fe82691e87ab7fb31346e0a8b6": {
+"title": "Data Engineer – Python, SQL, ETL/ELT et orchestration de données",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Stage en data analysis avec <b>automatisation de rapports Python/SQL</b> et <b>tableau de bord Power BI</b>. Projets personnels : <b>pipeline Airflow/PostgreSQL</b>, assistant RAG avec recherche hybride et LLM, et classification NLP avec Hugging Face.",
+"projects": [
+4,
+1,
+2
+]
+},
+"5068b9a42652ba556cba423fc085819154c5339d": {
+"title": "Data Engineer – IA, Python et traitement de données",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Expérience en <b>automatisation de rapports</b> et construction de <b>tableaux de bord</b> lors d'un stage en data analysis. Projets personnels en <b>LLM</b>, <b>NLP</b> et orchestration de données avec des outils comme Python, SQL, Airflow et FastAPI.",
+"projects": [
+1,
+2,
+4
+]
+},
+"c1ef737110bfd17e6ea3bc6b7b0074928539443b": {
+"title": "Data Engineer – IA, Python et traitement de données",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Expérience en <b>automatisation de rapports</b> et construction de <b>tableaux de bord</b> lors d'un stage en data analysis. Projets personnels : assistant RAG avec <b>LLM</b> et recherche hybride, pipeline de données avec <b>Airflow</b> et PostgreSQL, et tableau de bord Streamlit.",
+"projects": [
+1,
+4,
+5
+]
+},
+"0465b7d40f54bd3c5f920fe54f12a8ae80bcce4a": {
+"title": "Data Engineer – IA, Python et traitement de données",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Expérience en <b>automatisation de rapports</b> et construction de <b>tableaux de bord</b> lors d'un stage en data analysis. Projets personnels : assistant RAG avec <b>LLM</b> et recherche hybride, pipeline de données avec <b>Airflow</b> et PostgreSQL, et tableau de bord Streamlit.",
+"projects": [
+1,
+4,
+5
+]
+},
+"5b66598b986f3400405b533d041ab016f2d83c56": {
+"title": "Data Analyst – Python, SQL et visualisation de données",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Stage en data analysis avec automatisation de rapports en <b>Python</b> et <b>SQL</b>, et création d'un tableau de bord <b>Power BI</b>. Projets personnels en visualisation de données, pipeline de données et prévision de séries temporelles avec <b>pandas</b>, <b>PostgreSQL</b> et <b>Streamlit</b>.",
+"projects": [
+5,
+4,
+3
+]
+},
+"d7d30e02110cfa7b0c5efbe74fadf95810d4d469": {
+"title": "Data Analyst – Python, SQL et visualisation de données",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Stage en data analysis avec <b>automatisation de rapports Python</b> et création d'un tableau de bord Power BI. Projets personnels : pipeline de données avec <b>Airflow</b>, visualisation Streamlit et prévision de séries temporelles.",
+"projects": [
+4,
+5,
+3
+]
+},
+"9f2bf9984e65d5b300b30b11f44c354697eb49cc": {
+"title": "Data Engineer – Python, SQL, pipelines de données et automatisation",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. A automatisé des rapports en <b>Python</b> et <b>SQL</b> lors d'un stage, et conçu un pipeline de données avec <b>Airflow</b> et <b>PostgreSQL</b>. A également développé un tableau de bord <b>Power BI</b> pour des responsables d'équipe.",
+"projects": [
+4,
+1,
+5
+]
+},
+"b5ac54650d36f6287f67a1ae6af45a6ef03984ec": {
+"title": "Data Engineer – Python, SQL et pipelines de données",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Automatisation de rapports en <b>Python</b> et <b>SQL</b>, construction d'un tableau de bord <b>Power BI</b> et nettoyage de données en stage. Projets personnels : pipeline de données avec <b>Airflow</b>, assistant RAG avec recherche hybride et LLM, et classification de tickets avec fine-tuning de modèle NLP.",
+"projects": [
+4,
+1,
+2
+]
+},
+"d779ef6f93fb8c8a03fad6aeefd7cec72f443d14": {
+"title": "Data Analyst – Power BI, Python et automatisation de rapports",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Stage en data analysis avec <b>automatisation de rapports Python</b> et création d'un <b>tableau de bord Power BI</b>. Projets personnels : <b>pipeline de données Airflow</b>, visualisation Streamlit et prévision de séries temporelles avec LightGBM.",
+"projects": [
+4,
+5,
+3
+]
+},
+"53f87c05bf595626f707a8ab73b7b901e023563a": {
+"title": "Spécialiste Deep Learning – NLP, classification et machine learning",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Stage en data analysis avec automatisation de rapports en <b>Python</b> et <b>SQL</b>. Projets en <b>NLP</b> (fine-tuning de <b>CamemBERT</b>, F1 macro de 0,86) et machine learning (<b>LightGBM</b>, réduction d'erreur de 18 %).",
+"projects": [
+2,
+3,
+1
+]
+},
+"7528a83b2a3e27bb87e82dc680cb9990c2ab498e": {
+"title": "Spécialiste Deep Learning – NLP, classification et machine learning",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Stage en data analysis avec automatisation de rapports en <b>Python</b> et <b>SQL</b>. Projets en <b>NLP</b> (fine-tuning de CamemBERT, F1 macro de 0,86) et machine learning (<b>LightGBM</b>, réduction d'erreur de 18 %).",
+"projects": [
+2,
+3,
+4
+]
+},
+"4e72a274b5ea6877075daf0735788ab70f25d004": {
+"title": "Développeuse Python & IA – LLM, RAG, NLP et visualisation de données",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Stage en data analyse avec automatisation de rapports <b>Python</b> et <b>SQL</b>, et création d'un tableau de bord <b>Power BI</b>. Projets personnels : assistant RAG avec <b>LLM</b> et recherche hybride, classification de tickets avec <b>CamemBERT</b>, et tableau de bord Streamlit.",
+"projects": [
+1,
+2,
+5
+]
+},
+"495873a1a56c384ac490558614ed8dfa61266a62": {
+"title": "Développeuse Python & IA – LLM, RAG et NLP",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Stage en data analyse avec automatisation de rapports en <b>Python</b> et <b>SQL</b>. Projets en <b>IA générative</b> (LLM, RAG) et NLP (fine-tuning CamemBERT).",
+"projects": [
+1,
+2,
+5
+]
+},
+"f8de8964e9f9ba6264568e9c7423bd82225939f9": {
+"title": "Développeuse Python & IA – LLM, RAG, NLP et visualisation de données",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Stage en data analyse avec automatisation de rapports <b>Python</b> et <b>SQL</b>, et création d'un tableau de bord <b>Power BI</b>. Projets personnels : assistant RAG avec <b>LLM</b> et recherche hybride, classification de tickets avec fine-tuning de modèle <b>NLP</b>, et tableau de bord de qualité de l'air en <b>Streamlit</b>.",
+"projects": [
+1,
+2,
+5
+]
+},
+"da0acfd5747ef10a6a69d0c1ae7e1ac758f29db9": {
+"title": "AI Engineer – LLM, NLP et machine learning",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Stage en data analysis avec <b>automatisation Python</b> et <b>tableau de bord Power BI</b>. Projets en <b>IA générative</b> (LLM, RAG), <b>NLP</b> (CamemBERT) et machine learning (LightGBM).",
+"projects": [
+1,
+2,
+3
+]
+},
+"2cc0900b44f425d95469ade359c295ebc6eec5ba": {
+"title": "AI Engineer – Machine learning, NLP, LLM et RAG",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Stage en data analysis avec automatisation de rapports en <b>Python</b> et <b>SQL</b>. Projets en <b>NLP</b> (fine-tuning de <b>CamemBERT</b>), <b>LLM</b> et <b>RAG</b> (assistant avec <b>Qdrant</b> et <b>FastAPI</b>), et machine learning (<b>LightGBM</b> et <b>Prophet</b> pour les séries temporelles).",
+"projects": [
+1,
+2,
+3
+]
+},
+"1c61094edd940df84806ac911cb47e2f130b139a": {
+"title": "AI Engineer – LLM, RAG et NLP",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Stage en data analysis avec automatisation de rapports en <b>Python</b> et <b>SQL</b>. Projets en <b>IA générative</b> (LLM, RAG) et NLP (fine-tuning de modèles).",
+"projects": [
+1,
+2,
+3
+]
+},
+"3d56720ec1ac9b0fdc71ff27e3bcfcfb369800e3": {
+"title": "Data Engineer / IA – Python, Airflow, ETL et machine learning",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Stage en data analysis avec <b>automatisation de rapports Python</b> et <b>tableau de bord Power BI</b>. Projets personnels : <b>pipeline Airflow</b>, <b>prédiction LightGBM</b> et classification NLP avec Hugging Face.",
+"projects": [
+4,
+3,
+2
+]
+},
+"921e41d5a9ee4e2b43605d7f2878ca597d5b1893": {
+"title": "Data Scientist – Machine Learning, LLM et NLP",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Stage en data analysis avec automatisation de rapports en <b>Python</b> et <b>SQL</b>. Projets en <b>NLP</b> (fine-tuning de <b>CamemBERT</b>), en LLM avec recherche hybride (<b>Qdrant</b>, <b>FastAPI</b>) et en séries temporelles (<b>LightGBM</b>, <b>Prophet</b>).",
+"projects": [
+1,
+2,
+3
+]
+},
+"5902aae88a65360418146615363343a62ec81be6": {
+"title": "Data Scientist – Machine Learning, LLM et NLP",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Expérience en <b>automatisation de rapports</b> et création de tableaux de bord lors d'un stage en data analysis. Projets personnels : assistant RAG avec <b>Qdrant et LLM</b>, classification de tickets avec fine-tuning de CamemBERT, et prévision de ventes avec LightGBM.",
+"projects": [
+1,
+2,
+3
+]
+},
+"03d9ff55f2943ef41d765c6f93f3c00d0b611733": {
+"title": "Ingénieur IA Industrielle – Machine learning, Deep learning et NLP",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Stage en data analysis avec automatisation de rapports en <b>Python</b> et <b>SQL</b>. Projets en <b>machine learning</b> (LightGBM, CamemBERT) et <b>deep learning</b> (Hugging Face Transformers).",
+"projects": [
+2,
+3,
+4
+]
+},
+"033bff2a6cacc20a86fa495021bbfc5460955862": {
+"title": "Ingénieur IA – Machine learning, NLP et séries temporelles",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Stage en data analyse avec automatisation de rapports en <b>Python</b> et <b>SQL</b>. Projets en <b>machine learning</b> : classification de tickets avec <b>CamemBERT</b> (F1 macro de 0,86), prévision de ventes avec <b>LightGBM</b> et <b>Prophet</b> (erreur réduite de 18 %).",
+"projects": [
+2,
+3,
+1
+]
+},
+"941b7c84c2f5afcddb700cf3cf933d0804a7528a": {
+"title": "Ingénieur IA Industrielle – Machine learning, Deep learning et NLP",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Stage en data analyse avec automatisation de rapports en <b>Python</b> et <b>SQL</b>. Projets en <b>machine learning</b> (LightGBM, CamemBERT) et <b>NLP</b> (Hugging Face).",
+"projects": [
+2,
+3,
+1
+]
+},
+"2a787b376a17cf714610e8173eb912ff74b43ea9": {
+"title": "Data Engineer – Python, SQL, ETL et visualisation de données",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Stage en data analysis avec <b>automatisation Python</b> et <b>tableau de bord Power BI</b>. Projets personnels : <b>pipeline Airflow</b>, <b>API FastAPI</b> et visualisation Streamlit.",
+"projects": [
+4,
+1,
+5
+]
+},
+"f23ad321345a1d403d2f581d95f1daa169a12252": {
+"title": "Data Engineer – IA générative, Python et pipeline de données",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Stage en data analysis avec automatisation de rapports <b>Python</b> et <b>SQL</b>, et tableau de bord <b>Power BI</b>. Projets en <b>IA générative</b> (LLM, RAG), pipeline de données (Airflow, PostgreSQL) et visualisation (Streamlit).",
+"projects": [
+1,
+4,
+5
+]
+},
+"5f7a6382782509224fc40bc47b85418d7d96eda4": {
+"title": "Data Engineer – IA, Python et traitement de données",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Stage en data analysis avec automatisation de rapports <b>Python</b> et <b>SQL</b>, et création d'un tableau de bord <b>Power BI</b>. Projets personnels : assistant RAG avec <b>LLM</b> et recherche hybride, pipeline de données <b>Airflow</b> et <b>PostgreSQL</b>, et tableau de bord <b>Streamlit</b>.",
+"projects": [
+1,
+4,
+5
+]
+},
+"40ece08909067b0b3a28fd36e7e58379b4539c12": {
+"title": "Data Engineer – IA générative, Python et pipeline de données",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Stage en data analysis avec <b>automatisation Python</b> et tableaux de bord. Projets en <b>IA générative</b> (LLM, RAG) et pipeline de données (Airflow, PostgreSQL).",
+"projects": [
+1,
+4,
+5
+]
+},
+"583f08179ef3dc4f0eeb49ea2451dc66eaaf816b": {
+"title": "Data Analyst – Python, SQL, data visualisation et automatisation",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Stage en data analyse avec automatisation de rapports <b>Python</b> et <b>SQL</b>, et création d'un tableau de bord <b>Power BI</b>. Projets en visualisation <b>Streamlit</b>, pipeline <b>Airflow</b> et prévision de séries temporelles avec <b>LightGBM</b>.",
+"projects": [
+5,
+4,
+3
+]
+},
+"864c3f5f6d690b7011c89e667493daf0d9fd5d2c": {
+"title": "Data Analyst – Python, SQL, data visualisation et automatisation",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Stage en data analysis avec <b>automatisation de rapports Python et SQL</b>, et création d'un tableau de bord Power BI. Projets personnels : <b>pipeline de données Airflow</b>, tableau de bord Streamlit et prévision de séries temporelles.",
+"projects": [
+4,
+5,
+3
+]
+},
+"9f705ef06710e56b0579e69f7e67dee9322d03fb": {
+"title": "Data Engineer – Python, SQL, ETL et pipelines de données",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Stage en data analysis avec automatisation de rapports en <b>Python</b> et <b>SQL</b>. Projets personnels : pipeline de données avec <b>Airflow</b>, <b>PostgreSQL</b> et tests dbt, et tableau de bord Streamlit avec préparation de données.",
+"projects": [
+4,
+5,
+3
+]
+},
+"7b9a88361f871c8162df4f5d78f2f0f3e37ad55c": {
+"title": "Data Analyst – Power BI, Python et automatisation de rapports",
+"profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Stage en data analysis avec automatisation de rapports Python et création d'un tableau de bord Power BI. Projets en <b>visualisation de données</b>, <b>pipeline Airflow</b> et <b>prédiction de séries temporelles</b> (LightGBM, Prophet).",
+"projects": [
+5,
+4,
+3
+]
+}
+}
