@@ -19,6 +19,7 @@ class FakeLLM:
         self.prompts: list[str] = []
         self.letters: list[dict] = []  # answers for the writing prompts, in order
         self.temperatures: list[float] = []
+        self.headers: list[dict] = []  # answers for the tailored CV's title and profile, in order
 
     def embed(self, texts, kind):
         self.calls += 1
@@ -43,6 +44,8 @@ class FakeLLM:
                 "languages": ["anglais"],
                 "availability": "",
             }
+        if "Tu adaptes le TITRE" in prompt:
+            return self.headers.pop(0)
         if "Choisis dans son CV" in prompt:
             return {
                 "facts": [

@@ -1,0 +1,97 @@
+{
+  "name": "Camille EXEMPLE",
+  "title": "Data Scientist – NLP, IA générative et machine learning",
+  "search": "Stage de fin d'études de 6 mois – disponible à partir de février 2027",
+  "contact": "camille.exemple@example.org | 06 00 00 00 00 | Lyon | github.com/camille-exemple",
+  "profile": "Étudiante en Master 2 Intelligence Artificielle à l'Université de Lyon. Un stage de data analyst et des projets de <b>NLP</b>, d'<b>IA générative</b> et de prévision, chacun évalué sur des données de test. Curieuse et rigoureuse.",
+  "education": [
+    {
+      "title": "Master Intelligence Artificielle et Science des Données",
+      "org": "Université de Lyon",
+      "period": "2025 – 2027"
+    },
+    {
+      "title": "Licence Mathématiques et Informatique",
+      "org": "Université de Lyon",
+      "period": "2022 – 2025"
+    }
+  ],
+  "experiences": [
+    {
+      "title": "Stage – Assistante data analyst",
+      "org": "Mutuelle Rhône-Alpes",
+      "period": "Été 2026",
+      "bullets": [
+        "Automatisé les rapports mensuels du service client en Python (pandas) et SQL : <b>2 jours</b> de travail manuel en moins par mois.",
+        "Construit un tableau de bord Power BI suivi chaque semaine par 12 responsables d'équipe.",
+        "Nettoyé et documenté 3 tables de réclamations pour l'équipe actuariat."
+      ]
+    },
+    {
+      "title": "Tutrice en mathématiques",
+      "org": "Cours particuliers",
+      "period": "2024 – 2025",
+      "bullets": [
+        "Accompagné 4 élèves de lycée en mathématiques, chaque semaine pendant un an.",
+        "Préparé des fiches d'exercices progressives pour le baccalauréat."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Assistant RAG pour la documentation interne – LLM et recherche hybride",
+      "period": "2026",
+      "bullets": [
+        "Conçu un assistant qui répond depuis la documentation avec une recherche hybride (Qdrant) et un LLM.",
+        "Évalué les réponses sur 50 questions de référence ; API FastAPI et Docker."
+      ]
+    },
+    {
+      "name": "Classification de tickets de support – NLP",
+      "period": "2026",
+      "bullets": [
+        "Fine-tuné CamemBERT (Hugging Face Transformers) pour classer les tickets en 8 catégories.",
+        "Atteint un F1 macro de <b>0,86</b> sur un jeu de test tenu à l'écart."
+      ]
+    },
+    {
+      "name": "Prévision des ventes d'une boulangerie – séries temporelles",
+      "period": "2025",
+      "bullets": [
+        "Prévu les ventes quotidiennes avec LightGBM et Prophet (scikit-learn pour la validation).",
+        "Réduit l'erreur de prévision de 18 % par rapport à la moyenne des semaines précédentes."
+      ]
+    },
+    {
+      "name": "Pipeline de données ouvertes – Airflow et PostgreSQL",
+      "period": "2025",
+      "bullets": [
+        "Orchestré avec Airflow le chargement quotidien des données vélo de la métropole dans PostgreSQL.",
+        "Ajouté des tests de qualité dbt qui bloquent le chargement en cas d'anomalie."
+      ]
+    },
+    {
+      "name": "Tableau de bord de la qualité de l'air – data visualisation",
+      "period": "2024",
+      "bullets": [
+        "Construit un tableau de bord Streamlit des mesures de qualité de l'air de 40 stations.",
+        "Préparé les données avec pandas et SQL, avec des statistiques par saison."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "label": "IA",
+      "items": ["Machine learning (scikit-learn, LightGBM)", "NLP (Hugging Face, CamemBERT)", "LLM et RAG", "LangChain", "PyTorch", "Séries temporelles", "Statistiques"]
+    },
+    {
+      "label": "Développement",
+      "items": ["Python", "pandas", "SQL", "FastAPI", "Git"]
+    },
+    {
+      "label": "Données",
+      "items": ["PostgreSQL", "Qdrant", "Airflow", "dbt", "Docker", "Power BI", "Streamlit"]
+    }
+  ],
+  "languages": "français langue maternelle, anglais B2 (TOEIC 870)"
+}

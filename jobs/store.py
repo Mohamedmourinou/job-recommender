@@ -45,6 +45,10 @@ CREATE TABLE IF NOT EXISTS runs (
     api_calls INTEGER NOT NULL,
     failed INTEGER NOT NULL DEFAULT 0  -- searches that Adzuna refused
 );
+CREATE TABLE IF NOT EXISTS text_vectors (
+    text_hash TEXT PRIMARY KEY,    -- embeddings of the master CV's items, computed once
+    vector BLOB NOT NULL
+);
 """
 
 
@@ -110,6 +114,17 @@ class Store:
             self.db.execute(
                 "UPDATE offers SET embedding = ?, embedded_text_hash = ? WHERE id = ?",
                 (_blob(vector), text_hash, offer_id),
+            )
+
+    def text_vectors(self, hashes: list[str]) -> dict[str, np.ndarray]:
+        marks = ",".join("?" * len(hashes))
+        rows = self.db.execute(f"SELECT text_hash, vector FROM text_vectors WHERE text_hash IN ({marks})", hashes)
+        return {r["text_hash"]: _vector(r["vector"]) for r in rows}
+
+    def set_text_vectors(self, vectors: dict[str, np.ndarray]) -> None:
+        with self.db:
+            self.db.executemany(
+                "INSERT OR REPLACE INTO text_vectors VALUES (?, ?)", [(h, _blob(v)) for h, v in vectors.items()]
             )
 
     def delete_offer(self, offer_id: str) -> None:

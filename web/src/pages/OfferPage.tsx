@@ -1,6 +1,13 @@
 import { useEffect, useState } from "react";
-import { type Application, api, frDate, type LetterResult, type OfferDetail, type Status, STATUS_LABELS } from "../api";
+import { type Application, api, frDate, type LetterResult, type OfferDetail, type Status, STATUS_LABELS, type TailoredCv } from "../api";
 import { KindBadge, OfferMeta, Score, Skills } from "../components";
+
+const escapeExceptBold = (text: string) =>
+  text
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/&lt;(\/?)b&gt;/g, "<$1b>");
 
 export default function OfferPage({ id }: { id: string }) {
   const [offer, setOffer] = useState<OfferDetail | null>(null);
@@ -11,6 +18,8 @@ export default function OfferPage({ id }: { id: string }) {
   const [result, setResult] = useState<LetterResult | null>(null);
   const [busy, setBusy] = useState("");
   const [saved, setSaved] = useState("");
+  const [cv, setCv] = useState<TailoredCv | null>(null);
+  const [cvUrl, setCvUrl] = useState("");
 
   useEffect(() => {
     api
@@ -18,6 +27,7 @@ export default function OfferPage({ id }: { id: string }) {
       .then((o) => {
         setOffer(o);
         setLetter(o.application?.letter || "");
+        if (o.cv_ready) setCvUrl(api.cvPdfUrl(id));
       })
       .catch((e) => setError(e.message));
   }, [id]);
@@ -49,6 +59,12 @@ export default function OfferPage({ id }: { id: string }) {
       const r = await api.letter(id, notes);
       setResult(r);
       setLetter(r.letter);
+    });
+
+  const tailorCv = () =>
+    run("Adaptation du CV (5 à 15 secondes)…", async () => {
+      setCv(await api.tailorCv(id));
+      setCvUrl(api.cvPdfUrl(id));
     });
 
   const update = (changes: Partial<Application>, message: string) =>
@@ -92,6 +108,57 @@ export default function OfferPage({ id }: { id: string }) {
               Utiliser ce texte
             </button>
           </div>
+        )}
+      </section>
+
+      <section className="card">
+        <h2>CV adapté à l'offre</h2>
+        <p className="muted">
+          À partir de votre CV maître : les 3 projets les plus proches de l'offre, les puces et les compétences
+          utiles en premier, un titre et un profil adaptés. Les puces ne sont jamais réécrites ; le titre et le profil
+          sont vérifiés (aucune compétence ni aucun chiffre absent du CV maître).
+        </p>
+        <button className="primary" onClick={tailorCv} disabled={!!busy}>
+          {cvUrl ? "Refaire le CV" : "Adapter mon CV"}
+        </button>
+        {cv && (
+          <div className={`check ${cv.adapted && cv.pages === 1 && !cv.from_truncated_offer ? "ok" : "warn"}`}>
+            <strong>{cv.title}</strong>
+            <p dangerouslySetInnerHTML={{ __html: escapeExceptBold(cv.profile) }} />
+            <ul>
+              {cv.from_truncated_offer && <li>CV adapté à partir du seul début de l'annonce.</li>}
+              {!cv.adapted && (
+                <li>Titre et profil de votre CV maître gardés : la version adaptée a été refusée ({cv.problems.join(" ; ")}).</li>
+              )}
+              {cv.pages > 1 && <li>Le CV dépasse une page : raccourcissez le CV maître.</li>}
+              {cv.skills_missing.length > 0 && (
+                <li>Demandé par l'offre, absent de votre CV : {cv.skills_missing.join(", ")}.</li>
+              )}
+              {cv.dropped.length > 0 && <li>Retiré pour tenir sur une page : {cv.dropped.join(" · ")}</li>}
+            </ul>
+            <details>
+              <summary>
+                Projets ({cv.chosen_by === "llm" ? "choisis par le LLM" : "classés par similarité"})
+              </summary>
+              <ul>
+                {cv.projects.map((p) => (
+                  <li key={p.name} className={p.shown ? "" : "muted"}>
+                    {p.shown ? "✓" : "–"} {p.name}
+                  </li>
+                ))}
+              </ul>
+            </details>
+          </div>
+        )}
+        {cvUrl && (
+          <>
+            <p>
+              <a className="button" href={cvUrl} target="_blank" rel="noreferrer">
+                Ouvrir le PDF
+              </a>
+            </p>
+            <iframe className="cv-preview" src={cvUrl} title="CV adapté" />
+          </>
         )}
       </section>
 

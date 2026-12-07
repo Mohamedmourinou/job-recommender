@@ -50,6 +50,21 @@ export type OfferDetail = OfferCard & {
   semantic: number | null;
   application: Application | null;
   history: { status: Status; at: string }[];
+  cv_ready: boolean;
+};
+
+export type TailoredCv = {
+  title: string;
+  profile: string;
+  adapted: boolean;
+  problems: string[];
+  projects: { name: string; score: number; shown: boolean }[];
+  chosen_by: "llm" | "embeddings";
+  dropped: string[];
+  pages: number;
+  skills_shown: string[];
+  skills_missing: string[];
+  from_truncated_offer: boolean;
 };
 
 export type LetterResult = {
@@ -73,6 +88,7 @@ export type Status_ = {
   adzuna: boolean;
   llm: boolean;
   follow_ups_due: number;
+  master_cv: boolean;
 };
 
 export type Experience = { title: string; organisation: string; period: string; summary: string };
@@ -123,6 +139,8 @@ export const api = {
     call<OfferDetail>(`/offers/${enc(id)}/description`, "PUT", { description }),
   deleteOffer: (id: string) => call<unknown>(`/offers/${enc(id)}`, "DELETE"),
   letter: (id: string, notes: string) => call<LetterResult>(`/offers/${enc(id)}/letter`, "POST", { notes }),
+  tailorCv: (id: string) => call<TailoredCv>(`/offers/${enc(id)}/cv`, "POST"),
+  cvPdfUrl: (id: string) => `/api/offers/${enc(id)}/cv.pdf?t=${Date.now()}`,
   updateApplication: (id: string, changes: Partial<Application>) =>
     call<Application>(`/applications/${enc(id)}`, "PUT", changes),
   applications: () => call<TrackedApplication[]>("/applications"),

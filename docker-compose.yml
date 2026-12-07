@@ -10,6 +10,7 @@ services:
       - "8003:8000"
     volumes:
       - ./data:/srv/data # SQLite database and daily alerts: stays on your machine
+      - ./private:/srv/private:ro # the master CV (cv_maitre.json), read only
     healthcheck:
       test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/health')"]
       interval: 5s

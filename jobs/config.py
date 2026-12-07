@@ -17,6 +17,7 @@ class Settings(BaseSettings):
 
     db_path: Path = ROOT / "data" / "jobs.db"
     cv_dir: Path = ROOT / "private"  # the user's CV: never committed
+    master_cv_path: Path = ROOT / "private" / "cv_maitre.json"  # every experience and project, see samples/
     alerts_dir: Path = ROOT / "data" / "alertes"
 
     # What to search: one Adzuna query per line, all restricted to internships afterwards.

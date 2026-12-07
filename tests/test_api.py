@@ -120,3 +120,31 @@ def test_errors(client):
     )
     client.app.state.llm = None
     assert client.post("/api/offers", json=OFFER).status_code == 503
+
+
+def test_tailored_cv_and_its_pdf(client, monkeypatch, tmp_path):
+    from jobs.config import get_settings
+
+    from .test_resume import GOOD, MASTER
+
+    upload_cv(client)
+    added = client.post("/api/offers", json=OFFER).json()
+    path = f"/api/offers/{quote(added['id'])}"
+
+    monkeypatch.setattr(get_settings(), "master_cv_path", tmp_path / "absent.json")
+    assert client.post(f"{path}/cv").status_code == 409
+    assert client.get(f"{path}/cv.pdf").status_code == 404
+
+    monkeypatch.setattr(get_settings(), "master_cv_path", MASTER)
+    client.app.state.llm.headers = [GOOD]
+    cv = client.post(f"{path}/cv").json()
+    assert cv["adapted"] and cv["pages"] == 1 and cv["chosen_by"] == "llm"
+    assert sum(p["shown"] for p in cv["projects"]) == 3
+    assert client.get(path).json()["cv_ready"]
+
+    pdf = client.get(f"{path}/cv.pdf")
+    assert pdf.headers["content-type"] == "application/pdf" and pdf.content.startswith(b"%PDF")
+    assert 'filename="CV_Acme.pdf"' in pdf.headers["content-disposition"]
+
+    client.delete(path)
+    assert not list((tmp_path / "cv").glob("*.pdf"))

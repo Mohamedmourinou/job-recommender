@@ -1,12 +1,14 @@
 from __future__ import annotations
 
 import hashlib
+import re
 from contextlib import asynccontextmanager
 from datetime import UTC, date, datetime, timedelta
 
 from fastapi import FastAPI, HTTPException, Request, UploadFile
 from fastapi.concurrency import run_in_threadpool
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import Response
 from pydantic import BaseModel, Field
 
 from jobs.config import get_settings
@@ -91,6 +93,7 @@ async def status(request: Request) -> dict:
         "adzuna": bool(settings.adzuna_app_id and settings.adzuna_app_key),
         "llm": request.app.state.llm is not None,
         "follow_ups_due": len(s.due_follow_ups(date.today())),
+        "master_cv": settings.master_cv_path.exists(),
     }
 
 
@@ -172,6 +175,7 @@ async def offer_detail(offer_id: str, request: Request) -> dict:
         "semantic": r.match.semantic if r.match else None,
         "application": r.application.model_dump(mode="json") if r.application else None,
         "history": store(request).history(offer_id),
+        "cv_ready": cv_file(offer_id).exists(),
     }
 
 
@@ -218,6 +222,7 @@ async def paste_full_text(offer_id: str, body: FullText, request: Request) -> di
 async def delete_offer(offer_id: str, request: Request) -> dict:
     one(request, offer_id)
     store(request).delete_offer(offer_id)
+    cv_file(offer_id).unlink(missing_ok=True)
     return {"deleted": offer_id}
 
 
@@ -253,6 +258,53 @@ async def letter(offer_id: str, body: LetterRequest, request: Request) -> dict:
         },
         "from_truncated_offer": r.offer.description_truncated,
     }
+
+
+# ---------------------------------------------------------------- tailored CV
+def cv_file(offer_id: str):
+    return get_settings().db_path.parent / "cv" / (re.sub(r"[^\w-]", "_", offer_id) + ".pdf")
+
+
+@app.post("/api/offers/{offer_id}/cv")
+async def tailored_cv(offer_id: str, request: Request) -> dict:
+    """A one-page CV for this offer, from the master CV: projects chosen, bullets ordered, title and profile."""
+    from jobs.resume import load_master, tailor
+
+    path = get_settings().master_cv_path
+    if not path.exists():
+        raise HTTPException(409, f"CV maître introuvable ({path.name}) : voir samples/cv_maitre_exemple.json")
+    r = one(request, offer_id)
+    result = await run_in_threadpool(tailor, load_master(path), r.offer, llm(request), store(request))
+    target = cv_file(offer_id)
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_bytes(result.pdf)
+    return {
+        "title": result.header.title,
+        "profile": result.header.profile,
+        "adapted": result.header.adapted,
+        "problems": result.header.problems,
+        "projects": result.projects,
+        "chosen_by": result.chosen_by,
+        "dropped": result.dropped,
+        "pages": result.pages,
+        "skills_shown": result.shown_skills,
+        "skills_missing": result.missing_skills,
+        "from_truncated_offer": r.offer.description_truncated,
+    }
+
+
+@app.get("/api/offers/{offer_id}/cv.pdf")
+async def tailored_cv_pdf(offer_id: str, request: Request) -> Response:
+    offer = one(request, offer_id).offer
+    target = cv_file(offer_id)
+    if not target.exists():
+        raise HTTPException(404, "Aucun CV adapté pour cette offre")
+    company = re.sub(r"[^\w-]+", "_", offer.company or "offre").strip("_")
+    return Response(
+        target.read_bytes(),
+        media_type="application/pdf",
+        headers={"Content-Disposition": f'inline; filename="CV_{company}.pdf"'},
+    )
 
 
 # ------------------------------------------------------------ applications
