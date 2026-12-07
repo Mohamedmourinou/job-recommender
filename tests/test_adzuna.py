@@ -1,6 +1,7 @@
 import httpx
+import pytest
 
-from jobs.sources.adzuna import Adzuna, dedupe, to_offer
+from jobs.sources.adzuna import Adzuna, AdzunaError, dedupe, to_offer
 
 from .conftest import adzuna_result
 
@@ -12,6 +13,7 @@ def test_to_offer():
     assert offer.title == "STAGE - Data Scientist H/F"
     assert offer.kind == "stage" and offer.description_truncated
     assert offer.url == "https://www.adzuna.fr/details/1"
+    assert offer.region == "Ile-de-France"
 
 
 def test_job_board_name_is_not_a_company():
@@ -48,3 +50,42 @@ def test_search_pages_and_collect():
     assert len(offers) == 50 + 3 + 3
     assert seen[0].params["app_id"] == "id" and seen[0].params["results_per_page"] == "50"
     assert offers == sorted(offers, key=lambda o: o.created, reverse=True)
+
+
+def test_retries_then_succeeds_and_hides_the_key():
+    answers = iter([503, 429, 200])
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        status = next(answers)
+        return httpx.Response(status, json={"results": [adzuna_result(1, "Stage IA")]} if status == 200 else {})
+
+    adzuna = Adzuna("id", "secret-key", httpx.Client(transport=httpx.MockTransport(handler)), wait=lambda s: None)
+    assert len(adzuna.search("stage IA")) == 1 and adzuna.calls == 3
+
+
+def test_failed_searches_are_skipped_then_raised():
+    def handler(request: httpx.Request) -> httpx.Response:
+        if request.url.params["what"] == "stage IA":
+            return httpx.Response(200, json={"results": [adzuna_result(1, "Stage IA")]})
+        return httpx.Response(503)
+
+    client = httpx.Client(transport=httpx.MockTransport(handler))
+    adzuna = Adzuna("id", "secret-key", client, wait=lambda s: None)
+    assert len(adzuna.collect(["stage IA", "stage data"])) == 1
+    assert adzuna.failed == ["stage data"]
+    with pytest.raises(AdzunaError) as error:
+        Adzuna("id", "secret-key", client, wait=lambda s: None).collect(["stage data"])
+    assert "secret-key" not in str(error.value)
+
+
+def test_client_errors_are_not_retried():
+    calls = []
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        calls.append(1)
+        return httpx.Response(401)
+
+    adzuna = Adzuna("id", "bad", httpx.Client(transport=httpx.MockTransport(handler)), wait=lambda s: None)
+    with pytest.raises(AdzunaError, match="401"):
+        adzuna.search("stage")
+    assert len(calls) == 1

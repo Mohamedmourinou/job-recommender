@@ -14,17 +14,20 @@ export default function Offers() {
   const [offers, setOffers] = useState<OfferCard[] | null>(null);
   const [kinds, setKinds] = useState(FILTERS[0][0]);
   const [q, setQ] = useState("");
+  const [region, setRegion] = useState(() => localStorage.getItem("region") || "");
+  const [regions, setRegions] = useState<{ region: string; offers: number }[]>([]);
   const [hideHandled, setHideHandled] = useState(true);
   const [busy, setBusy] = useState("");
   const [error, setError] = useState("");
 
   const load = useCallback(() => {
     api.status().then(setStatus).catch((e) => setError(e.message));
+    api.regions().then(setRegions).catch(() => {});
     api
-      .offers(kinds, q)
+      .offers(kinds, q, region)
       .then(setOffers)
       .catch((e) => setError(e.message));
-  }, [kinds, q]);
+  }, [kinds, q, region]);
 
   useEffect(() => {
     const timer = setTimeout(load, 200);
@@ -36,7 +39,8 @@ export default function Offers() {
     setError("");
     try {
       const r = await api.refresh();
-      setBusy(`${r.new} nouvelle(s) offre(s).`);
+      const refused = r.run.failed ? ` ${r.run.failed} recherche(s) refusée(s) par Adzuna : réessayez plus tard.` : "";
+      setBusy(`${r.new} nouvelle(s) offre(s).${refused}`);
       load();
     } catch (e) {
       setError((e as Error).message);
@@ -85,6 +89,20 @@ export default function Offers() {
             {label}
           </button>
         ))}
+        <select
+          value={region}
+          onChange={(e) => {
+            setRegion(e.target.value);
+            localStorage.setItem("region", e.target.value);
+          }}
+        >
+          <option value="">Toute la France</option>
+          {regions.map((r) => (
+            <option key={r.region} value={r.region}>
+              {r.region} ({r.offers})
+            </option>
+          ))}
+        </select>
         <label className="toggle">
           <input type="checkbox" checked={hideHandled} onChange={(e) => setHideHandled(e.target.checked)} />
           masquer celles déjà traitées

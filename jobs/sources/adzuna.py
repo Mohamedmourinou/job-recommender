@@ -7,6 +7,7 @@ Descriptions are cut at 500 characters by the API: enough to rank offers, not to
 from __future__ import annotations
 
 import re
+import time
 from datetime import datetime
 
 import httpx
@@ -28,6 +29,7 @@ def to_offer(raw: dict) -> Offer:
         # Adzuna sometimes names the job board instead of the company ("Stage").
         company=company if (company := (raw.get("company") or {}).get("display_name")) not in (None, "Stage") else None,
         location=(raw.get("location") or {}).get("display_name"),
+        region=area[1] if len(area := (raw.get("location") or {}).get("area") or []) > 1 else None,
         description=description,
         description_truncated=truncated,
         url=raw.get("redirect_url"),
@@ -48,11 +50,36 @@ def same_offer_key(offer: Offer) -> str:
     return f"{_words(offer.title)}|{company}"
 
 
+class AdzunaError(RuntimeError):
+    """Adzuna unavailable or refusing (rate limit). The message never contains the key."""
+
+
 class Adzuna:
-    def __init__(self, app_id: str, app_key: str, client: httpx.Client | None = None):
+    RETRY_WAIT = (2, 5, 10)  # seconds, on 429 and 5xx
+
+    def __init__(self, app_id: str, app_key: str, client: httpx.Client | None = None, wait=time.sleep):
         self.params = {"app_id": app_id, "app_key": app_key}
         self.client = client or httpx.Client(timeout=30)
+        self.wait = wait
         self.calls = 0
+        self.failed: list[str] = []
+
+    def _get(self, page: int, params: dict) -> dict:
+        for attempt in range(len(self.RETRY_WAIT) + 1):
+            try:
+                response = self.client.get(URL.format(page=page), params=params)
+            except httpx.HTTPError as e:
+                status = type(e).__name__
+            else:
+                self.calls += 1
+                if response.status_code == 200:
+                    return response.json()
+                status = str(response.status_code)
+                if response.status_code not in (429, 500, 502, 503, 504):
+                    break
+            if attempt < len(self.RETRY_WAIT):
+                self.wait(self.RETRY_WAIT[attempt])
+        raise AdzunaError(f"Adzuna indisponible ou limite atteinte (réponse {status}) : réessayez plus tard")
 
     def search(self, what: str, where: str = "", max_days_old: int = 30, pages: int = 2) -> list[Offer]:
         offers: list[Offer] = []
@@ -61,23 +88,24 @@ class Adzuna:
                       "sort_by": "date"}  # fmt: skip
             if where:
                 params["where"] = where
-            response = self.client.get(URL.format(page=page), params=params)
-            self.calls += 1
-            response.raise_for_status()
-            results = response.json().get("results", [])
+            results = self._get(page, params).get("results", [])
             offers += [to_offer(r) for r in results]
             if len(results) < 50:
                 break
         return offers
 
     def collect(self, searches: list[str], where: str = "", max_days_old: int = 30) -> list[Offer]:
-        """All searches, duplicates removed (the most recent listing is kept)."""
-        offers = sorted(
-            (o for what in searches for o in self.search(what, where, max_days_old)),
-            key=lambda o: o.created,
-            reverse=True,
-        )
-        return dedupe(offers)
+        """All searches, duplicates removed, most recent first. A failed search is skipped (listed in
+        `failed`); if all fail, the error is raised."""
+        offers: list[Offer] = []
+        for what in searches:
+            try:
+                offers += self.search(what, where, max_days_old)
+            except AdzunaError:
+                self.failed.append(what)
+        if not offers and self.failed:
+            raise AdzunaError("Adzuna indisponible ou limite atteinte : réessayez plus tard")
+        return dedupe(sorted(offers, key=lambda o: o.created, reverse=True))
 
 
 def dedupe(offers: list[Offer]) -> list[Offer]:

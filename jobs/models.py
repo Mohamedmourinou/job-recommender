@@ -20,6 +20,7 @@ class Offer(BaseModel):
     title: str
     company: str | None = None
     location: str | None = None
+    region: str | None = None  # "Ile-de-France", from Adzuna's location hierarchy
     description: str
     description_truncated: bool = False  # Adzuna only gives the first 500 characters
     url: str | None = None

@@ -23,6 +23,7 @@ export type OfferCard = {
   title: string;
   company: string | null;
   location: string | null;
+  region: string | null;
   created: string;
   first_seen: string;
   kind: Kind;
@@ -112,9 +113,11 @@ const enc = encodeURIComponent;
 
 export const api = {
   status: () => call<Status_>("/status"),
-  offers: (kinds: string, q: string) => call<OfferCard[]>(`/offers?kinds=${enc(kinds)}&q=${enc(q)}`),
+  offers: (kinds: string, q: string, region: string) =>
+    call<OfferCard[]>(`/offers?kinds=${enc(kinds)}&q=${enc(q)}&region=${enc(region)}`),
+  regions: () => call<{ region: string; offers: number }[]>("/regions"),
   offer: (id: string) => call<OfferDetail>(`/offers/${enc(id)}`),
-  refresh: () => call<{ new: number }>("/refresh", "POST"),
+  refresh: () => call<{ new: number; run: { failed: number } }>("/refresh", "POST"),
   addOffer: (offer: Record<string, string>) => call<OfferCard>("/offers", "POST", offer),
   pasteFullText: (id: string, description: string) =>
     call<OfferDetail>(`/offers/${enc(id)}/description`, "PUT", { description }),

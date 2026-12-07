@@ -63,7 +63,7 @@ def adzuna_result(i: int, title: str, company: str = "Acme", description: str = 
         "id": str(i),
         "title": title,
         "company": {"display_name": company},
-        "location": {"display_name": "Paris, Ile-de-France"},
+        "location": {"display_name": "Paris, Ile-de-France", "area": ["France", "Ile-de-France", "Paris"]},
         "description": description,
         "created": f"2026-11-{10 + i % 20:02d}T08:00:00Z",
         "redirect_url": f"https://www.adzuna.fr/details/{i}",

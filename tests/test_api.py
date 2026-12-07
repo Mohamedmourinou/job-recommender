@@ -78,7 +78,7 @@ def test_refresh_ranks_by_cv(client, monkeypatch):
 
     class FakeAdzuna:
         def __init__(self, *args):
-            self.calls = 1
+            self.calls, self.failed = 1, []
 
         def collect(self, *args):
             return [
@@ -95,6 +95,8 @@ def test_refresh_ranks_by_cv(client, monkeypatch):
     assert [o["title"] for o in offers] == ["Stage IA générative", "Stage contrôle de gestion"]  # jobs hidden
     assert offers[0]["score"] > offers[1]["score"]
     assert len(client.get("/api/offers", params={"kinds": ""}).json()) == 3
+    assert client.get("/api/regions").json() == [{"region": "Ile-de-France", "offers": 3}]
+    assert client.get("/api/offers", params={"region": "Bretagne"}).json() == []
 
 
 def test_paste_full_text(client):

@@ -42,7 +42,8 @@ CREATE TABLE IF NOT EXISTS runs (
     source TEXT NOT NULL,
     found INTEGER NOT NULL,
     new INTEGER NOT NULL,
-    api_calls INTEGER NOT NULL
+    api_calls INTEGER NOT NULL,
+    failed INTEGER NOT NULL DEFAULT 0  -- searches that Adzuna refused
 );
 """
 
@@ -66,6 +67,9 @@ class Store:
         self.db = sqlite3.connect(path, check_same_thread=False)
         self.db.row_factory = sqlite3.Row
         self.db.executescript(SCHEMA)
+        columns = {r["name"] for r in self.db.execute("PRAGMA table_info(runs)")}
+        if "failed" not in columns:  # databases created before this column
+            self.db.execute("ALTER TABLE runs ADD COLUMN failed INTEGER NOT NULL DEFAULT 0")
 
     # ------------------------------------------------------------------ offers
     def add_offers(self, offers: list[Offer]) -> list[Offer]:
@@ -169,9 +173,12 @@ class Store:
         ]
 
     # -------------------------------------------------------------------- runs
-    def log_run(self, source: str, found: int, new: int, api_calls: int) -> None:
+    def log_run(self, source: str, found: int, new: int, api_calls: int, failed: int = 0) -> None:
         with self.db:
-            self.db.execute("INSERT INTO runs VALUES (?, ?, ?, ?, ?)", (now(), source, found, new, api_calls))
+            self.db.execute(
+                "INSERT INTO runs (at, source, found, new, api_calls, failed) VALUES (?, ?, ?, ?, ?, ?)",
+                (now(), source, found, new, api_calls, failed),
+            )
 
     def last_run(self) -> dict | None:
         row = self.db.execute("SELECT * FROM runs ORDER BY at DESC LIMIT 1").fetchone()

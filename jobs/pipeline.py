@@ -28,7 +28,7 @@ def refresh(store: Store, settings: Settings, llm) -> list[Offer]:
     # A listing already stored under another id (re-posted) is not new.
     known = {same_offer_key(o) for o, _ in store.offers()}
     new = store.add_offers([o for o in offers if store.offer(o.id) or same_offer_key(o) not in known])
-    store.log_run("adzuna", len(offers), len(new), adzuna.calls)
+    store.log_run("adzuna", len(offers), len(new), adzuna.calls, failed=len(adzuna.failed))
     embed_offers(store, llm)
     return new
 

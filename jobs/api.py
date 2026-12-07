@@ -55,6 +55,7 @@ def card(r: Ranked) -> dict:
         "title": o.title,
         "company": o.company,
         "location": o.location,
+        "region": o.region,
         "created": o.created.date().isoformat(),
         "first_seen": r.first_seen,
         "kind": o.kind,
@@ -141,14 +142,25 @@ async def refresh_offers(request: Request) -> dict:
 
 
 @app.get("/api/offers")
-async def offers(request: Request, kinds: str = "stage,a_verifier", q: str = "") -> list[dict]:
+async def offers(request: Request, kinds: str = "stage,a_verifier", q: str = "", region: str = "") -> list[dict]:
     words = q.lower().split()
     ranked = rank(store(request), tuple(kinds.split(",")) if kinds else None)
     return [
         card(r)
         for r in ranked
         if all(w in f"{r.offer.title} {r.offer.company} {r.offer.location}".lower() for w in words)
+        and (not region or r.offer.region == region)
     ]
+
+
+@app.get("/api/regions")
+async def regions(request: Request) -> list[dict]:
+    """Regions of the stored offers, most offers first."""
+    counts: dict[str, int] = {}
+    for offer, _ in store(request).offers():
+        if offer.region:
+            counts[offer.region] = counts.get(offer.region, 0) + 1
+    return [{"region": r, "offers": n} for r, n in sorted(counts.items(), key=lambda x: -x[1])]
 
 
 @app.get("/api/offers/{offer_id}")
