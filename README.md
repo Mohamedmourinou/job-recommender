@@ -119,7 +119,7 @@ par e-mail si `SMTP_*` et `ALERT_TO` sont renseignés. Pour la lancer chaque mat
 
 ```bash
 uv sync
-uv run pytest                        # 44 tests, sans réseau : faux LLM et fausse API Adzuna
+uv run pytest                        # 47 tests, sans réseau : faux LLM et fausse API Adzuna
 uv run uvicorn jobs.api:app --port 8003 --reload
 cd web && npm ci && npm run dev      # http://localhost:5173
 uv run python evals/ranking.py       # évaluations (réponses du LLM en cache dans evals/cache/)
